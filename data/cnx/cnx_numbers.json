@@ -496,7 +496,7 @@
   },
   {
     "number": 34,
-    "cnx_a": 31.6,
+    "cnx_a": 32.3,
     "phase": "stable",
     "delay": 18,
     "recent_hits": 3,
@@ -505,7 +505,7 @@
     "deviation": 43.3,
     "phase_score": 50.0,
     "pressure": 40.0,
-    "consensus": 5.0,
+    "consensus": 10.0,
     "correlation": 48.2,
     "volatility": 51.9
   },
@@ -1126,7 +1126,7 @@
   },
   {
     "number": 76,
-    "cnx_a": 38.8,
+    "cnx_a": 38.1,
     "phase": "stable",
     "delay": 24,
     "recent_hits": 4,
@@ -1135,7 +1135,7 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 53.3,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 57.5,
     "volatility": 49.5
   },

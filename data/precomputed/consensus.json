@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 18:04:57",
+  "generated_at": "2026-11-28 18:05:50",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -160,6 +160,14 @@
       ]
     },
     {
+      "number": 34,
+      "support": 2,
+      "algorithms": [
+        "markov-chain",
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 37,
       "support": 2,
       "algorithms": [
@@ -294,13 +302,6 @@
       ]
     },
     {
-      "number": 34,
-      "support": 1,
-      "algorithms": [
-        "markov-chain"
-      ]
-    },
-    {
       "number": 36,
       "support": 1,
       "algorithms": [
@@ -375,13 +376,6 @@
       "support": 1,
       "algorithms": [
         "lstm-sequenziale"
-      ]
-    },
-    {
-      "number": 76,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
       ]
     },
     {
