@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 17:50:33",
+  "generated_at": "2026-11-28 18:04:02",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -66,18 +66,6 @@
       ]
     },
     {
-      "number": 18,
-      "support": 6,
-      "algorithms": [
-        "bayesian-inference",
-        "markov-chain",
-        "max-entropy",
-        "monte-carlo",
-        "adaptive-ensemble",
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 82,
       "support": 6,
       "algorithms": [
@@ -91,12 +79,23 @@
     },
     {
       "number": 2,
-      "support": 4,
+      "support": 5,
       "algorithms": [
         "bayesian-inference",
         "max-entropy",
         "monte-carlo",
+        "adaptive-ensemble",
         "distribuzione"
+      ]
+    },
+    {
+      "number": 18,
+      "support": 4,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "max-entropy",
+        "monte-carlo"
       ]
     },
     {
@@ -133,6 +132,15 @@
         "markov-chain",
         "autoencoder-anomaly",
         "distribuzione"
+      ]
+    },
+    {
+      "number": 78,
+      "support": 3,
+      "algorithms": [
+        "markov-chain",
+        "astro-statistical",
+        "equilibra-gatto"
       ]
     },
     {
@@ -184,14 +192,6 @@
       ]
     },
     {
-      "number": 78,
-      "support": 2,
-      "algorithms": [
-        "markov-chain",
-        "astro-statistical"
-      ]
-    },
-    {
       "number": 79,
       "support": 2,
       "algorithms": [
@@ -217,6 +217,13 @@
     },
     {
       "number": 3,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    {
+      "number": 5,
       "support": 1,
       "algorithms": [
         "equilibra-gatto"
@@ -311,13 +318,6 @@
       "support": 1,
       "algorithms": [
         "feedforward-feature"
-      ]
-    },
-    {
-      "number": 44,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
       ]
     },
     {

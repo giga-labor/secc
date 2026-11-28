@@ -16,7 +16,7 @@
   },
   {
     "number": 2,
-    "cnx_a": 31.4,
+    "cnx_a": 32.2,
     "phase": "falling",
     "delay": 6,
     "recent_hits": 3,
@@ -25,7 +25,7 @@
     "deviation": 83.4,
     "phase_score": 30.0,
     "pressure": 13.3,
-    "consensus": 20.0,
+    "consensus": 25.0,
     "correlation": 52.3,
     "volatility": 52.0
   },
@@ -61,7 +61,7 @@
   },
   {
     "number": 5,
-    "cnx_a": 27.8,
+    "cnx_a": 28.5,
     "phase": "rising",
     "delay": 12,
     "recent_hits": 3,
@@ -70,7 +70,7 @@
     "deviation": 23.3,
     "phase_score": 75.0,
     "pressure": 26.7,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 50.8,
     "volatility": 50.3
   },
@@ -256,7 +256,7 @@
   },
   {
     "number": 18,
-    "cnx_a": 42.3,
+    "cnx_a": 40.8,
     "phase": "overexposed",
     "delay": 15,
     "recent_hits": 6,
@@ -265,7 +265,7 @@
     "deviation": 100.0,
     "phase_score": 20.0,
     "pressure": 33.3,
-    "consensus": 30.0,
+    "consensus": 20.0,
     "correlation": 46.1,
     "volatility": 51.0
   },
@@ -646,7 +646,7 @@
   },
   {
     "number": 44,
-    "cnx_a": 34.0,
+    "cnx_a": 33.3,
     "phase": "stable",
     "delay": 18,
     "recent_hits": 4,
@@ -655,7 +655,7 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 40.0,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 49.2,
     "volatility": 48.5
   },
@@ -1156,7 +1156,7 @@
   },
   {
     "number": 78,
-    "cnx_a": 39.6,
+    "cnx_a": 40.4,
     "phase": "overexposed",
     "delay": 10,
     "recent_hits": 6,
@@ -1165,7 +1165,7 @@
     "deviation": 83.4,
     "phase_score": 20.0,
     "pressure": 22.2,
-    "consensus": 10.0,
+    "consensus": 15.0,
     "correlation": 52.8,
     "volatility": 49.2
   },

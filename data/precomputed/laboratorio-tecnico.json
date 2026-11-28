@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:50:35.721151",
+  "generated_at": "2026-11-28T18:04:05.460016",
   "active_algorithms_count": 20,
   "kpi": {
     "algoritmi_documentati": 20,
@@ -13,6 +13,60 @@
       "neurali",
       "oracle",
       "statistici"
+    ]
+  },
+  "documentation": {
+    "ranking": {
+      "name": "Punteggio di classifica",
+      "formula": "Stabilità × 0,35 + Forma recente × 0,35 + Confidenza × 0,20 + Credibilità del campione × 0,10",
+      "components": [
+        {
+          "name": "Stabilità",
+          "weight": 0.35,
+          "text": "quanto i risultati restano costanti nel tempo (0-100)"
+        },
+        {
+          "name": "Forma recente",
+          "weight": 0.35,
+          "text": "rendimento sugli ultimi concorsi (0-100)"
+        },
+        {
+          "name": "Confidenza",
+          "weight": 0.2,
+          "text": "punteggio osservato sullo storico, in percentuale"
+        },
+        {
+          "name": "Credibilità del campione",
+          "weight": 0.1,
+          "text": "affidabilità statistica del numero di concorsi simulati (0-100)"
+        }
+      ],
+      "note": "Serve a mettere in ordine gli algoritmi tra loro: non misura la probabilità di vincere."
+    },
+    "data": {
+      "draws_count": 4296,
+      "first_draw": "12/03/1997",
+      "last_draw": "27/11/2026",
+      "last_contest": 4296,
+      "years": 30,
+      "source": "archivio storico delle estrazioni",
+      "update": "dopo ogni estrazione"
+    },
+    "evidence": {
+      "algorithms": 20,
+      "avg_edge_pct": -30.5,
+      "above_chance": 1,
+      "contests_simulated": 4264
+    },
+    "formulas": {
+      "cax": "CAX-A = Edge × 0,35 + Stabilità × 0,20 + Forma recente × 0,15 + Credibilità storica × 0,15 + Coerenza × 0,10 + Convergenza × 0,05 − Rischio × 0,20",
+      "cnx": "CNX-A = Frequenza × 0,15 + Frequenza recente × 0,15 + Deviazione × 0,15 + Fase × 0,15 + Pressione × 0,15 + Consenso algoritmico × 0,15 + Correlazione × 0,05 − Volatilità × 0,05"
+    },
+    "limits": [
+      "Le estrazioni sono eventi casuali: nessun algoritmo può garantire un risultato.",
+      "Sullo storico simulato gli algoritmi ottengono in media −30,5% rispetto al caso; 1 su 20 fa meglio del caso.",
+      "I punteggi misurano le preferenze interne di ciascun modello, non la probabilità fisica dell'estrazione.",
+      "L'Oracolo è un modello linguistico: la sua sestina resta sigillata fino all'estrazione."
     ]
   },
   "entries": [
