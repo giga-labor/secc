@@ -16,7 +16,7 @@
   },
   {
     "number": 2,
-    "cnx_a": 31.4,
+    "cnx_a": 32.9,
     "phase": "falling",
     "delay": 6,
     "recent_hits": 3,
@@ -25,7 +25,7 @@
     "deviation": 83.4,
     "phase_score": 30.0,
     "pressure": 13.3,
-    "consensus": 20.0,
+    "consensus": 30.0,
     "correlation": 52.3,
     "volatility": 52.0
   },
@@ -871,7 +871,7 @@
   },
   {
     "number": 59,
-    "cnx_a": 29.4,
+    "cnx_a": 27.9,
     "phase": "falling",
     "delay": 11,
     "recent_hits": 3,
@@ -880,7 +880,7 @@
     "deviation": 63.4,
     "phase_score": 30.0,
     "pressure": 24.4,
-    "consensus": 20.0,
+    "consensus": 10.0,
     "correlation": 41.4,
     "volatility": 47.3
   },

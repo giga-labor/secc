@@ -11,11 +11,12 @@
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
   "sigillo_sha256": "9d7029e574bc61a83cca1e7e9db5664ad2b0765b41b81882ce1fbe4116540074",
   "clues": [
-    "La maggioranza abita la parte alta del tabellone.",
-    "Pari e dispari si dividono equamente.",
-    "Ognuno viene da una zona diversa del tabellone.",
-    "Nessuno di loro torna dall'ultima estrazione.",
-    "Tra loro c'è chi si fa attendere da molto tempo."
+    "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
+    "Ci sono tre numeri pari e tre dispari.",
+    "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
+    "La somma dei sei numeri è compresa tra 300 e 330.",
+    "Nessuno dei sei è uscito nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 30 concorsi."
   ],
   "previous_result": {
     "concorso": 4296,

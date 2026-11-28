@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 18:16:30",
+  "generated_at": "2026-11-28 18:21:53",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -66,6 +66,18 @@
       ]
     },
     {
+      "number": 2,
+      "support": 6,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "distribuzione",
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 82,
       "support": 6,
       "algorithms": [
@@ -78,16 +90,6 @@
       ]
     },
     {
-      "number": 2,
-      "support": 4,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "distribuzione"
-      ]
-    },
-    {
       "number": 18,
       "support": 4,
       "algorithms": [
@@ -95,16 +97,6 @@
         "markov-chain",
         "max-entropy",
         "monte-carlo"
-      ]
-    },
-    {
-      "number": 59,
-      "support": 4,
-      "algorithms": [
-        "adaptive-ensemble",
-        "feedforward-feature",
-        "equilibra-elefante",
-        "equilibra-gatto"
       ]
     },
     {
@@ -189,6 +181,14 @@
       "algorithms": [
         "markov-chain",
         "coppia-correlazione"
+      ]
+    },
+    {
+      "number": 59,
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "equilibra-elefante"
       ]
     },
     {

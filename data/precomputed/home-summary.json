@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:16:30.029679",
+  "generated_at": "2026-11-28T18:21:53.536645",
   "latest_draw": {
     "seq": 4296,
     "date": "27/11/2026",
@@ -77,6 +77,18 @@
       ]
     },
     {
+      "number": 2,
+      "support": 6,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "distribuzione",
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 82,
       "support": 6,
       "algorithms": [
@@ -86,16 +98,6 @@
         "neural-stat-fusion",
         "transformer-attention",
         "freq-classica"
-      ]
-    },
-    {
-      "number": 2,
-      "support": 4,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "distribuzione"
       ]
     }
   ],
