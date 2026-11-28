@@ -232,20 +232,22 @@
     var profile = scoringProfile || {};
     var summary = Array.isArray(profile.summary) ? profile.summary : [profile.summary || facts.INTRO || card.narrativeSummary || card.subtitle || 'L algoritmo assegna un punteggio a ogni numero e ordina la classifica dal valore piu alto al piu basso.'];
     var factors = Array.isArray(profile.factors) && profile.factors.length ? profile.factors : String(facts.METODO || 'Indicatori storici normalizzati e combinati in un unico punteggio.').split(/\s*\|\s*/);
-    var calculation = Array.isArray(profile.calculation) ? profile.calculation : [profile.calculation || 'I segnali vengono portati su una scala confrontabile e combinati. Un segnale favorevole aumenta il punteggio; una penalita lo riduce.'];
+    var calculation = Array.isArray(profile.calculation) ? profile.calculation : (profile.calculation ? [profile.calculation] : []);
     var formulas = Array.isArray(profile.formulas) ? profile.formulas : [];
     var formulaHelp = profile.formulaHelp || 'n indica il numero che stiamo valutando. score significa semplicemente punteggio.';
     var example = profile.example || '';
-    var selection = profile.selection || 'I 90 numeri vengono ordinati per punteggio. I primi sei formano la proposta, salvo eventuali regole di equilibrio proprie del modello.';
-    var note = profile.note || 'Il punteggio e una preferenza interna del modello: serve a confrontare i numeri tra loro, non cambia la probabilita fisica dell estrazione.';
+    var selection = profile.selection || '';
+    var note = profile.note || '';
+    var limits = String(facts.LIMITI || '').trim();
     host.innerHTML = '<div class="cca-method-hero"><div><span class="cca-method-type">' + escapeHtml(familyLabel) + '</span><h2>Come lavora</h2></div></div>' +
       '<div class="cca-method-intro">' + summary.filter(Boolean).map(function (paragraph) { return '<p>' + escapeHtml(paragraph) + '</p>'; }).join('') + '</div>' +
-      '<section class="cca-scoring-factors"><h3>Cosa fa salire o scendere un numero</h3><ul>' + factors.filter(Boolean).map(function (item) { return '<li>' + escapeHtml(item) + '</li>'; }).join('') + '</ul></section>' +
-      '<section class="cca-scoring-calculation"><h3>Il calcolo, spiegato in modo semplice</h3>' + calculation.filter(Boolean).map(function (paragraph) { return '<p>' + escapeHtml(paragraph) + '</p>'; }).join('') + '</section>' +
+      '<section class="cca-scoring-factors"><h3>' + (Array.isArray(profile.factors) && profile.factors.length ? 'Cosa fa salire o scendere un numero' : 'Il metodo') + '</h3><ul>' + factors.filter(Boolean).map(function (item) { return '<li>' + escapeHtml(item) + '</li>'; }).join('') + '</ul></section>' +
+      (calculation.filter(Boolean).length ? '<section class="cca-scoring-calculation"><h3>Il calcolo, spiegato in modo semplice</h3>' + calculation.filter(Boolean).map(function (paragraph) { return '<p>' + escapeHtml(paragraph) + '</p>'; }).join('') + '</section>' : '') +
       (example ? '<section class="cca-scoring-example"><span>Esempio</span><p>' + escapeHtml(example) + '</p></section>' : '') +
       (formulas.length ? '<section class="cca-method-parameters"><h3>La formula in breve</h3><div>' + formulas.map(function (formula) { return '<code>' + escapeHtml(formula) + '</code>'; }).join('') + '</div><p class="cca-formula-note">' + escapeHtml(formulaHelp) + '</p></section>' : '') +
-      '<section class="cca-scoring-selection"><h3>Come sceglie i sei numeri</h3><p>' + escapeHtml(selection) + '</p></section>' +
-      '<section class="cca-method-limits"><span>Come leggere il risultato</span><p>' + escapeHtml(note) + '</p></section>';
+      (selection ? '<section class="cca-scoring-selection"><h3>Come sceglie i sei numeri</h3><p>' + escapeHtml(selection) + '</p></section>' : '') +
+      (limits ? '<section class="cca-method-limits"><span>Limiti</span><p>' + escapeHtml(limits) + '</p></section>' : '') +
+      (note ? '<section class="cca-method-limits"><span>Come leggere il risultato</span><p>' + escapeHtml(note) + '</p></section>' : '');
   }
 
   function renderHistory(text) {

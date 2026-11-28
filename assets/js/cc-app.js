@@ -372,7 +372,7 @@
         ${quick("Classifica", "Classifiche e confronto modelli", "/pages/algoritmi/")}
         ${quick("Backtest ROI", "Spesa e vincita stimata su tutti gli algoritmi", "pages/backtest-roi/")}
         ${quick("Proposte / Sestine", "Output aggregati dagli algoritmi", "pages/sestine-proposte/")}
-        ${quick("Analisi statistiche", "Frequenze, ritardi e pattern", "pages/analisi-statistiche/")}
+        ${quick("Metodo e dati", "Come nascono classifica e indici", "pages/laboratorio-tecnico/")}
         ${quick("Mercati CAX / CNX", "Borsa degli algoritmi e dei numeri", "pages/mercati/")}
       </div>
     `, "Home");
@@ -481,11 +481,11 @@
         <div class="cc-cube">LAB</div>
       </section>
       <div class="cc-grid cc-grid-2" style="margin-top:14px">
-        ${quick("Laboratorio tecnico", "Strumenti e documentazione avanzata", "pages/laboratorio-tecnico/")}
-        ${quick("Analisi statistiche", "Pattern, frequenze e anomalie", "pages/analisi-statistiche/")}
+        ${quick("Metodo e dati", "Come nascono classifica e indici", "pages/laboratorio-tecnico/")}
         ${quick("Mercati CAX / CNX", "Indici di algoritmi e numeri", "pages/mercati/")}
         ${quick("Storico estrazioni", "Archivio dati completo", "pages/storico-estrazioni/")}
-        ${quick("Classifica", "Confronto sintetico dei modelli", "/pages/algoritmi/")}
+        ${quick("Backtest ROI", "Spesa e vincita stimata su 12 mesi", "pages/backtest-roi/")}
+        ${quick("Consenso numerico", "Numeri proposti da più algoritmi", "pages/consenso/")}
       </div>
     `, "Laboratorio");
   }
@@ -499,7 +499,6 @@
       <div class="cc-grid cc-grid-2" style="margin-top:14px">
         ${quick("Privacy Policy", "Trattamento dei dati e diritti", "pages/privacy-policy/")}
         ${quick("Cookie Policy", "Cookie, consenso e preferenze", "pages/cookie-policy/")}
-        ${quick("Gestione consenso", "Impostazioni e policy consenso", "pages/consenso/")}
         ${quick("Gioco responsabile", "Disclaimer e assenza di garanzie", "pages/disclaimer/")}
         ${quick("Chi siamo e contatti", "Informazioni sul progetto", "pages/contatti-chi-siamo/")}
         ${quick("Termini di servizio", "Regole generali del sito", "pages/termini-servizio/")}

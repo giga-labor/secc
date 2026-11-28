@@ -15,7 +15,7 @@
     oracle: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9Zm-4 6 4-2 4 2-4 2Zm0 0v5l4 2 4-2V9"/></svg>',
     privacy: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.7 2.8 8.3 7 10 4.2-1.7 7-5.3 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-5"/></svg>'
   };
-  var titleMap = { proposte: 'Sestine consigliate', storico: 'Storico estrazioni', 'laboratorio-tecnico': 'Laboratorio tecnico', 'backtest-roi': 'Backtest ROI' };
+  var titleMap = { proposte: 'Sestine consigliate', storico: 'Storico estrazioni', 'laboratorio-tecnico': 'Metodo e dati', 'backtest-roi': 'Backtest ROI' };
 
   function esc(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function fetchJson(url, fallback) { return fetch(url, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : fallback; }).catch(function () { return fallback; }); }
@@ -56,7 +56,7 @@
       var cards=(data[0]||[]).filter(function(c){return c&&c.isActive!==false&&String(c.page||'').indexOf('pages/algoritmi/algs/')>=0;}).sort(function(a,b){return Number(b.rankingValue||0)-Number(a.rankingValue||0);});
       return Promise.all(cards.map(function(card){var base='/'+String(card.page||'').replace(/^\//,'').replace(/\/?$/,'/');return fetchJson(base+'out/snapshot.json',{}).then(function(s){return {card:card,snapshot:s};});})).then(function(rows){
         var contest=data[1]||{};
-        var content='<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Prossimo concorso</span><h1>#'+esc(contest.next_seq||'--')+'</h1><p>'+esc((contest.next_weekday||'')+' '+(contest.next_date||'')+' · '+(contest.next_time||''))+'</p></div><div class="cca-orbit-mark" aria-hidden="true">6</div></section>'+filters()+'<section class="cca-proposal-list">'+rows.filter(function(r){return Array.isArray(r.snapshot.proposal)&&r.snapshot.proposal.length===6;}).map(function(r,i){var f=family(r.card.macroGroup),trend=trendBadges(r.card);return '<a class="cca-card cca-proposal-card" data-family="'+f+'" href="/'+esc(String(r.card.page||'').replace(/^\//,''))+'"><div class="cca-proposal-meta"><span>'+(i+1).toString().padStart(2,'0')+'</span><div><h2>'+esc(title(r.card))+'</h2><small>'+esc(f)+'</small>'+trend+'</div><strong>'+Number(r.card.rankingValue||0).toLocaleString('it-IT',{maximumFractionDigits:1})+'%</strong></div><div class="cca-proposal">'+balls(r.snapshot.proposal)+'</div></a>';}).join('')+'</section>';
+        var content='<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Prossimo concorso</span><h1>#'+esc(contest.next_seq||'--')+'</h1><p>'+esc((contest.next_weekday||'')+' '+(contest.next_date||'')+' · '+(contest.next_time||''))+'</p></div><div class="cca-orbit-mark" aria-hidden="true">6</div></section>'+filters()+'<section class="cca-proposal-list">'+rows.filter(function(r){return (Array.isArray(r.snapshot.proposal)&&r.snapshot.proposal.length===6)||r.snapshot.sealed||r.snapshot.unavailable;}).map(function(r,i){var f=family(r.card.macroGroup),trend=trendBadges(r.card);return '<a class="cca-card cca-proposal-card" data-family="'+f+'" href="/'+esc(String(r.card.page||'').replace(/^\//,''))+'"><div class="cca-proposal-meta"><span>'+(i+1).toString().padStart(2,'0')+'</span><div><h2>'+esc(title(r.card))+'</h2><small>'+esc(f)+'</small>'+trend+'</div><strong>'+Number(r.card.rankingValue||0).toLocaleString('it-IT',{maximumFractionDigits:1})+'%</strong></div><div class="cca-proposal">'+(Array.isArray(r.snapshot.proposal)&&r.snapshot.proposal.length===6?balls(r.snapshot.proposal):'<span class="cca-proposal-empty">'+(r.snapshot.unavailable?'L’Oracolo è altrove, in questo momento':'Sigillata fino all’estrazione')+'</span>')+'</div></a>';}).join('')+'</section>';
         mount(content);bindFilters('.cca-proposal-card');
       });
     });
@@ -73,9 +73,26 @@
   }
 
   function laboratoryPage() {
-    Promise.all([fetchJson('../../data/precomputed/laboratorio-tecnico.json',{}),fetchJson('../../data/cards-index.json',[])]).then(function(data){var lab=data[0]||{},cards=(data[1]||[]).filter(function(c){return c&&c.isActive!==false&&String(c.page||'').indexOf('pages/algoritmi/algs/')>=0;});var k=lab.kpi||{};
-      var content='<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Base tecnica verificabile</span><h1>Laboratorio</h1><p>Metodo, metriche e limiti dei modelli attivi.</p></div><div class="cca-orbit-mark" aria-hidden="true">'+esc(lab.active_algorithms_count||cards.length)+'</div></section><section class="cca-lab-kpis"><div class="cca-card"><strong>'+esc(k.algoritmi_documentati||cards.length)+'</strong><span>Algoritmi documentati</span></div><div class="cca-card"><strong>'+esc(k.storico_analizzato_anni||'--')+'</strong><span>Anni analizzati</span></div><div class="cca-card"><strong>'+esc(k.famiglie_modelli||'--')+'</strong><span>Famiglie</span></div></section>'+filters()+'<section class="cca-lab-list">'+cards.sort(function(a,b){return Number(b.rankingValue||0)-Number(a.rankingValue||0);}).map(function(card){var f=family(card.macroGroup),entry=(lab.entries||[]).find(function(e){return String(e.page||'').toLowerCase().indexOf(String(card.page||'').replace(/^\//,'').toLowerCase())>=0;})||{},trend=trendBadges(card);return '<article class="cca-card cca-lab-card" data-family="'+f+'"><button type="button" data-lab-toggle><img src="/'+esc(String(card.page||'').replace(/^\//,'').replace(/\/?$/,'/'))+'img.webp" alt=""><span><strong>'+esc(title(card))+'</strong><small>'+esc(entry.scope||card.subtitle||'')+'</small>'+trend+'</span><b>'+Number(card.rankingValue||0).toLocaleString('it-IT',{maximumFractionDigits:1})+'%</b></button><div class="cca-lab-detail" hidden><p><strong>Metodo</strong>'+esc(entry.method||'Documentazione in aggiornamento.')+'</p><p><strong>Limiti</strong>'+esc(entry.limits||'Nessuna garanzia predittiva.')+'</p><a href="/'+esc(String(card.page||'').replace(/^\//,''))+'">Apri scheda completa</a></div></article>';}).join('')+'</section>';
-      mount(content);bindFilters('.cca-lab-card');body.querySelectorAll('[data-lab-toggle]').forEach(function(btn){btn.addEventListener('click',function(){var detail=btn.nextElementSibling;detail.hidden=!detail.hidden;});});
+    fetchJson('../../data/precomputed/laboratorio-tecnico.json', {}).then(function (lab) {
+      var k = lab.kpi || {}, d = lab.documentation || {}, rk = d.ranking || {}, dt = d.data || {}, ev = d.evidence || {}, fm = d.formulas || {};
+      function num(value) { return Number(value).toLocaleString('it-IT'); }
+      function block(heading, inner) { return '<section class="cca-card cca-pad"><h2 class="cca-section-label">' + esc(heading) + '</h2>' + inner + '</section>'; }
+      function formula(textValue) { return '<p><code>' + esc(textValue) + '</code></p>'; }
+      if (!rk.formula) {
+        mount('<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Base tecnica verificabile</span><h1>Metodo e dati</h1><p>Documentazione non disponibile al momento.</p></div></section>');
+        return;
+      }
+      var content =
+        '<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Base tecnica verificabile</span><h1>Metodo e dati</h1><p>Come nascono classifica e indici, da quali dati e con quali limiti.</p></div><div class="cca-orbit-mark" aria-hidden="true">' + esc(lab.active_algorithms_count || '') + '</div></section>' +
+        '<section class="cca-lab-kpis"><div class="cca-card"><strong>' + esc(k.algoritmi_documentati) + '</strong><span>Algoritmi documentati</span></div><div class="cca-card"><strong>' + esc(k.storico_analizzato_anni) + '</strong><span>Anni analizzati</span></div><div class="cca-card"><strong>' + esc(k.famiglie_modelli) + '</strong><span>Famiglie</span></div></section>' +
+        block('Come si legge la classifica', '<p>' + esc(rk.note || '') + '</p>' + formula(rk.formula) +
+          '<ul>' + (rk.components || []).map(function (c) { return '<li><strong>' + esc(c.name) + '</strong> (' + Math.round(Number(c.weight) * 100) + '%): ' + esc(c.text) + '</li>'; }).join('') + '</ul>') +
+        block('I dati', '<p>L\u2019archivio contiene <strong>' + num(dt.draws_count) + '</strong> estrazioni, dal ' + esc(dt.first_draw) + ' al ' + esc(dt.last_draw) + ' (ultimo concorso: n. ' + esc(dt.last_contest) + '). Fonte: ' + esc(dt.source) + ', aggiornata ' + esc(dt.update) + '.</p>') +
+        block('Gli indici dei mercati', '<p>CAX misura gli algoritmi e CNX i numeri da 1 a 90. Si calcolano cos\u00ec:</p>' + formula(fm.cax) + formula(fm.cnx) + '<p><a href="/pages/mercati/">Vai ai mercati CAX / CNX</a></p>') +
+        block('Cosa dicono i risultati', '<p>' + esc(ev.summary || '') + '</p>') +
+        block('Limiti', '<ul>' + (d.limits || []).map(function (item) { return '<li>' + esc(item) + '</li>'; }).join('') + '</ul>') +
+        '<p style="margin:16px 0 0"><a class="cc-link" href="/pages/algoritmi/">Vai agli algoritmi \u2192</a></p>';
+      mount(content);
     });
   }
   function roiBacktestPage() {
