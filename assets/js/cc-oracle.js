@@ -22,6 +22,12 @@
     });
   }
 
+  function cluesMarkup(clues) {
+    if (!Array.isArray(clues) || !clues.length) return '';
+    return '<ul class="cco-clues" aria-label="Indizi dell\u2019Oracolo" style="list-style:none;margin:6px auto 0;padding:0 24px;max-width:34rem;text-align:center;line-height:1.8;color:var(--text-muted,#aab4ad)">' +
+      clues.map(function (clue) { return '<li>' + esc(clue) + '</li>'; }).join('') + '</ul>';
+  }
+
   function highlightedSpeech(text, numbers) {
     var safe = esc(text);
     var choices = (numbers || []).map(Number).sort(function (a, b) { return b - a; }).join('|');
@@ -60,7 +66,7 @@
       '<main class="cco-page"><section class="cco-vision"><div class="cco-eyes" aria-hidden="true">' +
       '<div class="cco-portal oracle-wormhole"><canvas class="oracle-wormhole__canvas" data-wormhole-canvas width="1280" height="720"></canvas><div class="oracle-wormhole__vignette"></div></div>' +
       '<div class="cco-portal oracle-wormhole"><canvas class="oracle-wormhole__canvas" data-wormhole-canvas width="1280" height="720"></canvas><div class="oracle-wormhole__vignette"></div></div>' +
-      '</div><blockquote>' + highlightedSpeech(reading.oracle_speech, reading.promoted_numbers) + '</blockquote>' +
+      '</div><blockquote>' + highlightedSpeech(reading.oracle_speech, reading.promoted_numbers) + '</blockquote>' + cluesMarkup(reading.clues) +
       '<a class="cco-archive-link" href="/pages/oracle/archivio/" aria-label="Archivio delle previsioni dell\'oracolo">' +
       icons.archive + '<span>Consulta le rivelazioni passate</span></a></section></main>' +
       navigation() + '</div>';
