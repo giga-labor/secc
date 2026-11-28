@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 17:27:12",
+  "generated_at": "2026-11-28 17:37:31",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "number": 56,
-      "support": 8,
+      "support": 9,
       "algorithms": [
         "monte-carlo",
         "adaptive-ensemble",
@@ -48,20 +48,8 @@
         "neural-stat-fusion",
         "transformer-attention",
         "distribuzione",
-        "freq-classica"
-      ]
-    },
-    {
-      "number": 2,
-      "support": 7,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "adaptive-ensemble",
-        "distribuzione",
         "equilibra-gatto",
-        "equilibra-lepre"
+        "freq-classica"
       ]
     },
     {
@@ -78,6 +66,18 @@
       ]
     },
     {
+      "number": 18,
+      "support": 6,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 82,
       "support": 6,
       "algorithms": [
@@ -90,13 +90,13 @@
       ]
     },
     {
-      "number": 18,
+      "number": 2,
       "support": 4,
       "algorithms": [
         "bayesian-inference",
-        "markov-chain",
         "max-entropy",
-        "monte-carlo"
+        "monte-carlo",
+        "distribuzione"
       ]
     },
     {
@@ -114,7 +114,7 @@
       "algorithms": [
         "max-entropy",
         "astro-statistical",
-        "equilibra-gatto"
+        "equilibra-lepre"
       ]
     },
     {
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "number": 23,
+      "number": 31,
       "support": 2,
       "algorithms": [
         "coppia-correlazione",
@@ -168,11 +168,11 @@
       ]
     },
     {
-      "number": 50,
+      "number": 46,
       "support": 2,
       "algorithms": [
-        "transformer-attention",
-        "equilibra-gatto"
+        "equilibra-gatto",
+        "equilibra-lepre"
       ]
     },
     {
@@ -239,13 +239,6 @@
       ]
     },
     {
-      "number": 7,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 15,
       "support": 1,
       "algorithms": [
@@ -274,6 +267,13 @@
       ]
     },
     {
+      "number": 23,
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    {
       "number": 24,
       "support": 1,
       "algorithms": [
@@ -288,10 +288,10 @@
       ]
     },
     {
-      "number": 31,
+      "number": 30,
       "support": 1,
       "algorithms": [
-        "coppia-correlazione"
+        "equilibra-gatto"
       ]
     },
     {
@@ -330,10 +330,10 @@
       ]
     },
     {
-      "number": 54,
+      "number": 50,
       "support": 1,
       "algorithms": [
-        "equilibra-lepre"
+        "transformer-attention"
       ]
     },
     {
@@ -358,6 +358,13 @@
       ]
     },
     {
+      "number": 70,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 74,
       "support": 1,
       "algorithms": [
@@ -369,13 +376,6 @@
       "support": 1,
       "algorithms": [
         "lstm-sequenziale"
-      ]
-    },
-    {
-      "number": 81,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
       ]
     },
     {
