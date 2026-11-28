@@ -339,6 +339,9 @@
         <section class="cc-card cc-card-pad cc-contest">
           <div class="cc-kicker">Algoritmi bravi</div>
           <div class="cc-hit-badges">${[2, 3, 4, 5, 6].map((tier, i) => hitBadge(tier, i + 1)).join("")}</div>
+          ${[2, 3, 4, 5, 6].every((tier) => !(hitsBreakdown[tier] > 0)) && Number.isFinite(state.home?.best_hits_last_contest)
+            ? `<p class="cc-hit-note" style="margin:10px 0 0;color:var(--text-muted)">Nessun algoritmo ha indovinato 2 o pi\u00f9 numeri: il migliore ne ha indovinati ${state.home.best_hits_last_contest}.</p>`
+            : ""}
         </section>
       </div>
 
@@ -370,6 +373,7 @@
         ${quick("Backtest ROI", "Spesa e vincita stimata su tutti gli algoritmi", "pages/backtest-roi/")}
         ${quick("Proposte / Sestine", "Output aggregati dagli algoritmi", "pages/sestine-proposte/")}
         ${quick("Analisi statistiche", "Frequenze, ritardi e pattern", "pages/analisi-statistiche/")}
+        ${quick("Mercati CAX / CNX", "Borsa degli algoritmi e dei numeri", "pages/mercati/")}
       </div>
     `, "Home");
     jackpotConstellation(root.querySelector(".cc-jackpot"));
@@ -479,6 +483,7 @@
       <div class="cc-grid cc-grid-2" style="margin-top:14px">
         ${quick("Laboratorio tecnico", "Strumenti e documentazione avanzata", "pages/laboratorio-tecnico/")}
         ${quick("Analisi statistiche", "Pattern, frequenze e anomalie", "pages/analisi-statistiche/")}
+        ${quick("Mercati CAX / CNX", "Indici di algoritmi e numeri", "pages/mercati/")}
         ${quick("Storico estrazioni", "Archivio dati completo", "pages/storico-estrazioni/")}
         ${quick("Classifica", "Confronto sintetico dei modelli", "/pages/algoritmi/")}
       </div>
