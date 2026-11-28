@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 17:37:31",
+  "generated_at": "2026-11-28 17:50:33",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -152,26 +152,10 @@
       ]
     },
     {
-      "number": 31,
-      "support": 2,
-      "algorithms": [
-        "coppia-correlazione",
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 37,
       "support": 2,
       "algorithms": [
         "equilibra-elefante",
-        "equilibra-lepre"
-      ]
-    },
-    {
-      "number": 46,
-      "support": 2,
-      "algorithms": [
-        "equilibra-gatto",
         "equilibra-lepre"
       ]
     },
@@ -232,6 +216,13 @@
       ]
     },
     {
+      "number": 3,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 6,
       "support": 1,
       "algorithms": [
@@ -288,10 +279,10 @@
       ]
     },
     {
-      "number": 30,
+      "number": 31,
       "support": 1,
       "algorithms": [
-        "equilibra-gatto"
+        "coppia-correlazione"
       ]
     },
     {
@@ -320,6 +311,20 @@
       "support": 1,
       "algorithms": [
         "feedforward-feature"
+      ]
+    },
+    {
+      "number": 44,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    {
+      "number": 46,
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
       ]
     },
     {
@@ -358,7 +363,7 @@
       ]
     },
     {
-      "number": 70,
+      "number": 69,
       "support": 1,
       "algorithms": [
         "equilibra-gatto"
@@ -376,6 +381,13 @@
       "support": 1,
       "algorithms": [
         "lstm-sequenziale"
+      ]
+    },
+    {
+      "number": 76,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
       ]
     },
     {
