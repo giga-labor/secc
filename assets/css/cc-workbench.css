@@ -121,3 +121,6 @@
 @media (min-width: 900px) {
   .cc-workbench-migrated main.cc-privacy-page { padding-left: 88px !important; }
 }
+
+/* ---- Uniformita': riquadri equivalenti con la stessa dimensione ---- */
+.cca-proposal-card { min-height: 144px; }

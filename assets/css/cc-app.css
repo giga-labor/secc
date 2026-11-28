@@ -1035,3 +1035,12 @@ body::before {
     font-size: 2.15rem;
   }
 }
+
+/* ---- Uniformita': riquadri equivalenti con la stessa dimensione ---- */
+.cc-grid { align-items: stretch; }
+.cc-grid > a.cc-card { min-height: 124px; }
+/* Dentro una griglia la distanza la da' gap: il margine di .cc-card + .cc-card sfalsava le card successive alla prima */
+.cc-grid > .cc-card { margin-top: 0; }
+@media (min-width: 1020px) {
+  .cc-grid-desktop-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
