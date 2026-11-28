@@ -3,7 +3,7 @@
     "name": "Alti 46-90",
     "type": "metà",
     "cnx_f": 57.5,
-    "avg_cnx_a": 34.4,
+    "avg_cnx_a": 34.5,
     "dominant_phase": "stable",
     "numbers_count": 45
   },
@@ -35,7 +35,7 @@
     "name": "51-60",
     "type": "decina",
     "cnx_f": 51.2,
-    "avg_cnx_a": 33.2,
+    "avg_cnx_a": 33.4,
     "dominant_phase": "cold",
     "numbers_count": 10
   },
@@ -48,18 +48,18 @@
     "numbers_count": 45
   },
   {
-    "name": "71-80",
-    "type": "decina",
-    "cnx_f": 45.0,
-    "avg_cnx_a": 37.9,
-    "dominant_phase": "stable",
-    "numbers_count": 10
-  },
-  {
     "name": "41-50",
     "type": "decina",
     "cnx_f": 44.8,
     "avg_cnx_a": 36.9,
+    "dominant_phase": "stable",
+    "numbers_count": 10
+  },
+  {
+    "name": "71-80",
+    "type": "decina",
+    "cnx_f": 44.8,
+    "avg_cnx_a": 37.9,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
@@ -75,7 +75,7 @@
     "name": "11-20",
     "type": "decina",
     "cnx_f": 42.7,
-    "avg_cnx_a": 36.7,
+    "avg_cnx_a": 36.8,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
@@ -91,7 +91,7 @@
     "name": "61-70",
     "type": "decina",
     "cnx_f": 41.6,
-    "avg_cnx_a": 32.1,
+    "avg_cnx_a": 32.0,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
@@ -99,7 +99,7 @@
     "name": "1-10",
     "type": "decina",
     "cnx_f": 40.2,
-    "avg_cnx_a": 33.5,
+    "avg_cnx_a": 33.2,
     "dominant_phase": "falling",
     "numbers_count": 10
   }

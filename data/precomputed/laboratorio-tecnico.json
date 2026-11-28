@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:04:05.460016",
+  "generated_at": "2026-11-28T18:04:59.514026",
   "active_algorithms_count": 20,
   "kpi": {
     "algoritmi_documentati": 20,
@@ -56,7 +56,8 @@
       "algorithms": 20,
       "avg_edge_pct": -30.5,
       "above_chance": 1,
-      "contests_simulated": 4264
+      "contests_simulated": 4264,
+      "summary": "Ogni algoritmo è stato simulato concorso per concorso sullo storico (fino a 4264 concorsi). L'edge medio rispetto al caso è −30,5%: 1 algoritmo su 20 fa meglio del caso."
     },
     "formulas": {
       "cax": "CAX-A = Edge × 0,35 + Stabilità × 0,20 + Forma recente × 0,15 + Credibilità storica × 0,15 + Coerenza × 0,10 + Convergenza × 0,05 − Rischio × 0,20",
@@ -64,7 +65,6 @@
     },
     "limits": [
       "Le estrazioni sono eventi casuali: nessun algoritmo può garantire un risultato.",
-      "Sullo storico simulato gli algoritmi ottengono in media −30,5% rispetto al caso; 1 su 20 fa meglio del caso.",
       "I punteggi misurano le preferenze interne di ciascun modello, non la probabilità fisica dell'estrazione.",
       "L'Oracolo è un modello linguistico: la sua sestina resta sigillata fino all'estrazione."
     ]
