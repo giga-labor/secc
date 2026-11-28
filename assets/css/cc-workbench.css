@@ -124,3 +124,6 @@
 
 /* ---- Uniformita': riquadri equivalenti con la stessa dimensione ---- */
 .cca-proposal-card { min-height: 144px; }
+
+/* ---- Filtri: l'attributo hidden deve vincere su display:grid/block delle righe e delle schede ---- */
+[hidden] { display: none !important; }

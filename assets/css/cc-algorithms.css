@@ -518,3 +518,6 @@ html.cc-algorithm-migrated body[data-page-id] {
 /* ---- Uniformita': riquadri equivalenti con la stessa dimensione ---- */
 .cca-algorithm-row { min-height: 112px; }
 .cca-row-copy { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* ---- Filtri: l'attributo hidden deve vincere su display:grid/block delle righe e delle schede ---- */
+[hidden] { display: none !important; }

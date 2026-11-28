@@ -49,7 +49,7 @@
     document.documentElement.classList.add('cc-ui-ready');
   }
   function filters() { return '<div class="cca-filters" data-filters><button class="cca-filter is-active" data-family="all">Tutti</button><button class="cca-filter" data-family="statistica">Statistici</button><button class="cca-filter" data-family="neurale">AI & ML</button><button class="cca-filter" data-family="ibrido">Ibridi</button><button class="cca-filter" data-family="generativi">Generativi</button></div>'; }
-  function bindFilters(selector) { body.querySelectorAll('[data-family]').forEach(function(btn){btn.addEventListener('click',function(){body.querySelectorAll('[data-family]').forEach(function(x){x.classList.toggle('is-active',x===btn);});body.querySelectorAll(selector).forEach(function(row){row.hidden=btn.dataset.family!=='all'&&row.dataset.family!==btn.dataset.family;});});}); }
+  function bindFilters(selector) { body.querySelectorAll('[data-filters] [data-family]').forEach(function(btn){btn.addEventListener('click',function(){body.querySelectorAll('[data-filters] [data-family]').forEach(function(x){x.classList.toggle('is-active',x===btn);});body.querySelectorAll(selector).forEach(function(row){row.hidden=btn.dataset.family!=='all'&&row.dataset.family!==btn.dataset.family;});});}); }
 
   function proposalsPage() {
     Promise.all([fetchJson('../../data/cards-index.json',[]),fetchJson('../../data/next-draw.json',{})]).then(function(data){
