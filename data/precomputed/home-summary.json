@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:05:50.286646",
+  "generated_at": "2026-11-28T18:16:30.029679",
   "latest_draw": {
     "seq": 4296,
     "date": "27/11/2026",
@@ -13,6 +13,24 @@
     ]
   },
   "consensus_top": [
+    {
+      "number": 28,
+      "support": 12,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "feedforward-feature",
+        "distribuzione",
+        "equilibra-gatto",
+        "equilibra-lepre",
+        "freq-classica"
+      ]
+    },
     {
       "number": 85,
       "support": 12,
@@ -32,25 +50,8 @@
       ]
     },
     {
-      "number": 28,
-      "support": 11,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "adaptive-ensemble",
-        "astro-statistical",
-        "freq-delay-blend",
-        "neural-stat-fusion",
-        "feedforward-feature",
-        "distribuzione",
-        "equilibra-lepre",
-        "freq-classica"
-      ]
-    },
-    {
       "number": 56,
-      "support": 9,
+      "support": 8,
       "algorithms": [
         "monte-carlo",
         "adaptive-ensemble",
@@ -59,7 +60,6 @@
         "neural-stat-fusion",
         "transformer-attention",
         "distribuzione",
-        "equilibra-gatto",
         "freq-classica"
       ]
     },

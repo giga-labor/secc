@@ -196,7 +196,7 @@
   },
   {
     "number": 14,
-    "cnx_a": 31.2,
+    "cnx_a": 30.5,
     "phase": "stable",
     "delay": 0,
     "recent_hits": 4,
@@ -205,7 +205,7 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 0.0,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 51.0,
     "volatility": 49.4
   },
@@ -286,7 +286,7 @@
   },
   {
     "number": 20,
-    "cnx_a": 38.5,
+    "cnx_a": 39.3,
     "phase": "stable",
     "delay": 12,
     "recent_hits": 4,
@@ -295,7 +295,7 @@
     "deviation": 63.4,
     "phase_score": 50.0,
     "pressure": 26.7,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 48.2,
     "volatility": 45.8
   },
@@ -406,7 +406,7 @@
   },
   {
     "number": 28,
-    "cnx_a": 48.7,
+    "cnx_a": 49.4,
     "phase": "overexposed",
     "delay": 2,
     "recent_hits": 8,
@@ -415,7 +415,7 @@
     "deviation": 100.0,
     "phase_score": 20.0,
     "pressure": 4.4,
-    "consensus": 55.0,
+    "consensus": 60.0,
     "correlation": 49.2,
     "volatility": 48.7
   },
@@ -796,7 +796,7 @@
   },
   {
     "number": 54,
-    "cnx_a": 36.1,
+    "cnx_a": 36.9,
     "phase": "overexposed",
     "delay": 5,
     "recent_hits": 6,
@@ -805,7 +805,7 @@
     "deviation": 53.3,
     "phase_score": 20.0,
     "pressure": 11.1,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 52.8,
     "volatility": 45.2
   },
@@ -826,7 +826,7 @@
   },
   {
     "number": 56,
-    "cnx_a": 45.1,
+    "cnx_a": 44.4,
     "phase": "overexposed",
     "delay": 0,
     "recent_hits": 7,
@@ -835,7 +835,7 @@
     "deviation": 63.4,
     "phase_score": 20.0,
     "pressure": 0.0,
-    "consensus": 45.0,
+    "consensus": 40.0,
     "correlation": 57.8,
     "volatility": 46.7
   },
@@ -1096,7 +1096,7 @@
   },
   {
     "number": 74,
-    "cnx_a": 39.7,
+    "cnx_a": 38.9,
     "phase": "overexposed",
     "delay": 1,
     "recent_hits": 6,
@@ -1105,7 +1105,7 @@
     "deviation": 83.4,
     "phase_score": 20.0,
     "pressure": 2.2,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 50.8,
     "volatility": 49.3
   },

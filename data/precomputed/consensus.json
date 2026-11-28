@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-11-28 18:05:50",
+  "generated_at": "2026-11-28 18:16:30",
   "total_algorithms": 20,
   "consensus": [
+    {
+      "number": 28,
+      "support": 12,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "feedforward-feature",
+        "distribuzione",
+        "equilibra-gatto",
+        "equilibra-lepre",
+        "freq-classica"
+      ]
+    },
     {
       "number": 85,
       "support": 12,
@@ -21,25 +39,8 @@
       ]
     },
     {
-      "number": 28,
-      "support": 11,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "adaptive-ensemble",
-        "astro-statistical",
-        "freq-delay-blend",
-        "neural-stat-fusion",
-        "feedforward-feature",
-        "distribuzione",
-        "equilibra-lepre",
-        "freq-classica"
-      ]
-    },
-    {
       "number": 56,
-      "support": 9,
+      "support": 8,
       "algorithms": [
         "monte-carlo",
         "adaptive-ensemble",
@@ -48,7 +49,6 @@
         "neural-stat-fusion",
         "transformer-attention",
         "distribuzione",
-        "equilibra-gatto",
         "freq-classica"
       ]
     },
@@ -192,14 +192,6 @@
       ]
     },
     {
-      "number": 74,
-      "support": 2,
-      "algorithms": [
-        "freq-delay-blend",
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 78,
       "support": 2,
       "algorithms": [
@@ -239,13 +231,6 @@
       ]
     },
     {
-      "number": 14,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 15,
       "support": 1,
       "algorithms": [
@@ -257,6 +242,13 @@
       "support": 1,
       "algorithms": [
         "bayesian-inference"
+      ]
+    },
+    {
+      "number": 20,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
       ]
     },
     {
@@ -344,6 +336,13 @@
       ]
     },
     {
+      "number": 54,
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 57,
       "support": 1,
       "algorithms": [
@@ -369,6 +368,13 @@
       "support": 1,
       "algorithms": [
         "autoencoder-anomaly"
+      ]
+    },
+    {
+      "number": 74,
+      "support": 1,
+      "algorithms": [
+        "freq-delay-blend"
       ]
     },
     {
