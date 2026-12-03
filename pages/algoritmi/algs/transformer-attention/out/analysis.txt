@@ -1,5 +1,5 @@
 === TRANSFORMER ATTENTION ===
-Generato: 03/12/2026 23:27
+Generato: 03/12/2026 23:29
 Concorso di riferimento: 4296
 Sestina proposta: 38 - 41 - 50 - 56 - 82 - 85
 
@@ -9,19 +9,19 @@ Score atteso:     0.1050
 Edge:             -0.0400 (-38.09%)
 Stabilità:        51.6/100
 Forma recente:    43.6/100
-Confidenza camp.: 98.46%
+Confidenza camp.: 98.47%
 Profilo rischio:  MEDIO [GIALLO]
 
 --- NOTE ---
 Finestra: 30 estrazioni | Heads: 4
 
 Estrazioni con maggior peso attention:
-  posizione -1: [14, 22, 30, 38, 56, 85]
-  posizione -27: [4, 21, 30, 33, 38, 78]
-  posizione -4: [12, 30, 56, 62, 75, 88]
+  posizione -1: [4, 29, 58, 72, 76, 89]
+  posizione -3: [16, 19, 24, 58, 74, 87]
+  posizione -28: [4, 21, 30, 33, 38, 78]
 
 Top 10 per score attention:
-  38, 56, 85, 41, 50, 82, 13, 80, 30, 74
-Estrazioni analizzate: 4296
+  41, 82, 50, 56, 38, 85, 76, 80, 13, 24
+Estrazioni analizzate: 4297
 
 Generato automaticamente da ControlChaos Admin v4

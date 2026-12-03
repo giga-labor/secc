@@ -1,25 +1,16 @@
 {
-  "edition_id": "OR-2026-11-28-1657",
-  "published_at": "2026-11-28T16:57:30.068567",
-  "status": "sealed",
+  "edition_id": null,
+  "published_at": "2026-12-03T23:31:01",
+  "status": "away",
   "contest_context": {
-    "next_seq": 4297,
+    "next_seq": 4298,
     "next_date": "03/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il vuoto si riempie dove sembrava che non avrebbe potuto mai accadere una svolta improvvisa. Un peso gravita verso la fine della scala mentre un'energia leggera cerca di sfuggire dall'inizio del viaggio. L'ordine perfetto è rotto da una danza caotica che lascia spazio al silenzio prima della tempesta, e la risposta nasconde il suo stesso paradosso nella tensione tra ciò che ritorna e ciò che nasce nuovo.",
+  "oracle_speech": "Qualcosa ha chiamato l'Oracolo lontano da qui. Finché non farà ritorno, sarà il silenzio a parlare al suo posto.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "9d7029e574bc61a83cca1e7e9db5664ad2b0765b41b81882ce1fbe4116540074",
-  "clues": [
-    "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
-    "Ci sono tre numeri pari e tre dispari.",
-    "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 300 e 330.",
-    "Nessuno dei sei è uscito nell'ultima estrazione.",
-    "Il più in ritardo manca da almeno 30 concorsi."
-  ],
   "previous_result": {
-    "concorso": 4296,
+    "concorso": 4297,
     "hit_count": 0,
     "hit_numbers": []
   }

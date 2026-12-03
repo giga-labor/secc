@@ -2,17 +2,13 @@
   "hits_distribution": {
     "0": 2633,
     "1": 1236,
-    "2": 211,
+    "2": 212,
     "3": 14,
     "4": 0,
     "5": 0,
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4247,
-      "hits": 0
-    },
     {
       "contest": 4248,
       "hits": 1
@@ -208,14 +204,13 @@
     {
       "contest": 4296,
       "hits": 0
+    },
+    {
+      "contest": 4297,
+      "hits": 2
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4263,
-      "stability": 49.51,
-      "confidence": 0.0693
-    },
     {
       "contest": 4264,
       "stability": 49.52,
@@ -460,10 +455,15 @@
       "contest": 4296,
       "stability": 49.56,
       "confidence": 0.0692
+    },
+    {
+      "contest": 4297,
+      "stability": 49.52,
+      "confidence": 0.0693
     }
   ],
   "slug": "autoencoder-anomaly",
-  "draws_covered": 4094,
+  "draws_covered": 4095,
   "hit_distribution": {
     "labels": [
       "0",
@@ -477,13 +477,13 @@
     "values": [
       2633,
       1236,
-      211,
+      212,
       14,
       0,
       0,
       0
     ],
-    "total": 4094
+    "total": 4095
   },
   "number_frequency": {
     "labels": [
@@ -582,7 +582,7 @@
       118,
       227,
       59,
-      191,
+      192,
       276,
       212,
       174,
@@ -602,7 +602,7 @@
       595,
       325,
       389,
-      269,
+      270,
       391,
       134,
       596,
@@ -625,7 +625,7 @@
       152,
       146,
       516,
-      317,
+      318,
       334,
       296,
       112,
@@ -639,10 +639,10 @@
       323,
       287,
       223,
-      508,
+      509,
       184,
       362,
-      303,
+      304,
       584,
       237,
       319,
@@ -667,7 +667,7 @@
       155,
       151,
       174,
-      229,
+      230,
       207
     ]
   },
@@ -874,9 +874,9 @@
         "hits_gte2": 4
       },
       {
-        "label": "4001-4094",
-        "avg_hits": 0.33,
-        "hits_gte2": 4
+        "label": "4001-4095",
+        "avg_hits": 0.35,
+        "hits_gte2": 5
       }
     ],
     "window_size": 100

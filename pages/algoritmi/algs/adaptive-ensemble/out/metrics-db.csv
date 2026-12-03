@@ -1,13 +1,13 @@
 METRICA,VALORE,NOTE
-Concorsi analizzati,4264,Concorsi simulati dal 31 al 4296
+Concorsi analizzati,4265,Concorsi simulati dal 31 al 4297
 Media hit/sestina,0.47,Media numeri corretti per concorso
 Hit rate >= 2,6.5%,Percentuale concorsi con almeno 2 hit
 Hit rate >= 3,0.3%,Percentuale concorsi con almeno 3 hit
 Best streak,9,Massima sequenza di concorsi con almeno 1 hit
-Distribuzione hit 0-6,0: 2553 | 1: 1435 | 2: 263 | 3: 13 | 4: 0 | 5: 0 | 6: 0,"Conteggio concorsi con esattamente 0, 1, 2, 3, 4, 5 o 6 hit"
+Distribuzione hit 0-6,0: 2554 | 1: 1435 | 2: 263 | 3: 13 | 4: 0 | 5: 0 | 6: 0,"Conteggio concorsi con esattamente 0, 1, 2, 3, 4, 5 o 6 hit"
 Score osservato,0.0782,Punteggio ottenuto sullo storico
 Score atteso,0.1050,Punteggio atteso scegliendo a caso
-Edge,-0.0268,Differenza tra osservato e atteso
+Edge,-0.0269,Differenza tra osservato e atteso
 Stabilita',47.9,Costanza dei risultati nel tempo (0-100)
 Forma recente,43.6,Rendimento sugli ultimi concorsi (0-100)
 Confidenza campionaria,98.5,Affidabilita' statistica del campione (%)
