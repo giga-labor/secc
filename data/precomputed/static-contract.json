@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 23:31:11",
+  "generated_at": "2026-12-03 23:32:48",
   "ok": true,
   "active_algorithms": 20,
   "ranking_rows": 20,
@@ -9,62 +9,62 @@
     "data/modules-manifest.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:05"
+      "generated_at": "2026-12-03 23:32:43"
     },
     "data/cards-index.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:10"
+      "generated_at": "2026-12-03 23:32:47"
     },
     "data/jackpot.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:07"
+      "generated_at": "2026-12-03 23:32:44"
     },
     "data/next-draw.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:09"
+      "generated_at": "2026-12-03 23:32:47"
     },
     "data/numeri-stats.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:07"
+      "generated_at": "2026-12-03 23:32:44"
     },
     "data/precomputed/ranking.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:01"
+      "generated_at": "2026-12-03 23:32:40"
     },
     "data/precomputed/algorithm-sheets.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03T23:31:01"
+      "generated_at": "2026-12-03T23:32:41"
     },
     "data/precomputed/laboratorio-tecnico.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03T23:31:05.527952"
+      "generated_at": "2026-12-03T23:32:43.429397"
     },
     "data/precomputed/algorithms-data.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03T23:31:01"
+      "generated_at": "2026-12-03T23:32:41"
     },
     "data/precomputed/roi-backtest.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03T23:31:05.520668"
+      "generated_at": "2026-12-03T23:32:43.424487"
     },
     "data/precomputed/consensus.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03 23:31:01"
+      "generated_at": "2026-12-03 23:32:40"
     },
     "data/precomputed/home-summary.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-03T23:31:01.504895"
+      "generated_at": "2026-12-03T23:32:40.794717"
     }
   },
   "errors": [],

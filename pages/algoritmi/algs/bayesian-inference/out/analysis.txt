@@ -1,10 +1,10 @@
 === BAYESIAN INFERENCE ===
-Generato: 03/12/2026 23:29
-Concorso di riferimento: 4296
-Sestina proposta: 2 - 8 - 16 - 18 - 28 - 85
+Generato: 03/12/2026 23:31
+Concorso di riferimento: 4297
+Sestina proposta: 2 - 8 - 18 - 28 - 41 - 85
 
 --- METRICHE ---
-Score osservato:  0.0649
+Score osservato:  0.0648
 Score atteso:     0.1050
 Edge:             -0.0402 (-38.28%)
 Stabilità:        51.8/100
@@ -14,18 +14,18 @@ Profilo rischio:  MEDIO [GIALLO]
 
 --- NOTE ---
 Decay factor: 0.995 (le estrazioni recenti pesano di più)
-Entropia posterior: 4.4844 / 4.4998 (uniforme)
+Entropia posterior: 4.4841 / 4.4998 (uniforme)
 
 Top 10 per probabilità posterior:
-  85, 28, 18, 2, 8, 16, 56, 41, 74, 7
+  85, 28, 18, 2, 41, 8, 80, 16, 56, 74
 
 Dettaglio sestina:
-   2 → P(n) = 0.01447
-   8 → P(n) = 0.01390
-  16 → P(n) = 0.01365
-  18 → P(n) = 0.01647
-  28 → P(n) = 0.01686
-  85 → P(n) = 0.01778
-Estrazioni analizzate: 4297
+   2 → P(n) = 0.01440
+   8 → P(n) = 0.01384
+  18 → P(n) = 0.01639
+  28 → P(n) = 0.01678
+  41 → P(n) = 0.01426
+  85 → P(n) = 0.01770
+Estrazioni analizzate: 4298
 
 Generato automaticamente da ControlChaos Admin v4

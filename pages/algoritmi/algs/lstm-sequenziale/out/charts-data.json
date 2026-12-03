@@ -1,7 +1,7 @@
 {
   "hits_distribution": {
     "0": 2548,
-    "1": 1349,
+    "1": 1350,
     "2": 217,
     "3": 14,
     "4": 5,
@@ -9,10 +9,6 @@
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4248,
-      "hits": 1
-    },
     {
       "contest": 4249,
       "hits": 0
@@ -208,14 +204,13 @@
     {
       "contest": 4297,
       "hits": 0
+    },
+    {
+      "contest": 4298,
+      "hits": 1
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4264,
-      "stability": 48.15,
-      "confidence": 0.0744
-    },
     {
       "contest": 4265,
       "stability": 48.15,
@@ -460,10 +455,15 @@
       "contest": 4297,
       "stability": 48.16,
       "confidence": 0.0744
+    },
+    {
+      "contest": 4298,
+      "stability": 48.16,
+      "confidence": 0.0744
     }
   ],
   "slug": "lstm-sequenziale",
-  "draws_covered": 4094,
+  "draws_covered": 4095,
   "hit_distribution": {
     "labels": [
       "0",
@@ -476,14 +476,14 @@
     ],
     "values": [
       2521,
-      1339,
+      1340,
       215,
       14,
       5,
       0,
       0
     ],
-    "total": 4094
+    "total": 4095
   },
   "number_frequency": {
     "labels": [
@@ -619,7 +619,7 @@
       0,
       0,
       0,
-      1464,
+      1465,
       0,
       0,
       0,
@@ -641,7 +641,7 @@
       0,
       0,
       0,
-      4094,
+      4095,
       0,
       0,
       0,
@@ -653,18 +653,18 @@
       0,
       0,
       0,
-      2849,
+      2850,
       0,
       0,
       0,
-      4094,
+      4095,
       0,
       0,
       0,
       0,
       0,
-      4094,
-      4094,
+      4095,
+      4095,
       116,
       0,
       0,
@@ -874,8 +874,8 @@
         "hits_gte2": 4
       },
       {
-        "label": "4001-4094",
-        "avg_hits": 0.4,
+        "label": "4001-4095",
+        "avg_hits": 0.41,
         "hits_gte2": 3
       }
     ],

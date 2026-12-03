@@ -1,7 +1,7 @@
 {
   "hits_distribution": {
     "0": 2765,
-    "1": 1229,
+    "1": 1230,
     "2": 182,
     "3": 18,
     "4": 1,
@@ -9,10 +9,6 @@
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4248,
-      "hits": 0
-    },
     {
       "contest": 4249,
       "hits": 0
@@ -208,14 +204,13 @@
     {
       "contest": 4297,
       "hits": 0
+    },
+    {
+      "contest": 4298,
+      "hits": 1
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4264,
-      "stability": 50.46,
-      "confidence": 0.0655
-    },
     {
       "contest": 4265,
       "stability": 50.46,
@@ -460,10 +455,15 @@
       "contest": 4297,
       "stability": 50.42,
       "confidence": 0.0656
+    },
+    {
+      "contest": 4298,
+      "stability": 50.41,
+      "confidence": 0.0656
     }
   ],
   "slug": "markov-chain",
-  "draws_covered": 4195,
+  "draws_covered": 4196,
   "hit_distribution": {
     "labels": [
       "0",
@@ -476,14 +476,14 @@
     ],
     "values": [
       2765,
-      1229,
+      1230,
       182,
       18,
       1,
       0,
       0
     ],
-    "total": 4195
+    "total": 4196
   },
   "number_frequency": {
     "labels": [
@@ -580,12 +580,12 @@
     ],
     "values": [
       337,
-      181,
+      182,
       247,
       284,
       192,
       433,
-      187,
+      188,
       319,
       222,
       240,
@@ -630,15 +630,15 @@
       409,
       144,
       289,
-      401,
+      402,
       171,
       312,
       400,
-      316,
-      212,
+      317,
+      213,
       250,
       225,
-      212,
+      213,
       248,
       302,
       327,
@@ -879,8 +879,8 @@
         "hits_gte2": 5
       },
       {
-        "label": "4101-4195",
-        "avg_hits": 0.42,
+        "label": "4101-4196",
+        "avg_hits": 0.43,
         "hits_gte2": 6
       }
     ],
