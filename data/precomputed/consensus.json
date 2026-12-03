@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 18:21:53",
+  "generated_at": "2026-12-03 23:27:48",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -91,12 +91,13 @@
     },
     {
       "number": 18,
-      "support": 4,
+      "support": 5,
       "algorithms": [
         "bayesian-inference",
         "markov-chain",
         "max-entropy",
-        "monte-carlo"
+        "monte-carlo",
+        "astro-statistical"
       ]
     },
     {
@@ -189,14 +190,6 @@
       "algorithms": [
         "feedforward-feature",
         "equilibra-elefante"
-      ]
-    },
-    {
-      "number": 78,
-      "support": 2,
-      "algorithms": [
-        "markov-chain",
-        "astro-statistical"
       ]
     },
     {
@@ -382,6 +375,13 @@
       "support": 1,
       "algorithms": [
         "lstm-sequenziale"
+      ]
+    },
+    {
+      "number": 78,
+      "support": 1,
+      "algorithms": [
+        "markov-chain"
       ]
     },
     {
