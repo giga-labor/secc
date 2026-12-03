@@ -1,6 +1,6 @@
 {
   "hits_distribution": {
-    "0": 2790,
+    "0": 2791,
     "1": 1268,
     "2": 176,
     "3": 12,
@@ -9,10 +9,6 @@
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4249,
-      "hits": 1
-    },
     {
       "contest": 4250,
       "hits": 0
@@ -208,14 +204,13 @@
     {
       "contest": 4298,
       "hits": 1
+    },
+    {
+      "contest": 4299,
+      "hits": 0
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4265,
-      "stability": 51.55,
-      "confidence": 0.065
-    },
     {
       "contest": 4266,
       "stability": 51.55,
@@ -460,10 +455,15 @@
       "contest": 4298,
       "stability": 51.57,
       "confidence": 0.065
+    },
+    {
+      "contest": 4299,
+      "stability": 51.57,
+      "confidence": 0.065
     }
   ],
   "slug": "transformer-attention",
-  "draws_covered": 4246,
+  "draws_covered": 4247,
   "hit_distribution": {
     "labels": [
       "0",
@@ -475,7 +475,7 @@
       "6"
     ],
     "values": [
-      2790,
+      2791,
       1268,
       176,
       12,
@@ -483,7 +483,7 @@
       0,
       0
     ],
-    "total": 4246
+    "total": 4247
   },
   "number_frequency": {
     "labels": [
@@ -616,10 +616,10 @@
       212,
       150,
       272,
-      317,
+      318,
       353,
       210,
-      320,
+      321,
       294,
       271,
       215,
@@ -627,8 +627,8 @@
       284,
       331,
       333,
-      356,
-      190,
+      357,
+      191,
       238,
       362,
       255,
@@ -658,12 +658,12 @@
       359,
       257,
       377,
-      320,
+      321,
       295,
       390,
       352,
       236,
-      406,
+      407,
       286,
       272,
       297,
@@ -884,7 +884,7 @@
         "hits_gte2": 1
       },
       {
-        "label": "4201-4246",
+        "label": "4201-4247",
         "avg_hits": 0.43,
         "hits_gte2": 3
       }

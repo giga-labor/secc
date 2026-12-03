@@ -225,7 +225,7 @@
     }
   ],
   "slug": "oracle",
-  "draws_covered": 25,
+  "draws_covered": 26,
   "hit_distribution": {
     "labels": [
       "0",
@@ -237,7 +237,7 @@
       "6"
     ],
     "values": [
-      13,
+      14,
       10,
       2,
       0,
@@ -245,7 +245,7 @@
       0,
       0
     ],
-    "total": 25
+    "total": 26
   },
   "number_frequency": {
     "labels": [
@@ -436,8 +436,8 @@
   "hit_timeline": {
     "windows": [
       {
-        "label": "1-25",
-        "avg_hits": 0.56,
+        "label": "1-26",
+        "avg_hits": 0.54,
         "hits_gte2": 2
       }
     ],

@@ -2,13 +2,13 @@
   "proposal": [
     2,
     12,
+    16,
     18,
     28,
-    82,
     85
   ],
-  "generated_at": "2026-12-03T23:31:14.234159",
-  "contest_ref": 4298,
+  "generated_at": "2026-12-03T23:32:54.178637",
+  "contest_ref": 4299,
   "metrics": {
     "observed_score": 0.0619,
     "expected_score": 0.105,
@@ -19,9 +19,9 @@
     "sample_confidence": 98.47,
     "confidence": 0.0619,
     "risk": "medio",
-    "total_contests": 4246,
+    "total_contests": 4247,
     "hit_distribution": {
-      "0": 2850,
+      "0": 2851,
       "1": 1222,
       "2": 166,
       "3": 8,
@@ -29,10 +29,10 @@
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4246,
+    "draws_covered": 4247,
     "avg_hits": 0.37,
     "hit_rate_gte_2": 4.1,
     "best_streak": 8
   },
-  "last_seq": 4298
+  "last_seq": 4299
 }

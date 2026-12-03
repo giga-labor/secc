@@ -1,7 +1,7 @@
 === LSTM SEQUENZIALE ===
-Generato: 03/12/2026 23:31
-Concorso di riferimento: 4297
-Sestina proposta: 63 - 71 - 75 - 79 - 85 - 86
+Generato: 03/12/2026 23:32
+Concorso di riferimento: 4298
+Sestina proposta: 41 - 63 - 75 - 79 - 85 - 86
 
 --- METRICHE ---
 Score osservato:  0.0744
@@ -15,15 +15,15 @@ Profilo rischio:  MEDIO [GIALLO]
 --- NOTE ---
 Finestra sequenza: 20 estrazioni
 Top 10 per probabilità LSTM:
-  79, 85, 86, 63, 71, 75, 87, 41, 83, 56
+  79, 85, 86, 63, 41, 75, 71, 90, 87, 16
 
 Dettaglio sestina:
-  63 → P(n) = 0.0781
-  71 → P(n) = 0.0774
-  75 → P(n) = 0.0761
-  79 → P(n) = 0.0859
+  41 → P(n) = 0.0767
+  63 → P(n) = 0.0800
+  75 → P(n) = 0.0767
+  79 → P(n) = 0.0865
   85 → P(n) = 0.0812
-  86 → P(n) = 0.0811
-Estrazioni nel training: 4298
+  86 → P(n) = 0.0807
+Estrazioni nel training: 4299
 
 Generato automaticamente da ControlChaos Admin v4
