@@ -212,11 +212,6 @@
   ],
   "metrics_series": [
     {
-      "contest": 4267,
-      "stability": 51.54,
-      "confidence": 0.0651
-    },
-    {
       "contest": 4268,
       "stability": 51.54,
       "confidence": 0.0651
@@ -453,6 +448,11 @@
     },
     {
       "contest": 4299,
+      "stability": 51.58,
+      "confidence": 0.0649
+    },
+    {
+      "contest": 4300,
       "stability": 51.58,
       "confidence": 0.0649
     },

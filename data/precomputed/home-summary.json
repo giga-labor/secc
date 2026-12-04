@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:16:26.077504",
+  "generated_at": "2026-12-05T00:29:49.806676",
   "latest_draw": {
     "seq": 4300,
     "date": "04/12/2026",
@@ -134,25 +134,6 @@
       }
     },
     {
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "page": "pages/algoritmi/algs/oracle/",
-      "family": "oracle",
-      "ranking": 42.88,
-      "rankingContest": "4300",
-      "rankProfile": {
-        "edge": -0.0036,
-        "edgePercent": -3.43,
-        "observedScore": 0.1014,
-        "expectedScore": 0.105,
-        "stability": 46.5,
-        "recentForm": 47.61,
-        "sampleConfidence": 79.15,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
       "id": "lstm-sequenziale",
       "title": "LSTM Sequenziale",
       "page": "pages/algoritmi/algs/lstm-sequenziale/",
@@ -205,6 +186,25 @@
         "stability": 52.64,
         "recentForm": 35.71,
         "sampleConfidence": 98.47,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "coppia-correlazione",
+      "title": "Coppia Correlazione",
+      "page": "pages/algoritmi/algs/coppia-correlazione/",
+      "family": "statistici",
+      "ranking": 41.81,
+      "rankingContest": "4300",
+      "rankProfile": {
+        "edge": -0.0398,
+        "edgePercent": -37.9,
+        "observedScore": 0.0652,
+        "expectedScore": 0.105,
+        "stability": 51.88,
+        "recentForm": 35.71,
+        "sampleConfidence": 98.46,
         "risk": "medio",
         "label": "In osservazione"
       }

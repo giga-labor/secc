@@ -31,7 +31,7 @@
   },
   {
     "number": 3,
-    "cnx_a": 40.1,
+    "cnx_a": 39.3,
     "phase": "hot",
     "delay": 1,
     "recent_hits": 5,
@@ -40,7 +40,7 @@
     "deviation": 53.3,
     "phase_score": 90.0,
     "pressure": 2.2,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 42.4,
     "volatility": 50.7
   },
@@ -91,7 +91,7 @@
   },
   {
     "number": 7,
-    "cnx_a": 42.9,
+    "cnx_a": 42.2,
     "phase": "undervalued",
     "delay": 45,
     "recent_hits": 2,
@@ -100,7 +100,7 @@
     "deviation": 73.4,
     "phase_score": 65.0,
     "pressure": 100.0,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 42.4,
     "volatility": 47.5
   },
@@ -286,7 +286,7 @@
   },
   {
     "number": 20,
-    "cnx_a": 42.0,
+    "cnx_a": 41.2,
     "phase": "stable",
     "delay": 16,
     "recent_hits": 4,
@@ -295,13 +295,13 @@
     "deviation": 63.4,
     "phase_score": 50.0,
     "pressure": 35.6,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 55.4,
     "volatility": 45.8
   },
   {
     "number": 21,
-    "cnx_a": 27.7,
+    "cnx_a": 28.5,
     "phase": "falling",
     "delay": 17,
     "recent_hits": 2,
@@ -310,7 +310,7 @@
     "deviation": 43.3,
     "phase_score": 30.0,
     "pressure": 37.8,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 51.2,
     "volatility": 53.4
   },
@@ -376,7 +376,7 @@
   },
   {
     "number": 26,
-    "cnx_a": 32.4,
+    "cnx_a": 33.2,
     "phase": "stable",
     "delay": 11,
     "recent_hits": 4,
@@ -385,7 +385,7 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 24.4,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 45.0,
     "volatility": 45.1
   },
@@ -481,7 +481,7 @@
   },
   {
     "number": 33,
-    "cnx_a": 37.1,
+    "cnx_a": 37.9,
     "phase": "falling",
     "delay": 19,
     "recent_hits": 3,
@@ -490,7 +490,7 @@
     "deviation": 73.4,
     "phase_score": 30.0,
     "pressure": 42.2,
-    "consensus": 5.0,
+    "consensus": 10.0,
     "correlation": 47.1,
     "volatility": 46.7
   },
@@ -616,7 +616,7 @@
   },
   {
     "number": 42,
-    "cnx_a": 41.7,
+    "cnx_a": 41.0,
     "phase": "stable",
     "delay": 35,
     "recent_hits": 3,
@@ -625,7 +625,7 @@
     "deviation": 43.3,
     "phase_score": 50.0,
     "pressure": 77.8,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 47.6,
     "volatility": 51.0
   },
@@ -661,7 +661,7 @@
   },
   {
     "number": 45,
-    "cnx_a": 41.1,
+    "cnx_a": 41.8,
     "phase": "stable",
     "delay": 6,
     "recent_hits": 4,
@@ -670,7 +670,7 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 13.3,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 56.4,
     "volatility": 52.0
   },
@@ -736,7 +736,7 @@
   },
   {
     "number": 50,
-    "cnx_a": 29.4,
+    "cnx_a": 28.6,
     "phase": "overexposed",
     "delay": 6,
     "recent_hits": 6,
@@ -745,13 +745,13 @@
     "deviation": 53.3,
     "phase_score": 20.0,
     "pressure": 13.3,
-    "consensus": 15.0,
+    "consensus": 10.0,
     "correlation": 45.5,
     "volatility": 43.1
   },
   {
     "number": 51,
-    "cnx_a": 25.8,
+    "cnx_a": 26.5,
     "phase": "falling",
     "delay": 0,
     "recent_hits": 2,
@@ -760,7 +760,7 @@
     "deviation": 43.3,
     "phase_score": 30.0,
     "pressure": 0.0,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 55.3,
     "volatility": 42.9
   },
@@ -931,7 +931,7 @@
   },
   {
     "number": 63,
-    "cnx_a": 40.9,
+    "cnx_a": 41.7,
     "phase": "stable",
     "delay": 13,
     "recent_hits": 3,
@@ -940,13 +940,13 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 28.9,
-    "consensus": 10.0,
+    "consensus": 15.0,
     "correlation": 55.4,
     "volatility": 43.3
   },
   {
     "number": 64,
-    "cnx_a": 43.2,
+    "cnx_a": 43.9,
     "phase": "hot",
     "delay": 11,
     "recent_hits": 5,
@@ -955,13 +955,13 @@
     "deviation": 63.4,
     "phase_score": 90.0,
     "pressure": 24.4,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 49.7,
     "volatility": 49.6
   },
   {
     "number": 65,
-    "cnx_a": 37.4,
+    "cnx_a": 36.7,
     "phase": "rising",
     "delay": 33,
     "recent_hits": 2,
@@ -970,13 +970,13 @@
     "deviation": 3.2,
     "phase_score": 75.0,
     "pressure": 73.3,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 48.1,
     "volatility": 52.3
   },
   {
     "number": 66,
-    "cnx_a": 37.7,
+    "cnx_a": 37.0,
     "phase": "stable",
     "delay": 11,
     "recent_hits": 3,
@@ -985,13 +985,13 @@
     "deviation": 43.3,
     "phase_score": 50.0,
     "pressure": 24.4,
-    "consensus": 10.0,
+    "consensus": 5.0,
     "correlation": 51.2,
     "volatility": 46.7
   },
   {
     "number": 67,
-    "cnx_a": 18.4,
+    "cnx_a": 19.2,
     "phase": "stable",
     "delay": 1,
     "recent_hits": 2,
@@ -1000,7 +1000,7 @@
     "deviation": 33.3,
     "phase_score": 50.0,
     "pressure": 2.2,
-    "consensus": 10.0,
+    "consensus": 15.0,
     "correlation": 37.8,
     "volatility": 47.4
   },
@@ -1111,7 +1111,7 @@
   },
   {
     "number": 75,
-    "cnx_a": 34.5,
+    "cnx_a": 35.2,
     "phase": "stable",
     "delay": 1,
     "recent_hits": 3,
@@ -1120,13 +1120,13 @@
     "deviation": 53.3,
     "phase_score": 50.0,
     "pressure": 2.2,
-    "consensus": 10.0,
+    "consensus": 15.0,
     "correlation": 44.0,
     "volatility": 47.7
   },
   {
     "number": 76,
-    "cnx_a": 33.2,
+    "cnx_a": 32.4,
     "phase": "stable",
     "delay": 3,
     "recent_hits": 4,
@@ -1135,7 +1135,7 @@
     "deviation": 63.4,
     "phase_score": 50.0,
     "pressure": 6.7,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 44.5,
     "volatility": 49.3
   },
@@ -1201,7 +1201,7 @@
   },
   {
     "number": 81,
-    "cnx_a": 36.6,
+    "cnx_a": 37.3,
     "phase": "rising",
     "delay": 24,
     "recent_hits": 2,
@@ -1210,7 +1210,7 @@
     "deviation": 3.2,
     "phase_score": 75.0,
     "pressure": 53.3,
-    "consensus": 0.0,
+    "consensus": 5.0,
     "correlation": 55.9,
     "volatility": 48.6
   },
@@ -1231,7 +1231,7 @@
   },
   {
     "number": 83,
-    "cnx_a": 29.5,
+    "cnx_a": 28.7,
     "phase": "falling",
     "delay": 2,
     "recent_hits": 2,
@@ -1240,7 +1240,7 @@
     "deviation": 43.3,
     "phase_score": 30.0,
     "pressure": 4.4,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 53.3,
     "volatility": 47.1
   },
@@ -1306,7 +1306,7 @@
   },
   {
     "number": 88,
-    "cnx_a": 28.2,
+    "cnx_a": 27.5,
     "phase": "stable",
     "delay": 7,
     "recent_hits": 2,
@@ -1315,7 +1315,7 @@
     "deviation": 23.3,
     "phase_score": 50.0,
     "pressure": 15.6,
-    "consensus": 5.0,
+    "consensus": 0.0,
     "correlation": 47.6,
     "volatility": 47.6
   },

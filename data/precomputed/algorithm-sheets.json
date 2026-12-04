@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:16:26",
+  "generated_at": "2026-12-05T00:29:50",
   "count": 20,
   "sheets": {
     "bayesian-inference": {
@@ -8,7 +8,7 @@
       "title": "Bayesian Inference",
       "subtitle": "Prior uniforme aggiornato con estrazioni recenti — posterior pesata temporalmente",
       "family": "generativi",
-      "rank_position": 11,
+      "rank_position": 10,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -2640,7 +2640,7 @@
       "title": "Massima Entropia",
       "subtitle": "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias",
       "family": "generativi",
-      "rank_position": 6,
+      "rank_position": 5,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -3956,7 +3956,7 @@
       "title": "Monte Carlo",
       "subtitle": "Simulazione probabilistica su N scenari — frequenza empirica campionata",
       "family": "generativi",
-      "rank_position": 12,
+      "rank_position": 11,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -5272,7 +5272,7 @@
       "title": "Adaptive Ensemble",
       "subtitle": "Meta-algoritmo: combina tutti gli algoritmi attivi pesati per ranking corrente — gira per ultimo",
       "family": "ibridi",
-      "rank_position": 5,
+      "rank_position": 4,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -9220,14 +9220,14 @@
       "title": "Neural-Stat Fusion",
       "subtitle": "Late fusion LSTM + frequenza classica con pesi adattativi da ranking recente",
       "family": "ibridi",
-      "rank_position": 9,
+      "rank_position": 8,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
       "proposal": [
         24,
         41,
-        50,
+        63,
         75,
         80,
         85
@@ -10536,7 +10536,7 @@
       "title": "Autoencoder Anomaly",
       "subtitle": "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo",
       "family": "neurali",
-      "rank_position": 10,
+      "rank_position": 9,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -13168,7 +13168,7 @@
       "title": "LSTM Sequenziale",
       "subtitle": "Rete ricorrente LSTM addestrata su sequenze di estrazioni — predice probabilità per ogni numero",
       "family": "neurali",
-      "rank_position": 4,
+      "rank_position": 3,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -14484,7 +14484,7 @@
       "title": "Transformer Attention",
       "subtitle": "Self-attention su finestra recente — pesa le estrazioni passate in modo differenziale",
       "family": "neurali",
-      "rank_position": 8,
+      "rank_position": 7,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -15800,7 +15800,7 @@
       "title": "L'Oracolo",
       "subtitle": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
       "family": "oracle",
-      "rank_position": 3,
+      "rank_position": 12,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -16600,7 +16600,7 @@
         ]
       },
       "metrics": {
-        "ranking_stability_pct": 46,
+        "ranking_stability_pct": 47,
         "avg_hits": "0.52",
         "hit_rate_gte_2": "7.4%",
         "hit_rate_gte_3": "0.0%",
@@ -16611,8 +16611,7 @@
         "intro": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
         "observed_results": "Su 27 concorsi simulati: media 0.52 numeri indovinati per sestina."
       },
-      "sealed": true,
-      "unavailable": true
+      "sealed": true
     },
     "coppia-correlazione": {
       "slug": "coppia-correlazione",
@@ -16620,7 +16619,7 @@
       "title": "Coppia Correlazione",
       "subtitle": "Coppie e terzine statisticamente correlate — sestina costruita dal nucleo più forte",
       "family": "statistici",
-      "rank_position": 7,
+      "rank_position": 6,
       "is_active": true,
       "access_tier": "free",
       "last_updated": "04/12/2026",
@@ -20573,12 +20572,12 @@
       "access_tier": "free",
       "last_updated": "04/12/2026",
       "proposal": [
-        3,
-        65,
-        66,
+        21,
+        26,
+        45,
         67,
-        76,
-        83
+        75,
+        81
       ],
       "performance": {
         "label": "Performance - ultimi 40 concorsi",
@@ -21890,11 +21889,11 @@
       "last_updated": "04/12/2026",
       "proposal": [
         6,
-        7,
-        20,
-        42,
+        33,
+        51,
         57,
-        88
+        64,
+        67
       ],
       "performance": {
         "label": "Performance - ultimi 40 concorsi",

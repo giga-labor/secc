@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 00:16:26",
+  "generated_at": "2026-12-05 00:29:49",
   "active_algorithms_count": 20,
   "rows": [
     {
@@ -36,25 +36,6 @@
         "stability": 51.78,
         "recentForm": 39.68,
         "sampleConfidence": 98.47,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "page": "pages/algoritmi/algs/oracle/",
-      "family": "oracle",
-      "ranking": 42.88,
-      "rankingContest": "4300",
-      "rankProfile": {
-        "edge": -0.0036,
-        "edgePercent": -3.43,
-        "observedScore": 0.1014,
-        "expectedScore": 0.105,
-        "stability": 46.5,
-        "recentForm": 47.61,
-        "sampleConfidence": 79.15,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -226,6 +207,25 @@
         "stability": 51.58,
         "recentForm": 27.77,
         "sampleConfidence": 98.47,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "page": "pages/algoritmi/algs/oracle/",
+      "family": "oracle",
+      "ranking": 38.91,
+      "rankingContest": "4300",
+      "rankProfile": {
+        "edge": -0.0186,
+        "edgePercent": -17.71,
+        "observedScore": 0.0864,
+        "expectedScore": 0.105,
+        "stability": 47.44,
+        "recentForm": 35.71,
+        "sampleConfidence": 80.75,
         "risk": "medio",
         "label": "In osservazione"
       }
