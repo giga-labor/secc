@@ -2,7 +2,7 @@
   {
     "family": "neurali",
     "algorithms_count": 4,
-    "cax_f": 38.9,
+    "cax_f": 38.4,
     "avg_edge_index": 35.0,
     "avg_stability_index": 45.2,
     "avg_risk_index": 57.5
@@ -18,7 +18,7 @@
   {
     "family": "ibridi",
     "algorithms_count": 4,
-    "cax_f": 35.5,
+    "cax_f": 35.0,
     "avg_edge_index": 16.3,
     "avg_stability_index": 50.3,
     "avg_risk_index": 50.0
@@ -26,7 +26,7 @@
   {
     "family": "generativi",
     "algorithms_count": 4,
-    "cax_f": 33.5,
+    "cax_f": 33.1,
     "avg_edge_index": 11.2,
     "avg_stability_index": 51.6,
     "avg_risk_index": 50.0
@@ -34,7 +34,7 @@
   {
     "family": "statistici",
     "algorithms_count": 7,
-    "cax_f": 30.3,
+    "cax_f": 30.0,
     "avg_edge_index": 13.2,
     "avg_stability_index": 50.7,
     "avg_risk_index": 50.0

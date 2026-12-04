@@ -1,14 +1,14 @@
 === MASSIMA ENTROPIA ===
-Generato: 03/12/2026 23:32
-Concorso di riferimento: 4298
-Sestina proposta: 2 - 12 - 16 - 18 - 28 - 85
+Generato: 05/12/2026 00:14
+Concorso di riferimento: 4299
+Sestina proposta: 2 - 12 - 18 - 24 - 28 - 85
 
 --- METRICHE ---
 Score osservato:  0.0619
 Score atteso:     0.1050
 Edge:             -0.0431 (-41.04%)
 Stabilità:        52.6/100
-Forma recente:    39.7/100
+Forma recente:    35.7/100
 Confidenza camp.: 98.47%
 Profilo rischio:  MEDIO [GIALLO]
 
@@ -18,16 +18,16 @@ Entropia uniforme (max teorico): 4.4998
 Entropia relativa: 100.0%
 
 Top 10 per probabilità MaxEnt:
-  18, 28, 85, 12, 2, 16, 24, 41, 78, 82
+  28, 85, 12, 18, 24, 2, 16, 41, 78, 82
 
 Dettaglio sestina:
    2 → P(n) = 0.01141
   12 → P(n) = 0.01162
-  16 → P(n) = 0.01141
-  18 → P(n) = 0.01173
+  18 → P(n) = 0.01162
+  24 → P(n) = 0.01152
   28 → P(n) = 0.01173
   85 → P(n) = 0.01173
 Finestra vincoli: 90 estrazioni
-Estrazioni analizzate: 4299
+Estrazioni analizzate: 4300
 
 Generato automaticamente da ControlChaos Admin v4
