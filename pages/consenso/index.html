@@ -36,8 +36,6 @@
   <title>Consenso Numerico - SuperEnalotto Control Chaos</title>
   <meta name="description" content="Griglia di consenso numerico SECC: scopri quali numeri 1-90 sono proposti da più algoritmi attivi per il prossimo concorso SuperEnalotto.">
   <link rel="canonical" href="https://www.superenalottocc.it/pages/consenso/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <meta name="view-transition" content="same-origin">
   <script src="../../assets/js/ga4.js?v=01.05.000" defer></script>
   <link rel="stylesheet" href="../../assets/css/tailwind.generated.css?v=01.05.000">
@@ -183,7 +181,7 @@
   <link rel="stylesheet" href="/assets/css/cc-site-shell.css?v=02.00.012">
   <script src="/assets/js/cc-site-shell.js?v=02.00.030" defer></script>
 </head>
-<script src="../../assets/js/v8-inner-chrome.js?v=02.00.030" defer></script>
+<script src="../../assets/js/v8-inner-chrome.js?v=02.00.034" defer></script>
 <body class="min-h-screen bg-midnight text-white theme-cosmic motion-balanced cc-final-look cc-redesign cc-neo" id="top" data-page-id="consenso" data-style-lock="final">
 
   <main class="content-box mx-auto max-w-4xl px-4 py-10" style="padding-top: calc(var(--fixed-header-offset, 88px) + 2rem)">
@@ -435,8 +433,25 @@
       }
     }
 
+    // Il file consensus.json (admin/agents/output_builder/writers/consensus.py) espone una lista
+    // "consensus" dei soli numeri con almeno un voto. La pagina lavora con una mappa 1-90
+    // ("numbers") e una classifica ("top"): le ricavo qui, senza calcolare nulla di nuovo.
+    function normalizeConsensus(data) {
+      if (!data) return data;
+      var list = Array.isArray(data.consensus) ? data.consensus : [];
+      var numbers = data.numbers;
+      if (!numbers) {
+        numbers = {};
+        list.forEach(function (item) {
+          numbers[String(item.number)] = { support: item.support || 0, algorithms: item.algorithms || [] };
+        });
+      }
+      var top = data.top || list.slice().sort(function (a, b) { return (b.support || 0) - (a.support || 0); });
+      return Object.assign({}, data, { numbers: numbers, top: top });
+    }
+
     async function init() {
-      var consensusData = await fetchJson('data/precomputed/consensus.json');
+      var consensusData = normalizeConsensus(await fetchJson('data/precomputed/consensus.json'));
       var algData = await fetchJson('data/precomputed/algorithms-data.json');
       if (!consensusData) {
         var grid = document.getElementById('consenso-grid');

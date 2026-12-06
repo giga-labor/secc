@@ -205,7 +205,7 @@ if (!canvases.length) {
       // niente sincronismo perfetto al 100% ma sempre ancorato allo stesso bersaglio (no strabismo).
       const eyeSeed = eyeIndex * 91.7 + 13.1;
       const eyeLerp = 0.032 + (Math.sin(eyeSeed) * 0.5 + 0.5) * 0.022;
-      const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js');
+      const THREE = await import('/assets/vendor/three/three.module.min.js?v=161');
 
       const perf0 = CCP.profile();
       const renderer = new THREE.WebGLRenderer({ canvas, antialias: perf0.aa, alpha: true, powerPreference: perf0.level === 2 ? 'high-performance' : 'default' });

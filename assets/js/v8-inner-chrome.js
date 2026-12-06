@@ -658,11 +658,11 @@
 
   // ── FONT V8 (BioRhyme + DM Mono) ──
   onHead(function () {
-    if (!document.getElementById('v8skin-fonts')) {
+    if (!document.getElementById('v8skin-fonts') && !document.querySelector('link[href*="/assets/fonts/fonts.css"]')) {
       var f = document.createElement('link');
       f.id = 'v8skin-fonts';
       f.rel = 'stylesheet';
-      f.href = 'https://fonts.googleapis.com/css2?family=BioRhyme:wght@300;700;800&family=DM+Mono:wght@300;400;500&display=swap';
+      f.href = '/assets/fonts/fonts.css?v=1';
       document.head.appendChild(f);
     }
     if (!document.getElementById('v8skin-css')) {

@@ -57,17 +57,20 @@
   function startWormhole() {
     function boot() {
       var script = document.createElement('script');
-      script.src = '../../assets/js/oracle-wormhole.js?v=02.00.030';
+      script.src = '../../assets/js/oracle-wormhole.js?v=02.00.031';
       script.defer = true;
       body.appendChild(script);
     }
     if (window.CCPerf) return boot();
-    var perf = document.createElement('script');
-    perf.id = 'cc-perf-js';
-    perf.src = '../../assets/js/cc-perf.js?v=02.00.030';
-    perf.onload = boot;
-    perf.onerror = boot;
-    document.head.appendChild(perf);
+    var perf = document.getElementById('cc-perf-js');
+    if (!perf) {
+      perf = document.createElement('script');
+      perf.id = 'cc-perf-js';
+      perf.src = '../../assets/js/cc-perf.js?v=02.00.030';
+      document.head.appendChild(perf);
+    }
+    perf.addEventListener('load', boot);
+    perf.addEventListener('error', boot);
   }
 
   function render(reading) {
