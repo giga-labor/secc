@@ -1,7 +1,7 @@
 === FEEDFORWARD FEATURE ===
-Generato: 05/12/2026 00:28
+Generato: 06/12/2026 14:28
 Concorso di riferimento: 4300
-Sestina proposta: 9 - 25 - 28 - 33 - 66 - 86
+Sestina proposta: 9 - 25 - 28 - 37 - 75 - 86
 
 --- METRICHE ---
 Score osservato:  0.1483
@@ -15,15 +15,15 @@ Profilo rischio:  ALTO [ROSSO]
 --- NOTE ---
 Feature: frequenze 30/90/180 + ritardi + parità + range (450-dim)
 Top 10 per probabilità MLP:
-  9, 86, 33, 28, 25, 66, 37, 59, 75, 52
+  9, 86, 25, 75, 37, 28, 59, 77, 66, 33
 
 Dettaglio sestina:
-   9 → P(n) = 0.1117
-  25 → P(n) = 0.0992
-  28 → P(n) = 0.0992
-  33 → P(n) = 0.0996
-  66 → P(n) = 0.0964
-  86 → P(n) = 0.1097
-Estrazioni nel training: 4300
+   9 → P(n) = 0.1134
+  25 → P(n) = 0.0941
+  28 → P(n) = 0.0924
+  37 → P(n) = 0.0930
+  75 → P(n) = 0.0938
+  86 → P(n) = 0.1081
+Estrazioni nel training: 4301
 
 Generato automaticamente da ControlChaos Admin v4

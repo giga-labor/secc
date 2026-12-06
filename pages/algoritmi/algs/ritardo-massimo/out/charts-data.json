@@ -1,6 +1,6 @@
 {
   "hits_distribution": {
-    "0": 2766,
+    "0": 2767,
     "1": 1251,
     "2": 215,
     "3": 15,
@@ -9,10 +9,6 @@
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4251,
-      "hits": 0
-    },
     {
       "contest": 4252,
       "hits": 0
@@ -208,14 +204,13 @@
     {
       "contest": 4300,
       "hits": 0
+    },
+    {
+      "contest": 4301,
+      "hits": 0
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4268,
-      "stability": 49.54,
-      "confidence": 0.068
-    },
     {
       "contest": 4269,
       "stability": 49.54,
@@ -460,10 +455,15 @@
       "contest": 4300,
       "stability": 49.54,
       "confidence": 0.0679
+    },
+    {
+      "contest": 4301,
+      "stability": 49.54,
+      "confidence": 0.0679
     }
   ],
   "slug": "ritardo-massimo",
-  "draws_covered": 4248,
+  "draws_covered": 4249,
   "hit_distribution": {
     "labels": [
       "0",
@@ -475,7 +475,7 @@
       "6"
     ],
     "values": [
-      2766,
+      2767,
       1251,
       215,
       15,
@@ -483,7 +483,7 @@
       0,
       0
     ],
-    "total": 4248
+    "total": 4249
   },
   "number_frequency": {
     "labels": [
@@ -584,16 +584,16 @@
       342,
       413,
       383,
-      191,
+      192,
       195,
-      300,
-      247,
+      301,
+      248,
       141,
       262,
       413,
       273,
       355,
-      273,
+      274,
       211,
       237,
       300,
@@ -605,7 +605,7 @@
       284,
       175,
       230,
-      292,
+      293,
       208,
       275,
       204,
@@ -614,7 +614,7 @@
       264,
       370,
       144,
-      409,
+      410,
       328,
       241,
       403,
@@ -884,8 +884,8 @@
         "hits_gte2": 1
       },
       {
-        "label": "4201-4248",
-        "avg_hits": 0.4,
+        "label": "4201-4249",
+        "avg_hits": 0.39,
         "hits_gte2": 3
       }
     ],

@@ -1,26 +1,26 @@
 === MARKOV CHAIN ===
-Generato: 05/12/2026 00:28
+Generato: 06/12/2026 14:28
 Concorso di riferimento: 4300
-Sestina proposta: 16 - 18 - 25 - 55 - 63 - 90
+Sestina proposta: 8 - 18 - 30 - 33 - 61 - 69
 
 --- METRICHE ---
 Score osservato:  0.0656
 Score atteso:     0.1050
 Edge:             -0.0394 (-37.52%)
 Stabilità:        50.4/100
-Forma recente:    43.6/100
+Forma recente:    35.7/100
 Confidenza camp.: 98.46%
 Profilo rischio:  MEDIO [GIALLO]
 
 --- NOTE ---
-Ultima estrazione (seme): 23 - 24 - 39 - 43 - 51 - 58
+Ultima estrazione (seme): 3 - 4 - 21 - 26 - 67 - 79
 
 Top 10 per score transizione:
-  25, 18, 55, 90, 16, 63, 2, 26, 64, 56
+  8, 61, 69, 18, 30, 33, 10, 38, 12, 20
 
 La sestina è costruita sui numeri con la maggiore probabilità
 di comparire insieme ai numeri dell'ultima estrazione.
 Finestra di addestramento: 300 estrazioni
-Estrazioni analizzate: 4300
+Estrazioni analizzate: 4301
 
 Generato automaticamente da ControlChaos Admin v4

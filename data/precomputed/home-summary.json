@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T00:29:49.806676",
+  "generated_at": "2026-12-06T14:28:57.635059",
   "latest_draw": {
-    "seq": 4300,
-    "date": "04/12/2026",
+    "seq": 4301,
+    "date": "05/12/2026",
     "nums": [
-      23,
-      24,
-      39,
-      43,
-      51,
-      58
+      3,
+      4,
+      21,
+      26,
+      67,
+      79
     ]
   },
   "consensus_top": [
@@ -58,58 +58,77 @@
       ]
     },
     {
-      "number": 24,
+      "number": 41,
       "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "distribuzione",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 24,
+      "support": 6,
       "algorithms": [
         "max-entropy",
         "adaptive-ensemble",
         "freq-delay-blend",
         "neural-stat-fusion",
         "autoencoder-anomaly",
-        "transformer-attention",
         "freq-classica"
       ]
     },
     {
-      "number": 41,
-      "support": 6,
-      "algorithms": [
-        "bayesian-inference",
-        "adaptive-ensemble",
-        "astro-statistical",
-        "neural-stat-fusion",
-        "distribuzione",
-        "freq-classica"
-      ]
-    },
-    {
-      "number": 80,
+      "number": 75,
       "support": 5,
       "algorithms": [
         "adaptive-ensemble",
         "neural-stat-fusion",
-        "transformer-attention",
-        "coppia-correlazione",
-        "freq-classica"
+        "feedforward-feature",
+        "lstm-sequenziale",
+        "equilibra-lepre"
       ]
     }
   ],
   "ranking_top": [
     {
-      "id": "markov-chain",
-      "title": "Markov Chain",
-      "page": "pages/algoritmi/algs/markov-chain/",
-      "family": "generativi",
-      "ranking": 44.08,
-      "rankingContest": "4300",
+      "id": "lstm-sequenziale",
+      "title": "LSTM Sequenziale",
+      "page": "pages/algoritmi/algs/lstm-sequenziale/",
+      "family": "neurali",
+      "ranking": 43.47,
+      "rankingContest": "4301",
       "rankProfile": {
-        "edge": -0.0394,
-        "edgePercent": -37.52,
-        "observedScore": 0.0656,
+        "edge": -0.0305,
+        "edgePercent": -29.05,
+        "observedScore": 0.0745,
         "expectedScore": 0.105,
-        "stability": 50.42,
+        "stability": 48.17,
         "recentForm": 43.64,
-        "sampleConfidence": 98.46,
+        "sampleConfidence": 98.45,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "autoencoder-anomaly",
+      "title": "Autoencoder Anomaly",
+      "page": "pages/algoritmi/algs/autoencoder-anomaly/",
+      "family": "neurali",
+      "ranking": 42.45,
+      "rankingContest": "4301",
+      "rankProfile": {
+        "edge": -0.0357,
+        "edgePercent": -34.0,
+        "observedScore": 0.0693,
+        "expectedScore": 0.105,
+        "stability": 49.53,
+        "recentForm": 39.68,
+        "sampleConfidence": 98.44,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -119,35 +138,35 @@
       "title": "Frequenza Classica",
       "page": "pages/algoritmi/algs/freq-classica/",
       "family": "statistici",
-      "ranking": 43.16,
-      "rankingContest": "4300",
+      "ranking": 41.77,
+      "rankingContest": "4301",
       "rankProfile": {
         "edge": -0.0397,
         "edgePercent": -37.81,
         "observedScore": 0.0653,
         "expectedScore": 0.105,
         "stability": 51.78,
-        "recentForm": 39.68,
+        "recentForm": 35.71,
         "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
       }
     },
     {
-      "id": "lstm-sequenziale",
-      "title": "LSTM Sequenziale",
-      "page": "pages/algoritmi/algs/lstm-sequenziale/",
-      "family": "neurali",
-      "ranking": 42.08,
-      "rankingContest": "4300",
+      "id": "markov-chain",
+      "title": "Markov Chain",
+      "page": "pages/algoritmi/algs/markov-chain/",
+      "family": "generativi",
+      "ranking": 41.3,
+      "rankingContest": "4301",
       "rankProfile": {
-        "edge": -0.0306,
-        "edgePercent": -29.14,
-        "observedScore": 0.0744,
+        "edge": -0.0394,
+        "edgePercent": -37.52,
+        "observedScore": 0.0656,
         "expectedScore": 0.105,
-        "stability": 48.17,
-        "recentForm": 39.68,
-        "sampleConfidence": 98.45,
+        "stability": 50.42,
+        "recentForm": 35.71,
+        "sampleConfidence": 98.46,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -157,15 +176,15 @@
       "title": "Adaptive Ensemble",
       "page": "pages/algoritmi/algs/adaptive-ensemble/",
       "family": "ibridi",
-      "ranking": 42.07,
-      "rankingContest": "4300",
+      "ranking": 40.68,
+      "rankingContest": "4301",
       "rankProfile": {
         "edge": -0.0269,
         "edgePercent": -25.62,
         "observedScore": 0.0781,
         "expectedScore": 0.105,
         "stability": 47.92,
-        "recentForm": 39.68,
+        "recentForm": 35.71,
         "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
@@ -176,48 +195,29 @@
       "title": "Massima Entropia",
       "page": "pages/algoritmi/algs/max-entropy/",
       "family": "generativi",
-      "ranking": 42.01,
-      "rankingContest": "4300",
+      "ranking": 40.62,
+      "rankingContest": "4301",
       "rankProfile": {
         "edge": -0.0431,
         "edgePercent": -41.05,
         "observedScore": 0.0619,
         "expectedScore": 0.105,
-        "stability": 52.64,
-        "recentForm": 35.71,
+        "stability": 52.65,
+        "recentForm": 31.74,
         "sampleConfidence": 98.47,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "coppia-correlazione",
-      "title": "Coppia Correlazione",
-      "page": "pages/algoritmi/algs/coppia-correlazione/",
-      "family": "statistici",
-      "ranking": 41.81,
-      "rankingContest": "4300",
-      "rankProfile": {
-        "edge": -0.0398,
-        "edgePercent": -37.9,
-        "observedScore": 0.0652,
-        "expectedScore": 0.105,
-        "stability": 51.88,
-        "recentForm": 35.71,
-        "sampleConfidence": 98.46,
         "risk": "medio",
         "label": "In osservazione"
       }
     }
   ],
   "hits_breakdown_last_contest": {
-    "2": 0,
-    "3": 0,
+    "2": 1,
+    "3": 1,
     "4": 0,
     "5": 0,
     "6": 0
   },
-  "avg_hits_last_contest": 0.15,
+  "avg_hits_last_contest": 0.45,
   "coverage_last_contest": 20,
-  "best_hits_last_contest": 1
+  "best_hits_last_contest": 3
 }

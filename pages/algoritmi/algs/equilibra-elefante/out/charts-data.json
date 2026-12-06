@@ -2,17 +2,13 @@
   "hits_distribution": {
     "0": 2802,
     "1": 1217,
-    "2": 202,
+    "2": 203,
     "3": 16,
     "4": 1,
     "5": 0,
     "6": 0
   },
   "recent_form_series": [
-    {
-      "contest": 4251,
-      "hits": 0
-    },
     {
       "contest": 4252,
       "hits": 0
@@ -208,14 +204,13 @@
     {
       "contest": 4300,
       "hits": 0
+    },
+    {
+      "contest": 4301,
+      "hits": 2
     }
   ],
   "metrics_series": [
-    {
-      "contest": 4268,
-      "stability": 49.94,
-      "confidence": 0.066
-    },
     {
       "contest": 4269,
       "stability": 49.94,
@@ -460,10 +455,15 @@
       "contest": 4300,
       "stability": 50.02,
       "confidence": 0.0658
+    },
+    {
+      "contest": 4301,
+      "stability": 49.98,
+      "confidence": 0.0659
     }
   ],
   "slug": "equilibra-elefante",
-  "draws_covered": 4238,
+  "draws_covered": 4239,
   "hit_distribution": {
     "labels": [
       "0",
@@ -477,13 +477,13 @@
     "values": [
       2802,
       1217,
-      202,
+      203,
       16,
       1,
       0,
       0
     ],
-    "total": 4238
+    "total": 4239
   },
   "number_frequency": {
     "labels": [
@@ -582,7 +582,7 @@
       332,
       164,
       308,
-      326,
+      327,
       181,
       306,
       191,
@@ -598,7 +598,7 @@
       350,
       248,
       347,
-      222,
+      223,
       242,
       225,
       235,
@@ -643,9 +643,9 @@
       319,
       340,
       277,
-      334,
+      335,
       363,
-      228,
+      229,
       321,
       264,
       268,
@@ -660,7 +660,7 @@
       336,
       347,
       270,
-      305,
+      306,
       329,
       357,
       228,
@@ -668,7 +668,7 @@
       417,
       283,
       303,
-      256
+      257
     ]
   },
   "hit_timeline": {
@@ -884,9 +884,9 @@
         "hits_gte2": 2
       },
       {
-        "label": "4201-4238",
-        "avg_hits": 0.24,
-        "hits_gte2": 0
+        "label": "4201-4239",
+        "avg_hits": 0.28,
+        "hits_gte2": 1
       }
     ],
     "window_size": 100

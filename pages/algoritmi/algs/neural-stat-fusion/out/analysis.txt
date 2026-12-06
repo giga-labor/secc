@@ -1,14 +1,14 @@
 === NEURAL-STAT FUSION ===
-Generato: 05/12/2026 00:28
+Generato: 06/12/2026 14:28
 Concorso di riferimento: 4300
-Sestina proposta: 24 - 41 - 63 - 75 - 80 - 85
+Sestina proposta: 24 - 41 - 63 - 75 - 79 - 85
 
 --- METRICHE ---
 Score osservato:  0.0680
 Score atteso:     0.1050
 Edge:             -0.0370 (-35.23%)
 Stabilità:        50.9/100
-Forma recente:    35.7/100
+Forma recente:    31.7/100
 Confidenza camp.: 98.46%
 Profilo rischio:  MEDIO [GIALLO]
 
@@ -17,7 +17,7 @@ LSTM: disponibile
 Peso LSTM adattativo: 0.33 | Peso freq: 0.67
 
 Top 10 per score fusion:
-  85, 24, 41, 75, 63, 80, 50, 28, 56, 82
-Estrazioni analizzate: 4300
+  85, 41, 75, 79, 63, 24, 50, 28, 56, 3
+Estrazioni analizzate: 4301
 
 Generato automaticamente da ControlChaos Admin v4

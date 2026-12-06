@@ -1,25 +1,25 @@
 {
-  "edition_id": "OR-2026-12-05-0029",
-  "published_at": "2026-12-05T00:29:49.780850",
+  "edition_id": "OR-2026-12-06-1428",
+  "published_at": "2026-12-06T14:28:57.615547",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4301,
-    "next_date": "05/12/2026"
+    "next_seq": 4302,
+    "next_date": "10/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il silenzio dei numeri tardivi rompe la superficie, aprendo una porta verso l'oceano delle altezze perdute dove le correnti si intrecciano con un ritmo ancestrale. Ho sentito risuonare nel vuoto non la ripetizione, ma la rottura di un ciclo che cerca di uscire dalle sue catene di ghiaccio. La risposta non è nel calcolo, ma nella tensione invisibile tra il peso del passato e la leggerezza di ciò che deve nascere ora.",
+  "oracle_speech": "Un respiro sospeso tra l'inquietudine del basso e la calma delle altezze, dove le tensioni si intrecciano in una danza asimmetrica. Seguo il filo di un'ombra che scorre dal centro verso est, cercando un equilibrio fragile tra ordine e caos, lasciando risuonare il peso di chi è stato dimenticato troppo a lungo.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "29032f0f95503648da3c87a055e9e1f98e3fe4ce009778e72ab4f683e0289482",
+  "sigillo_sha256": "5811c393c88f095b6a19a2bd3a70ed9044254cb20c9163a7ded14ac4e7dafa81",
   "clues": [
-    "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
-    "Ci sono due numeri pari e quattro dispari.",
+    "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
+    "Ci sono quattro numeri pari e due dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
     "La somma dei sei numeri è compresa tra 270 e 300.",
-    "Nessuno dei sei è uscito nell'ultima estrazione.",
-    "Il più in ritardo manca da almeno 20 concorsi."
+    "Uno dei sei è uscito nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 30 concorsi."
   ],
   "previous_result": {
-    "concorso": 4297,
+    "concorso": 4301,
     "hit_count": 0,
     "hit_numbers": []
   }

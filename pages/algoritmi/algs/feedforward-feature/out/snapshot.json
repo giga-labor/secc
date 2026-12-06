@@ -3,12 +3,12 @@
     9,
     25,
     28,
-    33,
-    66,
+    37,
+    75,
     86
   ],
-  "generated_at": "2026-12-05T00:28:58.428714",
-  "contest_ref": 4300,
+  "generated_at": "2026-12-06T14:28:40.723388",
+  "contest_ref": 4301,
   "metrics": {
     "observed_score": 0.1483,
     "expected_score": 0.105,
@@ -19,9 +19,9 @@
     "sample_confidence": 98.44,
     "confidence": 0.1483,
     "risk": "alto",
-    "total_contests": 4098,
+    "total_contests": 4099,
     "hit_distribution": {
-      "0": 1483,
+      "0": 1484,
       "1": 1721,
       "2": 766,
       "3": 118,
@@ -29,10 +29,10 @@
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4098,
+    "draws_covered": 4099,
     "avg_hits": 0.89,
     "hit_rate_gte_2": 21.8,
     "best_streak": 13
   },
-  "last_seq": 4300
+  "last_seq": 4301
 }

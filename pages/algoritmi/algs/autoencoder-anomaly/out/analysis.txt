@@ -1,14 +1,14 @@
 === AUTOENCODER ANOMALY ===
-Generato: 05/12/2026 00:28
+Generato: 06/12/2026 14:28
 Concorso di riferimento: 4300
 Sestina proposta: 4 - 10 - 24 - 47 - 61 - 89
 
 --- METRICHE ---
 Score osservato:  0.0693
 Score atteso:     0.1050
-Edge:             -0.0358 (-34.09%)
+Edge:             -0.0357 (-33.99%)
 Stabilità:        49.5/100
-Forma recente:    35.7/100
+Forma recente:    39.7/100
 Confidenza camp.: 98.44%
 Profilo rischio:  MEDIO [GIALLO]
 
@@ -20,12 +20,12 @@ Top 10 anomaly score:
   24, 47, 61, 10, 4, 89, 64, 11, 52, 32
 
 Dettaglio sestina:
-   4 → anomaly score = 0.10375
+   4 → anomaly score = 0.10029
   10 → anomaly score = 0.10435
   24 → anomaly score = 0.11612
   47 → anomaly score = 0.11135
   61 → anomaly score = 0.10445
   89 → anomaly score = 0.09811
-Estrazioni nel training: 4300
+Estrazioni nel training: 4301
 
 Generato automaticamente da ControlChaos Admin v4
