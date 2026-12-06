@@ -518,6 +518,19 @@ button { border: 0; cursor: pointer; }
   border-radius: 12px;
   background: color-mix(in srgb, var(--chip-c, var(--brand-green)) 20%, transparent);
 }
+a.cc-hit-badge {
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .15s ease, background .15s ease;
+}
+a.cc-hit-badge:hover,
+a.cc-hit-badge:focus-visible {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--chip-c, var(--brand-green)) 34%, transparent);
+}
+a.cc-hit-badge:focus-visible { outline: 2px solid var(--chip-c, var(--brand-green)); outline-offset: 2px; }
+.cc-bravi-row .cc-chip-row { margin-top: 8px; flex-wrap: wrap; }
+a.cc-chip { text-decoration: none; }
 .cc-hit-badge strong {
   font-size: 1rem;
   line-height: 1.1;

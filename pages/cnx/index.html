@@ -31,7 +31,7 @@
   <title>CNX — Borsa dei Numeri · SuperEnalotto Control Chaos</title>
   <meta name="description" content="CNX: Chaos Number Exchange. Indice di pressione predittiva per i 90 numeri del SuperEnalotto. Frequenza, ritardo, fase e consenso algoritmico.">
   <link rel="canonical" href="https://www.superenalottocc.it/pages/cnx/">
-  <script src="../../assets/js/ga4.js?v=01.05.000" defer></script>
+  <script src="../../assets/js/ga4.js?v=02.00.041" defer></script>
   <link rel="stylesheet" href="../../assets/css/tailwind.generated.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/main.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/ads.css?v=01.05.000">
@@ -103,7 +103,7 @@
     .f-btn { padding: .3rem .75rem; border-radius: 6px; font-size: .75rem; border: 1px solid rgba(255,255,255,.12); background: transparent; color: rgba(255,255,255,.6); cursor: pointer; }
     .f-btn.active, .f-btn:hover { background: rgba(34,197,94,.15); color: #22C55E; border-color: rgba(34,197,94,.3); }
   </style>
-  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.014">
+  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.041">
   <link rel="stylesheet" href="../../assets/css/cc-workbench.css?v=02.00.014">
   <link rel="stylesheet" href="/assets/css/cc-site-shell.css?v=02.00.012">
   <script src="/assets/js/cc-site-shell.js?v=02.00.030" defer></script>
@@ -160,7 +160,7 @@
 </main>
 
 <script src="../../assets/js/version.js?v=01.05.000" defer></script>
-<script src="../../assets/js/header.js?v=02.00.030" defer></script>
+<script src="../../assets/js/header.js?v=02.00.046" defer></script>
 <script src="../../assets/js/component-builder.js?v=01.05.000" defer></script>
 <script src="../../assets/js/runtime-bootstrap.js?v=01.05.000" defer></script>
 <script>
@@ -278,9 +278,9 @@
 
   function load() {
     var p = [
-      fetch(BASE + 'cnx/cnx_index.json?_=' + Date.now()).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch(BASE + 'cnx/cnx_numbers.json?_=' + Date.now()).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-      fetch(BASE + 'cnx/cnx_groups.json?_=' + Date.now()).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+      fetch(BASE + 'cnx/cnx_index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch(BASE + 'cnx/cnx_numbers.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+      fetch(BASE + 'cnx/cnx_groups.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
     ];
     Promise.all(p).then(function (res) {
       var idx = res[0]; var numbers = res[1]; var groups = res[2];
@@ -312,6 +312,6 @@
   }
 })();
 </script>
-  <script src="../../assets/js/cc-workbench.js?v=02.00.012" defer></script>
+  <script src="../../assets/js/cc-workbench.js?v=02.00.041" defer></script>
 </body>
 </html>

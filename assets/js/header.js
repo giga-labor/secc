@@ -958,18 +958,11 @@ const fetchLatestDrawHeader = async () => {
     // ignore session cache issues
   }
   try {
-    const response = await fetch(resolveWithBaseHref('archives/draws/draws.csv'), { cache: 'no-cache' });
+    // Dato pronto dal server (data/draws-summary.json), non piu' l'intero draws.csv.
+    const response = await fetch(resolveWithBaseHref('data/draws-summary.json'), { cache: 'no-cache' });
     if (!response.ok) return '';
-    const raw = await response.text();
-    const lines = raw
-      .split(/\r?\n/)
-      .map((line) => line.trim())
-      .filter((line) => line.length > 0 && !line.startsWith('#'));
-    if (!lines.length) return '';
-    const lastLine = lines[lines.length - 1];
-    const delimiter = lastLine.includes(';') ? ';' : ',';
-    const parts = lastLine.split(delimiter).map((cell) => cell.trim());
-    const latest = parts[0] || '';
+    const summary = await response.json();
+    const latest = summary && summary.latest && summary.latest.seq ? String(summary.latest.seq) : '';
     if (latest) {
       try {
         sessionStorage.setItem(cacheKey, JSON.stringify({ value: latest, ts: now }));
@@ -1578,9 +1571,8 @@ if (audioToggle && AUDIO_ENABLED) {
   const loadPlaylist = async () => {
     if (playlist) return playlist;
     if (!playlistPromise) {
-      const cacheBust = Date.now();
-      const playlistUrl = resolveWithBaseHref(`assets/audio/playlist.json?cb=${cacheBust}`);
-      playlistPromise = fetch(playlistUrl)
+      const playlistUrl = resolveWithBaseHref('assets/audio/playlist.json');
+      playlistPromise = fetch(playlistUrl, { cache: 'no-cache' })
         .then((response) => {
           if (!response.ok) {
             throw new Error(`playlist ${response.status}`);

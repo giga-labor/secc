@@ -31,7 +31,7 @@
   <title>Mercati CAX/CNX — SuperEnalotto Control Chaos</title>
   <meta name="description" content="Dashboard dei mercati interni CAX (algoritmi) e CNX (numeri 1–90). Indici di performance, classifica e fasi di mercato in tempo reale.">
   <link rel="canonical" href="https://www.superenalottocc.it/pages/mercati/">
-  <script src="../../assets/js/ga4.js?v=01.05.000" defer></script>
+  <script src="../../assets/js/ga4.js?v=02.00.041" defer></script>
   <link rel="stylesheet" href="../../assets/css/tailwind.generated.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/main.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/ads.css?v=01.05.000">
@@ -92,7 +92,7 @@
     .num-pill { background: rgba(34,197,94,.18); color: #22C55E; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 700; }
     .empty-state { text-align: center; padding: 3rem 1rem; opacity: .45; font-size: .9rem; }
   </style>
-  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.014">
+  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.041">
   <link rel="stylesheet" href="../../assets/css/cc-workbench.css?v=02.00.014">
   <link rel="stylesheet" href="/assets/css/cc-site-shell.css?v=02.00.012">
   <script src="/assets/js/cc-site-shell.js?v=02.00.030" defer></script>
@@ -120,7 +120,7 @@
 </main>
 
 <script src="../../assets/js/version.js?v=01.05.000" defer></script>
-<script src="../../assets/js/header.js?v=02.00.030" defer></script>
+<script src="../../assets/js/header.js?v=02.00.046" defer></script>
 <script src="../../assets/js/component-builder.js?v=01.05.000" defer></script>
 <script src="../../assets/js/runtime-bootstrap.js?v=01.05.000" defer></script>
 <script>
@@ -192,7 +192,7 @@
   }
 
   function load() {
-    fetch(BASE + 'markets/market_summary.json?_=' + Date.now())
+    fetch(BASE + 'markets/market_summary.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(render)
       .catch(function () {
@@ -208,6 +208,6 @@
   }
 })();
 </script>
-  <script src="../../assets/js/cc-workbench.js?v=02.00.012" defer></script>
+  <script src="../../assets/js/cc-workbench.js?v=02.00.041" defer></script>
 </body>
 </html>

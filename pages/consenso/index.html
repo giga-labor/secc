@@ -37,7 +37,7 @@
   <meta name="description" content="Griglia di consenso numerico SECC: scopri quali numeri 1-90 sono proposti da più algoritmi attivi per il prossimo concorso SuperEnalotto.">
   <link rel="canonical" href="https://www.superenalottocc.it/pages/consenso/">
   <meta name="view-transition" content="same-origin">
-  <script src="../../assets/js/ga4.js?v=01.05.000" defer></script>
+  <script src="../../assets/js/ga4.js?v=02.00.041" defer></script>
   <link rel="stylesheet" href="../../assets/css/tailwind.generated.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/main.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/ads.css?v=01.05.000">
@@ -176,12 +176,12 @@
       pointer-events: none;
     }
   </style>
-  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.014">
+  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.041">
   <link rel="stylesheet" href="../../assets/css/cc-workbench.css?v=02.00.014">
   <link rel="stylesheet" href="/assets/css/cc-site-shell.css?v=02.00.012">
   <script src="/assets/js/cc-site-shell.js?v=02.00.030" defer></script>
 </head>
-<script src="../../assets/js/v8-inner-chrome.js?v=02.00.034" defer></script>
+<script src="../../assets/js/v8-inner-chrome.js?v=02.00.045" defer></script>
 <body class="min-h-screen bg-midnight text-white theme-cosmic motion-balanced cc-final-look cc-redesign cc-neo" id="top" data-page-id="consenso" data-style-lock="final">
 
   <main class="content-box mx-auto max-w-4xl px-4 py-10" style="padding-top: calc(var(--fixed-header-offset, 88px) + 2rem)">
@@ -265,9 +265,9 @@
   </main>
 
   <script src="../../assets/js/version.js?v=01.05.000" defer></script>
-  <script src="../../assets/js/header.js?v=02.00.030" defer></script>
+  <script src="../../assets/js/header.js?v=02.00.046" defer></script>
   <script src="../../assets/js/runtime-bootstrap.js?v=01.05.000" defer></script>
-  <script src="../../assets/js/ads.js?v=02.00.030" defer></script>
+  <script src="../../assets/js/ads.js?v=02.00.041" defer></script>
   <script src="../../assets/js/lazy-bootstrap.js?v=01.05.000" defer></script>
 
   <script>
@@ -293,7 +293,7 @@
       var candidates = buildFetchCandidates(path);
       for (var i = 0; i < candidates.length; i++) {
         try {
-          var res = await fetch(candidates[i], { cache: 'no-store' });
+          var res = await fetch(candidates[i], { cache: 'no-cache' });
           if (res.ok) return await res.json();
         } catch (_) {}
       }
@@ -363,7 +363,7 @@
         ball.setAttribute('data-support', String(capSupport));
         ball.setAttribute('data-num', String(n));
         ball.setAttribute('role', 'listitem');
-        ball.setAttribute('aria-label', 'Numero ' + n + ': ' + support + ' algoritmi');
+        ball.setAttribute('aria-label', 'Numero ' + n + ': ' + support + (support === 1 ? ' algoritmo' : ' algoritmi'));
         ball.setAttribute('title', n + ' — ' + support + (support === 1 ? ' algoritmo' : ' algoritmi'));
         ball.textContent = n < 10 ? '0' + n : String(n);
 
@@ -433,25 +433,8 @@
       }
     }
 
-    // Il file consensus.json (admin/agents/output_builder/writers/consensus.py) espone una lista
-    // "consensus" dei soli numeri con almeno un voto. La pagina lavora con una mappa 1-90
-    // ("numbers") e una classifica ("top"): le ricavo qui, senza calcolare nulla di nuovo.
-    function normalizeConsensus(data) {
-      if (!data) return data;
-      var list = Array.isArray(data.consensus) ? data.consensus : [];
-      var numbers = data.numbers;
-      if (!numbers) {
-        numbers = {};
-        list.forEach(function (item) {
-          numbers[String(item.number)] = { support: item.support || 0, algorithms: item.algorithms || [] };
-        });
-      }
-      var top = data.top || list.slice().sort(function (a, b) { return (b.support || 0) - (a.support || 0); });
-      return Object.assign({}, data, { numbers: numbers, top: top });
-    }
-
     async function init() {
-      var consensusData = normalizeConsensus(await fetchJson('data/precomputed/consensus.json'));
+      var consensusData = await fetchJson('data/precomputed/consensus.json');   // numbers e top arrivano gia' pronti dal server
       var algData = await fetchJson('data/precomputed/algorithms-data.json');
       if (!consensusData) {
         var grid = document.getElementById('consenso-grid');
@@ -471,6 +454,6 @@
   })();
   </script>
 <script src="../../assets/js/scroll-hint.js?v=01.05.000" defer></script>
-  <script src="../../assets/js/cc-workbench.js?v=02.00.012" defer></script>
+  <script src="../../assets/js/cc-workbench.js?v=02.00.041" defer></script>
 </body>
 </html>

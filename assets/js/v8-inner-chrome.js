@@ -948,27 +948,13 @@
   function hydrateV8SheetData(sheet, card, fallbackBalls, fallbackMetrics) {
     if (!sheet || sheet.dataset.v8Hydrated === '1') return;
     sheet.dataset.v8Hydrated = '1';
-    var _sheetsPromise = (typeof DataRegistry !== 'undefined')
-      ? DataRegistry.load('algorithms.sheets').catch(function () {
-          return v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'default' });
-        })
-      : v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'default' });
-    _sheetsPromise
-      .then(function (payload) {
-      var sheets = payload && payload.sheets && typeof payload.sheets === 'object' ? payload.sheets : {};
-      var path = '/' + String((card && card.page) || window.location.pathname).replace(/^\/+/, '').replace(/index\.html$/i, '');
-      if (path.slice(-1) !== '/') path += '/';
-      var slug = path.split('/').filter(Boolean).pop() || '';
-      var data = sheets[slug] || null;
-      if (!data) {
-        Object.keys(sheets).some(function (key) {
-          var item = sheets[key];
-          var p = '/' + String((item && item.page) || '').replace(/^\/+/, '').replace(/index\.html$/i, '');
-          if (p.slice(-1) !== '/') p += '/';
-          if (p === path) { data = item; return true; }
-          return false;
-        });
-      }
+    // Una scheda per algoritmo (pochi KB), scritta dal server in data/precomputed/sheets/<slug>.json.
+    var sheetPath = '/' + String((card && card.page) || window.location.pathname).replace(/^\/+/, '').replace(/index\.html$/i, '');
+    if (sheetPath.slice(-1) !== '/') sheetPath += '/';
+    var sheetSlug = sheetPath.split('/').filter(Boolean).pop() || '';
+    if (!sheetSlug) return;
+    v8FetchJson('/data/precomputed/sheets/' + encodeURIComponent(sheetSlug) + '.json', { cache: 'no-cache' })
+      .then(function (data) {
       if (!data) return;
       var rows = data.performance && Array.isArray(data.performance.rows) ? data.performance.rows : [];
       var proposal = Array.isArray(data.proposal) ? data.proposal : [];
@@ -1024,32 +1010,20 @@
     if (!sheet || sheet.querySelector('#v8sheet-storico')) return;
     var base = String(window.location.pathname || '').replace(/index\.html$/i, '');
     if (base.slice(-1) !== '/') base += '/';
-    fetch(base + 'out/historical-db.csv', { cache: 'no-cache' })
-      .then(function (r) { return r.ok ? r.text() : null; })
-      .then(function (text) {
-        if (!text) return;
-        var lines = text.replace(/\r/g, '').split('\n');
-        var rows = [];
-        for (var i = 1; i < lines.length; i++) {
-          var p = lines[i].split(',');
-          if (p.length < 8) continue;
-          var nums = [];
-          var hitCount = 0;
-          for (var j = 2; j < 8; j++) {
-            var raw = String(p[j] || '').trim();
-            var isHit = raw.indexOf('[') !== -1;
-            var m = /\d+/.exec(raw);
-            if (!m) continue;
-            if (isHit) hitCount++;
-            nums.push({ n: +m[0], hit: isHit });
-          }
-          if (nums.length === 6) rows.push({ seq: p[0], date: p[1], nums: nums, hits: hitCount });
-        }
+    // Righe gia' pronte dal server (out/view.json): [concorso, data, numeri, posizioni indovinate], dal piu' recente.
+    fetch(base + 'out/view.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (view) {
+        if (!view || !view.history) return;
+        var rows = view.history.recent.map(function (row) {
+          return { seq: row[0], date: row[1], hits: row[3].length,
+            nums: row[2].map(function (n, i) { return { n: n, hit: row[3].indexOf(i) >= 0 }; }) };
+        }).reverse(); // sotto si inverte di nuovo: cosi' i piu' recenti restano in alto
         if (!rows.length) return;
         var chart = sheet.querySelector('[data-v8sheet-chart]');
         var perfK = sheet.querySelector('[data-v8sheet-perf-title]');
         v8RenderPerformanceChart(chart, rows);
-        if (perfK) perfK.textContent = 'Performance - tutti i ' + rows.length.toLocaleString('it-IT') + ' concorsi';
+        if (perfK) perfK.textContent = 'Performance - ultimi ' + rows.length.toLocaleString('it-IT') + ' concorsi';
         rows.reverse(); // piu recenti in alto
 
         var methodSection = sheet.querySelector('#v8sheet-metodo');
@@ -1175,45 +1149,42 @@
 
   function buildGlobalSignals() {
     if (document.getElementById('bb') && document.getElementById('bb-msg') && document.getElementById('bb-msg').classList.contains('v8tk')) return;
+    // Sintesi dell'archivio calcolata dal server (data/draws-summary.json): niente piu' download
+    // dell'intero draws.csv (~143 KB) ne' calcoli di ritardo/frequenza nel browser.
     Promise.all([
-      v8FetchJson('/data/cards-index.json').then(function (data) { return Array.isArray(data) ? data : []; }),
-      fetch('/archives/draws/draws.csv').then(function (r) { return r.text(); }).catch(function () { return ''; })
+      v8FetchJson('/data/site-summary.json', { cache: 'no-cache' }),
+      v8FetchJson('/data/draws-summary.json', { cache: 'no-cache' })
     ]).then(function (res) {
-      var cards = res[0] || [];
-      var draws = parseCSV(res[1] || '');
-      var ranked = cards.filter(function (c) { return c && c.rankingPosition; });
-      ranked.sort(function (a, b) { return a.rankingPosition - b.rankingPosition; });
-      var last = draws.length ? draws[draws.length - 1] : null;
+      var site = res[0] || {};
+      var sum = res[1] || {};
+      var algCount = Number(site.algorithms_count || 0);
+      var topAlg = site.top_algorithm || null;
+      var last = sum.latest || null;
+      var archiveCount = sum.archive_count || 0;
+      var worstN = sum.critical_delay ? sum.critical_delay.number : 0;
+      var worstD = sum.critical_delay ? sum.critical_delay.draws : -1;
+      var hotN = sum.hot_recent ? sum.hot_recent.number : 0;
+      var hotC = sum.hot_recent ? sum.hot_recent.count : 0;
       setV8TopbarVersion(last ? last.seq : '');
-      var lastSeen = new Array(91).fill(-1);
-      var worstN = 0, worstD = -1, hotN = 0, hotC = 0;
-      draws.forEach(function (d, i) { d.nums.forEach(function (n) { lastSeen[n] = i; }); });
-      for (var n = 1; n <= 90; n++) {
-        var dly = lastSeen[n] >= 0 ? (draws.length - 1 - lastSeen[n]) : draws.length;
-        if (dly > worstD) { worstD = dly; worstN = n; }
-      }
-      var freq = new Array(91).fill(0);
-      draws.slice(-90).forEach(function (d) { d.nums.forEach(function (n) { freq[n]++; }); });
-      for (n = 1; n <= 90; n++) if (freq[n] > hotC) { hotC = freq[n]; hotN = n; }
 
       var archiveEl = document.getElementById('v8-inner-jackpot');
       var lastEl = document.getElementById('v8-inner-last');
       var algEl = document.getElementById('v8-alg-count');
-      if (archiveEl) archiveEl.textContent = 'Archivio ' + draws.length.toLocaleString('it-IT');
+      if (archiveEl) archiveEl.textContent = 'Archivio ' + archiveCount.toLocaleString('it-IT');
       if (lastEl) lastEl.textContent = last ? last.date : '--';
-      if (algEl) algEl.textContent = ranked.length.toLocaleString('it-IT') + ' Algoritmi';
+      if (algEl) algEl.textContent = algCount.toLocaleString('it-IT') + ' Algoritmi';
 
       var items = [];
       if (last) {
         items.push('Ultima estrazione <b class="o">' + last.date + '</b>');
         items.push('Numeri <b>' + last.nums.join(' &middot; ') + '</b>');
-        items.push('Archivio <b class="cy">' + draws.length.toLocaleString('it-IT') + '</b> estrazioni dal 1997');
+        items.push('Archivio <b class="cy">' + archiveCount.toLocaleString('it-IT') + '</b> estrazioni dal 1997');
         items.push('Ritardo critico <b class="r">' + worstN + '</b> &middot; assente da <b class="r">' + worstD + '</b> concorsi');
         items.push('Pi&ugrave; frequente (90 concorsi) <b class="cy">' + hotN + '</b> &middot; ' + hotC + ' uscite');
       }
-      if (ranked[0]) {
-        items.push('Algoritmo in testa <b class="v">' + (ranked[0].title || ranked[0].id) + '</b>');
-        items.push('<b class="v">' + ranked.length.toLocaleString('it-IT') + '</b> algoritmi in gara permanente');
+      if (topAlg) {
+        items.push('Algoritmo in testa <b class="v">' + (topAlg.title || topAlg.id) + '</b>');
+        items.push('<b class="v">' + algCount.toLocaleString('it-IT') + '</b> algoritmi in gara permanente');
       }
       items.push('Gioca responsabilmente &middot; nessuna promessa di vincita &middot; 18+');
       var ticker = document.getElementById('bb');

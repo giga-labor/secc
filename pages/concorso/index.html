@@ -66,9 +66,9 @@
   ]
 }
 </script>
-  <script src="../../assets/js/ga4.js?v=01.05.000" defer></script>
+  <script src="../../assets/js/ga4.js?v=02.00.041" defer></script>
   <script src="../../assets/js/version.js?v=01.05.000" defer></script>
-  <script src="../../assets/js/header.js?v=02.00.030" defer></script>
+  <script src="../../assets/js/header.js?v=02.00.046" defer></script>
   <script src="../../assets/js/tailwind-config.js?v=01.05.000" defer></script>
   <link rel="stylesheet" href="../../assets/css/main.css?v=01.05.000">
   <link rel="stylesheet" href="../../assets/css/ads.css?v=01.05.000">
@@ -275,10 +275,10 @@
       margin-top: .2rem;
     }
   </style>
-  <script src="../../assets/js/v8-inner-chrome.js?v=02.00.034" defer></script>
+  <script src="../../assets/js/v8-inner-chrome.js?v=02.00.045" defer></script>
   <script src="../../assets/js/scroll-hint.js?v=01.05.000" defer></script>
-  <script src="../../assets/js/ads.js?v=02.00.030" defer></script>
-  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.014">
+  <script src="../../assets/js/ads.js?v=02.00.041" defer></script>
+  <link rel="stylesheet" href="../../assets/css/cc-algorithms.css?v=02.00.041">
   <link rel="stylesheet" href="../../assets/css/cc-workbench.css?v=02.00.014">
   <link rel="stylesheet" href="/assets/css/cc-site-shell.css?v=02.00.012">
   <script src="/assets/js/cc-site-shell.js?v=02.00.030" defer></script>
@@ -384,14 +384,8 @@
 
     function padNum(n) { return String(n).padStart(2, '0'); }
 
-    function familyChip(family) {
-      var f = String(family || '').toLowerCase();
-      var cls = 'cc-family-chip cc-family-chip--' + (f || '');
-      var label = f === 'statistica' ? 'Statistica'
-                : f === 'neurale'   ? 'Neurale'
-                : f === 'ibrido'    ? 'Ibrido'
-                : f || '-';
-      return '<span class="' + cls + '">' + esc(label) + '</span>';
+    function familyChip(family, label) {
+      return '<span class="cc-family-chip cc-family-chip--' + esc(family) + '">' + esc(label) + '</span>';
     }
 
     function hitBadge(n) {
@@ -408,7 +402,7 @@
     }
 
     async function loadJson(url) {
-      var res = await fetch(url, { cache: 'no-store' });
+      var res = await fetch(url, { cache: 'no-cache' });
       if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + url);
       return res.json();
     }
@@ -429,34 +423,24 @@
       return base;
     }
 
+    // Il server (admin/output_builder/concorso.py) prepara ordine, numeri indovinati e KPI: qui si inseriscono e basta.
     async function init() {
       var base = resolveBase();
-      var summaryUrl = base + 'data/precomputed/home-summary.json';
-      var algorithmsUrl = base + 'data/precomputed/algorithms-data.json';
-
-      var summary, algorithmsData;
+      var data;
       try {
-        [summary, algorithmsData] = await Promise.all([
-          loadJson(summaryUrl),
-          loadJson(algorithmsUrl)
-        ]);
+        data = await loadJson(base + 'data/precomputed/concorso.json');
       } catch (err) {
         document.getElementById('concorso-loading').textContent = 'Errore caricamento dati: ' + err.message;
         return;
       }
 
-      // ── Ultimo concorso ──
-      var draw = (summary && summary.latest_draw) || null;
-      var drawSeq  = draw ? draw.seq  : '-';
-      var drawDate = draw ? draw.date  : '-';
-      var drawNums = (draw && Array.isArray(draw.nums) && draw.nums.length === 6) ? draw.nums : [];
-      var drawnSet = new Set(drawNums);
-
+      var contest = data.contest || {};
+      var drawNums = Array.isArray(contest.nums) && contest.nums.length === 6 ? contest.nums : [];
+      var drawSeq = contest.seq == null ? '-' : contest.seq;
       document.getElementById('concorso-title').textContent = 'Concorso #' + drawSeq;
-      document.getElementById('concorso-date').textContent = drawDate;
-      document.title = 'Concorso #' + drawSeq + ' \u00b7 SuperEnalotto ControlChaos';
+      document.getElementById('concorso-date').textContent = contest.date || '-';
+      document.title = 'Concorso #' + drawSeq + ' · SuperEnalotto ControlChaos';
 
-      // Balls estratti
       var ballsEl = document.getElementById('concorso-balls');
       if (drawNums.length) {
         ballsEl.innerHTML = drawNums.map(function (n) {
@@ -466,69 +450,29 @@
         ballsEl.innerHTML = '<span style="color:rgba(237,232,223,.4)">Dati non disponibili</span>';
       }
 
-      // ── Matchup algoritmi ──
-      var algorithms = (algorithmsData && Array.isArray(algorithmsData.algorithms)) ? algorithmsData.algorithms : [];
-      var generatedAt = algorithmsData && algorithmsData.generated_at ? algorithmsData.generated_at : '';
-
-      var rows = algorithms.map(function (alg) {
-        // last_verified = sestina realmente proposta PRIMA di questo concorso
-        // (archiviata in historical-db.csv). 'proposal' invece è sempre la
-        // previsione per il concorso successivo, non ancora estratto: non va
-        // usata per il matchup previsione-vs-estrazione.
-        var lv = alg.last_verified;
-        var nums = (lv && Array.isArray(lv.proposal)) ? lv.proposal : [];
-        var hits = nums.filter(function (n) { return drawnSet.has(n); });
-        var hitCount = lv && typeof lv.hits === 'number' ? lv.hits : hits.length;
-        return {
-          slug: alg.slug || '',
-          title: alg.title || alg.slug || '-',
-          family: alg.family || '',
-          nums: nums,
-          hits: hits,
-          hitCount: hitCount
-        };
-      });
-
-      // Ordina: pi&ugrave; hit prima, poi per titolo
-      rows.sort(function (a, b) {
-        return (b.hitCount - a.hitCount) || a.title.localeCompare(b.title);
-      });
-
-      // KPI
-      var totalHits = rows.reduce(function (s, r) { return s + r.hitCount; }, 0);
-      var bestHit = rows.length ? rows[0].hitCount : 0;
-      var withHit = rows.filter(function (r) { return r.hitCount >= 1; }).length;
-      var hitPct = rows.length ? Math.round((withHit / rows.length) * 100) : 0;
-
-      document.getElementById('kpi-algoritmi').textContent = rows.length;
-      document.getElementById('kpi-hit-totali').textContent = totalHits;
-      document.getElementById('kpi-best-hit').textContent = bestHit;
-      document.getElementById('kpi-pct').textContent = hitPct + '%';
+      var rows = Array.isArray(data.rows) ? data.rows : [];
+      var kpis = data.kpis || {};
+      document.getElementById('kpi-algoritmi').textContent = kpis.algorithms;
+      document.getElementById('kpi-hit-totali').textContent = kpis.total_hits;
+      document.getElementById('kpi-best-hit').textContent = kpis.best_hit;
+      document.getElementById('kpi-pct').textContent = kpis.pct_with_hit + '%';
       document.getElementById('concorso-kpis').removeAttribute('hidden');
 
-      // Tbody
-      var tbody = document.getElementById('matchup-tbody');
-      tbody.innerHTML = rows.map(function (row, idx) {
-        var pos = idx + 1;
-        var hitSet = new Set(row.hits);
+      document.getElementById('matchup-tbody').innerHTML = rows.map(function (row) {
         var algHref = base + 'pages/algoritmi/algs/' + esc(row.slug) + '/';
         var numsHtml = row.nums.length
-          ? '<div class="cc-mini-balls">' + miniBalls(row.nums, hitSet) + '</div>'
+          ? '<div class="cc-mini-balls">' + miniBalls(row.nums, new Set(row.matched)) + '</div>'
           : '<span style="color:rgba(237,232,223,.3)">N/D</span>';
         return '<tr>' +
-          '<td class="cc-pos">' + pos + '</td>' +
+          '<td class="cc-pos">' + row.pos + '</td>' +
           '<td><a href="' + esc(algHref) + '" class="cc-alg-link">' + esc(row.title) + '</a></td>' +
-          '<td>' + familyChip(row.family) + '</td>' +
+          '<td>' + familyChip(row.family, row.family_label) + '</td>' +
           '<td>' + numsHtml + '</td>' +
-          '<td style="text-align:center">' + hitBadge(row.hitCount) + '</td>' +
+          '<td style="text-align:center">' + hitBadge(row.hit_count) + '</td>' +
           '</tr>';
       }).join('');
 
-      if (generatedAt) {
-        document.getElementById('concorso-generated').textContent =
-          'Dati generati: ' + generatedAt.replace('T', ' ').slice(0, 16);
-      }
-
+      if (data.generated_text) document.getElementById('concorso-generated').textContent = data.generated_text;
       document.getElementById('concorso-loading').hidden = true;
       document.getElementById('concorso-matchup').removeAttribute('hidden');
     }
@@ -541,6 +485,6 @@
   })();
   </script>
 
-  <script src="../../assets/js/cc-workbench.js?v=02.00.012" defer></script>
+  <script src="../../assets/js/cc-workbench.js?v=02.00.041" defer></script>
 </body>
 </html>

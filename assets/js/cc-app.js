@@ -108,6 +108,7 @@
     if (!hash) return { route: "welcome", slug: null };
     const parts = hash.split("/").filter(Boolean);
     if (parts[0] === "algoritmi" && parts[1]) return { route: "algoritmo", slug: parts[1] };
+    if (parts[0] === "bravi") return { route: "bravi", slug: null, tier: parts[1] };
     return { route: parts[0] || "welcome", slug: null };
   }
 
@@ -163,6 +164,7 @@
     if (back) back.addEventListener("click", () => {
       if (state.route === "home") go("welcome");
       else if (state.route === "algoritmo") go("algoritmi");
+      else if (state.route === "bravi") go("home");
       else go("home");
     });
     const theme = $("#theme-toggle");
@@ -336,7 +338,7 @@
     const topNumbers = (state.home?.consensus_top || []).slice(0, 6);
     const latestNums = latest.nums || [];
     const hitsBreakdown = state.home?.hits_breakdown_last_contest || {};
-    const hitBadge = (tier, colorIndex) => `<span class="cc-hit-badge cc-chip-c${colorIndex}"><strong>${hitsBreakdown[tier] ?? 0}</strong><span>hit ${tier}</span></span>`;
+    const hitBadge = (tier, colorIndex) => `<a class="cc-hit-badge cc-chip-c${colorIndex}" href="#/bravi/${tier}" aria-label="${hitsBreakdown[tier] ?? 0} ${(hitsBreakdown[tier] ?? 0) === 1 ? "algoritmo" : "algoritmi"} con ${tier} hit: apri l'elenco"><strong>${hitsBreakdown[tier] ?? 0}</strong><span>hit ${tier}</span></a>`;
     shell(`
       <section class="cc-card cc-jackpot">
         <div class="cc-kicker">Jackpot attuale</div>
@@ -350,10 +352,10 @@
           <div class="cc-chip-row cc-contest-balls" aria-label="Numeri estratti">${latestNums.map((n, i) => chip(n, i, {})).join("") || "<span>N/D</span>"}</div>
         </section>
         <section class="cc-card cc-card-pad cc-contest">
-          <div class="cc-kicker">Algoritmi bravi</div>
+          <div class="cc-kicker">Algoritmi bravi nell'ultimo concorso</div>
           <div class="cc-hit-badges">${[2, 3, 4, 5, 6].map((tier, i) => hitBadge(tier, i + 1)).join("")}</div>
           ${[2, 3, 4, 5, 6].every((tier) => !(hitsBreakdown[tier] > 0)) && Number.isFinite(state.home?.best_hits_last_contest)
-            ? `<p class="cc-hit-note" style="margin:10px 0 0;color:var(--text-muted)">Nessun algoritmo ha indovinato 2 o pi\u00f9 numeri: il migliore ne ha indovinati ${state.home.best_hits_last_contest}.</p>`
+            ? `<p class="cc-hit-note" style="margin:10px 0 0;color:var(--text-muted)">Nessun algoritmo ha indovinato 2 o pi\u00f9 numeri: il migliore ne ha indovinat${state.home.best_hits_last_contest === 1 ? "o" : "i"} ${state.home.best_hits_last_contest}.</p>`
             : ""}
         </section>
       </div>
@@ -362,7 +364,7 @@
         <section class="cc-card cc-card-pad">
           <div class="cc-section-head" style="margin-top:0">
             <div><div class="cc-kicker">Hit medio ultimo concorso</div><h2>Resa reale</h2></div>
-            <div class="cc-metric-ring" style="--value:${Math.min(100, ((state.home?.avg_hits_last_contest ?? 0) / 6) * 100)}"><strong>${state.home?.avg_hits_last_contest ?? "--"}</strong></div>
+            <div class="cc-metric-ring" style="--value:${state.home?.avg_hits_last_contest_ring ?? 0}"><strong>${state.home?.avg_hits_last_contest_text ?? "--"}</strong></div>
           </div>
           <p style="color:var(--text-muted)">Media numeri indovinati da ${state.home?.coverage_last_contest ?? "--"} algoritmi sull'ultimo concorso verificato. Non e una probabilita di vincita.</p>
         </section>
@@ -396,13 +398,54 @@
     return `<a class="cc-card cc-card-pad" href="${href}"><div class="cc-kicker">Apri</div><h3 style="margin:.35rem 0">${escapeHtml(title)}</h3><p style="margin:0;color:var(--text-muted)">${escapeHtml(text)}</p></a>`;
   }
 
+  // Pagina "Algoritmi bravi nell'ultimo concorso": legge data/precomputed/bravi.json, gia'
+  // raggruppato per hit dal server (admin/.../writers/bravi.py). Qui si mostra soltanto.
+  async function renderBravi() {
+    const tier = Math.min(6, Math.max(2, parseInt(state.tier, 10) || 2));
+    if (!state.bravi) state.bravi = await json("data/precomputed/bravi.json", {});
+    if (state.route !== "bravi") return;       // l'utente e' gia' andato altrove mentre caricava
+    const data = state.bravi || {};
+    const contest = data.contest || state.latest || {};
+    const counts = data.counts || {};
+    const matches = (data.tiers && data.tiers[tier]) || [];
+    const drawn = new Set((contest.nums || []).map(Number));
+    const row = (a) => {
+      const nums = (a.proposal || []).map((n, i) => chip(n, i, { filled: drawn.has(Number(n)) })).join("");
+      return `
+        <a class="cc-card cc-algo-card cc-bravi-row" href="#/algoritmi/${encodeURIComponent(a.slug)}">
+          <div class="cc-algo-icon">${tier}</div>
+          <div>
+            <h3 class="cc-algo-title">${escapeHtml(a.title || a.slug)}</h3>
+            <p class="cc-algo-sub">${escapeHtml(a.family || "")} · ${tier} numeri indovinati su 6</p>
+            <div class="cc-chip-row" aria-label="Sestina proposta, in evidenza i numeri usciti">${nums}</div>
+          </div>
+        </a>`;
+    };
+    shell(`
+      <section class="cc-card cc-hero">
+        <div>
+          <div class="cc-kicker">Concorso n.${escapeHtml(contest.seq || "--")} · ${escapeHtml(contest.date || "--")}</div>
+          <h1>Algoritmi bravi nell'ultimo concorso</h1>
+          <p>Chi ha indovinato esattamente ${tier} numeri. In evidenza i numeri usciti.</p>
+        </div>
+        <div class="cc-cube">${matches.length}</div>
+      </section>
+      <div class="cc-filter-row" role="tablist" aria-label="Numero di hit">
+        ${[2, 3, 4, 5, 6].map(t => `<a class="cc-chip ${t === tier ? "active" : ""}" href="#/bravi/${t}" role="tab" aria-selected="${t === tier}">hit ${t} (${counts[t] ?? 0})</a>`).join("")}
+      </div>
+      <div class="cc-grid">
+        ${matches.map(row).join("") || `<div class="cc-card cc-empty">Nessun algoritmo ha indovinato esattamente ${tier} numeri nell'ultimo concorso.</div>`}
+      </div>
+    `, "Algoritmi bravi");
+  }
+
   function renderAlgorithms() {
     const groups = ["tutti", ...Array.from(new Set(state.algorithms.map(a => a.macroGroup).filter(Boolean)))];
     const list = state.filter === "tutti" ? state.algorithms : state.algorithms.filter(a => a.macroGroup === state.filter);
     shell(`
       <section class="cc-card cc-hero">
         <div>
-          <div class="cc-kicker">${state.algorithms.length} algoritmi di calcolo</div>
+          <div class="cc-kicker">${state.algorithms.length} ${state.algorithms.length === 1 ? "algoritmo" : "algoritmi"} di calcolo</div>
           <h1>Algoritmi</h1>
           <p>Diverse intelligenze statistiche su un solo dataset storico. I valori mostrati sono classifiche interne, non probabilita.</p>
         </div>
@@ -427,7 +470,7 @@
   }
 
   function algorithmCard(algo, index) {
-    const ranking = Number.isFinite(algo.rankingValue) ? `${algo.rankingValue.toFixed(1)}` : "--";
+    const ranking = algo.rankingText || "--";
     const scoreDelta = Number(algo.rankingScoreDeltaPct);
     const positionDelta = Number(algo.rankingPositionDelta);
     const tone = value => value > 0.049 ? "is-up" : value < -0.049 ? "is-down" : "is-flat";
@@ -469,7 +512,7 @@
       <section class="cc-card cc-card-pad">
         <div class="cc-kicker">Metriche reali disponibili</div>
         <div class="cc-metrics" style="margin-top:12px">
-          <div class="cc-mini-metric"><strong>${Number.isFinite(algo.rankingValue) ? algo.rankingValue.toFixed(1) : "--"}</strong><span>classifica</span></div>
+          <div class="cc-mini-metric"><strong>${algo.rankingText || "--"}</strong><span>classifica</span></div>
           <div class="cc-mini-metric"><strong>${Number.isFinite(algo.rankingPosition) ? algo.rankingPosition : "--"}</strong><span>posizione</span></div>
           <div class="cc-mini-metric"><strong>${algo.rankProfile?.risk || "--"}</strong><span>rischio</span></div>
         </div>
@@ -523,6 +566,7 @@
     const parsed = readRoute();
     state.route = parsed.route;
     state.slug = parsed.slug;
+    state.tier = parsed.tier;
     if (state.route === "oracle") return window.location.assign("pages/oracle/");
     if (state.route === "privacy") return window.location.assign("pages/privacy-policy/");
     if (state.route === "welcome") return renderWelcome();
@@ -530,6 +574,7 @@
     if (state.route === "algoritmi") return window.location.assign("/pages/algoritmi/");
     if (state.route === "algoritmo") return renderAlgorithmDetail();
     if (state.route === "laboratorio") return renderLaboratorio();
+    if (state.route === "bravi") return renderBravi();
     if (state.route === "info") return renderInfo();
     renderHome();
   }

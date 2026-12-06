@@ -589,21 +589,11 @@ const resolveLatestDrawSeq = async () => {
   }
 
   try {
-    const response = await fetch(`${resolveSiteBase()}archives/draws/draws.csv`, { cache: 'no-cache' });
+    // Dato pronto dal server (data/draws-summary.json), non piu' l'intero draws.csv.
+    const response = await fetch(`${resolveSiteBase()}data/draws-summary.json`, { cache: 'no-cache' });
     if (!response.ok) return '';
-    const raw = await response.text();
-    const lines = raw
-      .split(/\r?\n/)
-      .map((line) => line.trim())
-      .filter((line) => line.length > 0 && !line.startsWith('#'));
-    if (lines.length < 2) return '';
-
-    const delimiter = lines[0].includes(';') ? ';' : ',';
-    const headers = lines[0].split(delimiter).map((cell) => cell.trim().toUpperCase());
-    const seqIndex = headers.findIndex((name) => name === 'NR. SEQUENZIALE' || name === 'CONCORSO');
-    const lastParts = lines[lines.length - 1].split(delimiter).map((cell) => cell.trim());
-    const seqRaw = seqIndex >= 0 ? lastParts[seqIndex] : lastParts[0];
-    const seq = normalizeDrawSeq(seqRaw);
+    const summary = await response.json();
+    const seq = normalizeDrawSeq(summary && summary.latest ? summary.latest.seq : '');
     if (!seq) return '';
     try {
       window.sessionStorage.setItem(FOOTER_DRAW_CACHE_KEY, JSON.stringify({ value: seq, ts: now }));

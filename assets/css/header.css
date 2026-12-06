@@ -1488,7 +1488,7 @@
       min-height: 0;
       flex: 0 0 auto;
       display: block;
-      background-image: url('../../img/home.webp');
+      /* img/home.webp non esiste (404 a ogni pagina): icona assente, nessun cambiamento visivo */
       background-repeat: no-repeat;
       background-position: center;
       background-size: contain;

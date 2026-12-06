@@ -19,22 +19,7 @@
 
   function esc(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function fetchJson(url, fallback) { return fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : fallback; }).catch(function () { return fallback; }); }
-  function fetchText(url) { return fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }); }
-  function family(value) { var v=String(value||'').toLowerCase(); return v.indexOf('oracle')>=0?'oracolo':v.indexOf('neur')>=0?'neurale':v.indexOf('ibrid')>=0||v.indexOf('genet')>=0?'ibrido':v.indexOf('gener')>=0?'generativi':'statistica'; }
-  function title(card) { return String(card.title||card.id||'Algoritmo').replace(/-/g,' ').replace(/\b\w/g,function(c){return c.toUpperCase();}); }
   function balls(values) { return (values||[]).slice(0,6).map(function (n) { return '<span class="cca-ball">'+esc(n)+'</span>'; }).join(''); }
-  function trendBadges(card) {
-    var score=Number(card&&card.rankingScoreDeltaPct),position=Number(card&&card.rankingPositionDelta);
-    if(!Number.isFinite(score)||!Number.isFinite(position))return '';
-    function tone(value){return value>0.049?'is-up':value<-.049?'is-down':'is-flat';}
-    function signed(value,decimals){return(value>=0?'+':'')+value.toLocaleString('it-IT',{minimumFractionDigits:decimals,maximumFractionDigits:decimals});}
-    return '<span class="cc-trend-badges"><span class="cc-trend-badge '+tone(score)+'" title="Variazione del punteggio rispetto al concorso precedente">'+signed(score,1)+'%</span><span class="cc-trend-badge '+tone(position)+'" title="Posti guadagnati o persi rispetto al concorso precedente">'+signed(position,0)+' '+(Math.abs(Math.round(position))===1?'posto':'posti')+'</span></span>';
-  }
-  function parseCsv(text) {
-    var lines=String(text||'').replace(/^\uFEFF/,'').trim().split(/\r?\n/); if(lines.length<2)return[];
-    var head=lines.shift().split(',').map(function(x){return x.trim();});
-    return lines.map(function(line){var vals=line.split(','),row={};head.forEach(function(h,i){row[h]=vals[i]||'';});return row;});
-  }
   function chrome() {
     return '<header class="cca-topbar"><button class="cca-icon-btn" data-back aria-label="Indietro">'+icons.back+'</button><div class="cca-titlebar">'+titleMap[page]+'</div><button class="cca-icon-btn is-theme-disabled" data-theme disabled aria-label="Cambio tema (temporaneamente disabilitato)">'+icons.sun+'</button></header>'+
       '<nav class="cca-bottom-nav" aria-label="Navigazione principale">'+[
@@ -51,24 +36,61 @@
   function filters() { return '<div class="cca-filters" data-filters><button class="cca-filter is-active" data-family="all">Tutti</button><button class="cca-filter" data-family="statistica">Statistici</button><button class="cca-filter" data-family="neurale">AI & ML</button><button class="cca-filter" data-family="ibrido">Ibridi</button><button class="cca-filter" data-family="generativi">Generativi</button></div>'; }
   function bindFilters(selector) { body.querySelectorAll('[data-filters] [data-family]').forEach(function(btn){btn.addEventListener('click',function(){body.querySelectorAll('[data-filters] [data-family]').forEach(function(x){x.classList.toggle('is-active',x===btn);});body.querySelectorAll(selector).forEach(function(row){row.hidden=btn.dataset.family!=='all'&&row.dataset.family!==btn.dataset.family;});});}); }
 
+  // Dati gia' pronti dal server (admin/output_builder): qui si inseriscono e basta.
+  function trendHtml(t) {
+    if (!t) return '';
+    return '<span class="cc-trend-badges"><span class="cc-trend-badge ' + esc(t.score_tone) + '" title="Variazione del punteggio rispetto al concorso precedente">' + esc(t.score_text) + '</span><span class="cc-trend-badge ' + esc(t.position_tone) + '" title="Posti guadagnati o persi rispetto al concorso precedente">' + esc(t.position_text) + '</span></span>';
+  }
+
   function proposalsPage() {
-    Promise.all([fetchJson('../../data/cards-index.json',[]),fetchJson('../../data/next-draw.json',{})]).then(function(data){
-      var cards=(data[0]||[]).filter(function(c){return c&&c.isActive!==false&&String(c.page||'').indexOf('pages/algoritmi/algs/')>=0;}).sort(function(a,b){return Number(b.rankingValue||0)-Number(a.rankingValue||0);});
-      return Promise.all(cards.map(function(card){var base='/'+String(card.page||'').replace(/^\//,'').replace(/\/?$/,'/');return fetchJson(base+'out/snapshot.json',{}).then(function(s){return {card:card,snapshot:s};});})).then(function(rows){
-        var contest=data[1]||{};
-        var content='<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Prossimo concorso</span><h1>#'+esc(contest.next_seq||'--')+'</h1><p>'+esc((contest.next_weekday||'')+' '+(contest.next_date||'')+' · '+(contest.next_time||''))+'</p></div><div class="cca-orbit-mark" aria-hidden="true">6</div></section>'+filters()+'<section class="cca-proposal-list">'+rows.filter(function(r){return (Array.isArray(r.snapshot.proposal)&&r.snapshot.proposal.length===6)||r.snapshot.sealed||r.snapshot.unavailable;}).map(function(r,i){var f=family(r.card.macroGroup),trend=trendBadges(r.card);return '<a class="cca-card cca-proposal-card" data-family="'+f+'" href="/'+esc(String(r.card.page||'').replace(/^\//,''))+'"><div class="cca-proposal-meta"><span>'+(i+1).toString().padStart(2,'0')+'</span><div><h2>'+esc(title(r.card))+'</h2><small>'+esc(f)+'</small>'+trend+'</div><strong>'+Number(r.card.rankingValue||0).toLocaleString('it-IT',{maximumFractionDigits:1})+'%</strong></div><div class="cca-proposal">'+(Array.isArray(r.snapshot.proposal)&&r.snapshot.proposal.length===6?balls(r.snapshot.proposal):'<span class="cca-proposal-empty">'+(r.snapshot.unavailable?'L’Oracolo è altrove, in questo momento':'Sigillata fino all’estrazione')+'</span>')+'</div></a>';}).join('')+'</section>';
-        mount(content);bindFilters('.cca-proposal-card');
-      });
+    fetchJson('../../data/precomputed/proposals.json', {}).then(function (data) {
+      var contest = data.next || {}, rows = data.rows || [];
+      var content = '<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Prossimo concorso</span><h1>#' + esc(contest.next_seq || '--') + '</h1><p>' + esc((contest.next_weekday || '') + ' ' + (contest.next_date || '') + ' · ' + (contest.next_time || '')) + '</p></div><div class="cca-orbit-mark" aria-hidden="true">6</div></section>' + filters() +
+        '<section class="cca-proposal-list">' + rows.map(function (r) {
+          var body = r.state === 'ok' ? balls(r.proposal) : '<span class="cca-proposal-empty">' + (r.state === 'unavailable' ? 'L’Oracolo è altrove, in questo momento' : 'Sigillata fino all’estrazione') + '</span>';
+          return '<a class="cca-card cca-proposal-card" data-family="' + esc(r.family) + '" href="/' + esc(r.page) + '"><div class="cca-proposal-meta"><span>' + String(r.rank).padStart(2, '0') + '</span><div><h2>' + esc(r.title) + '</h2><small>' + esc(r.family) + '</small>' + trendHtml(r.trend) + '</div><strong>' + esc(r.value_text) + '</strong></div><div class="cca-proposal">' + body + '</div></a>';
+        }).join('') + '</section>';
+      mount(content); bindFilters('.cca-proposal-card');
     });
   }
 
   function historicPage() {
-    Promise.all([fetchText('../../archives/draws/draws.csv'),fetchJson('../../data/draws-frequency.json',{}) ]).then(function(data){
-      var rows=parseCsv(data[0]).reverse(),freq=data[1]||{}; var top=(freq.labels||[]).map(function(n,i){return {n:n,v:Number((freq.values||[])[i]||0)};}).sort(function(a,b){return b.v-a.v;}).slice(0,6);
-      var content='<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Archivio completo</span><h1>'+rows.length.toLocaleString('it-IT')+'</h1><p>Estrazioni ordinate dalla più recente</p></div><div class="cca-orbit-mark" aria-hidden="true">90</div></section><section class="cca-card cca-pad"><h2 class="cca-section-label">Numeri più frequenti</h2><div class="cca-ranked-balls">'+top.map(function(x){return '<div><span class="cca-ball">'+x.n+'</span><small>'+x.v+' presenze</small></div>';}).join('')+'</div></section><div class="cca-history-tools"><input type="search" class="cca-search" data-search placeholder="Cerca data, concorso o numero" aria-label="Cerca nello storico"></div><section class="cca-history-list" data-list></section><div class="cca-pager"><button data-prev>Indietro</button><span data-page></span><button data-next>Avanti</button></div>';
-      mount(content);var filtered=rows,pageNo=0,size=30,list=body.querySelector('[data-list]');
-      function render(){var slice=filtered.slice(pageNo*size,pageNo*size+size);list.innerHTML=slice.map(function(r){var nums=[r.N1,r.N2,r.N3,r.N4,r.N5,r.N6];return '<article class="cca-card cca-history-row"><div><strong>#'+esc(r['NR. SEQUENZIALE'])+'</strong><small>'+esc(r.DATA)+'</small></div><div class="cca-proposal">'+balls(nums)+'</div></article>';}).join('');body.querySelector('[data-page]').textContent='Pagina '+(pageNo+1)+' / '+Math.max(1,Math.ceil(filtered.length/size));body.querySelector('[data-prev]').disabled=pageNo===0;body.querySelector('[data-next]').disabled=(pageNo+1)*size>=filtered.length;}
-      body.querySelector('[data-search]').addEventListener('input',function(e){var q=e.target.value.trim().toLowerCase();filtered=!q?rows:rows.filter(function(r){return Object.values(r).join(' ').toLowerCase().indexOf(q)>=0;});pageNo=0;render();});body.querySelector('[data-prev]').addEventListener('click',function(){if(pageNo>0){pageNo--;render();scrollTo(0,0);}});body.querySelector('[data-next]').addEventListener('click',function(){if((pageNo+1)*size<filtered.length){pageNo++;render();scrollTo(0,0);}});render();
+    var base = '../../data/precomputed/storico/';
+    fetchJson(base + 'index.json', {}).then(function (idx) {
+      var total = Number(idx.total || 0), pages = Number(idx.pages || 1), top = idx.top || [];
+      var content = '<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Archivio completo</span><h1>' + total.toLocaleString('it-IT') + '</h1><p>Estrazioni ordinate dalla più recente</p></div><div class="cca-orbit-mark" aria-hidden="true">90</div></section><section class="cca-card cca-pad"><h2 class="cca-section-label">Numeri più frequenti</h2><div class="cca-ranked-balls">' + top.map(function (x) { return '<div><span class="cca-ball">' + esc(x.number) + '</span><small>' + esc(x.count) + ' presenze</small></div>'; }).join('') + '</div></section><div class="cca-history-tools"><input type="search" class="cca-search" data-search placeholder="Cerca data, concorso o numero" aria-label="Cerca nello storico"></div><section class="cca-history-list" data-list></section><div class="cca-pager"><button data-prev>Indietro</button><span data-page></span><button data-next>Avanti</button></div>';
+      mount(content);
+      var list = body.querySelector('[data-list]'), label = body.querySelector('[data-page]'), prev = body.querySelector('[data-prev]'), next = body.querySelector('[data-next]');
+      var pageNo = 1, found = null, foundPage = 0, size = Number(idx.page_size || 30), searchRows = null, cache = {};
+      function row(seq, date, nums) { return '<article class="cca-card cca-history-row"><div><strong>#' + esc(seq) + '</strong><small>' + esc(date) + '</small></div><div class="cca-proposal">' + balls(nums) + '</div></article>'; }
+      function draw(items, shown, count) {
+        list.innerHTML = items.join('') || '<p class="cca-proposal-empty">Nessun risultato</p>';
+        label.textContent = 'Pagina ' + shown + ' / ' + Math.max(1, count);
+        prev.disabled = shown <= 1; next.disabled = shown >= count;
+      }
+      function render() {
+        if (found) {                                   // ricerca: file unico gia' pronto, solo filtro del testo cercato
+          var count = Math.ceil(found.length / size);
+          draw(found.slice((foundPage - 1) * size, foundPage * size).map(function (r) { return row(r[0], r[1], r.slice(2)); }), foundPage, count);
+          return;
+        }
+        (cache[pageNo] ? Promise.resolve(cache[pageNo]) : fetchJson(base + 'page-' + pageNo + '.json', [])).then(function (rows) {
+          cache[pageNo] = rows;
+          draw(rows.map(function (r) { return row(r.seq, r.date, r.nums); }), pageNo, pages);
+        });
+      }
+      body.querySelector('[data-search]').addEventListener('input', function (e) {
+        var q = e.target.value.trim().toLowerCase();
+        if (!q) { found = null; render(); return; }
+        (searchRows ? Promise.resolve(searchRows) : fetchJson(base + 'search.json', [])).then(function (all) {
+          searchRows = all;
+          found = all.filter(function (r) { return r.join(' ').toLowerCase().indexOf(q) >= 0; });
+          foundPage = 1; render();
+        });
+      });
+      prev.addEventListener('click', function () { if (found) { if (foundPage > 1) foundPage--; } else if (pageNo > 1) pageNo--; render(); scrollTo(0, 0); });
+      next.addEventListener('click', function () { if (found) { if (foundPage < Math.ceil(found.length / size)) foundPage++; } else if (pageNo < pages) pageNo++; render(); scrollTo(0, 0); });
+      render();
     });
   }
 
@@ -101,7 +123,7 @@
       var content =
         '<section class="cca-card cca-primary-hero"><div><span class="cca-eyebrow">Ultimi ' + Math.round((data.period_days || 365) / 30) + ' mesi</span><h1>Backtest ROI</h1><p>Simulazione: 1 colonna (1&euro;) a concorso per ogni algoritmo attivo.</p></div><div class="cca-orbit-mark" aria-hidden="true">' + esc(data.contests_covered || '--') + '</div></section>' +
         '<section class="cca-lab-kpis"><div class="cca-card"><strong>&euro;' + Number(data.total_cost_eur || 0).toLocaleString('it-IT', {maximumFractionDigits: 2}) + '</strong><span>Speso stimato</span></div><div class="cca-card"><strong>&euro;' + Number(data.total_estimated_prize_eur || 0).toLocaleString('it-IT', {maximumFractionDigits: 2}) + '</strong><span>Vinto stimato</span></div><div class="cca-card"><strong>' + Number(data.roi_pct || 0).toLocaleString('it-IT', {maximumFractionDigits: 1}) + '%</strong><span>ROI</span></div></section>' +
-        '<section class="cca-card cca-pad"><h2 class="cca-section-label">Distribuzione punti (&ge;2)</h2><div class="cca-ranked-balls">' + [2, 3, 4, 5, 6].map(function (k) { return '<div><span class="cca-ball">' + k + '</span><small>' + (cat[k] || 0) + ' volte</small></div>'; }).join('') + '</div>' +
+        '<section class="cca-card cca-pad"><h2 class="cca-section-label">Distribuzione punti (&ge;2)</h2><div class="cca-ranked-balls">' + [2, 3, 4, 5, 6].map(function (k) { return '<div><span class="cca-ball">' + k + '</span><small>' + (cat[k] || 0) + ((cat[k] || 0) === 1 ? ' volta' : ' volte') + '</small></div>'; }).join('') + '</div>' +
         (jackpot.length ? '<p style="margin-top:12px;color:var(--text-muted)">Attenzione: ' + jackpot.length + ' evento/i a 6 punti nel periodo, escluso/i dal vinto stimato (jackpot troppo variabile per una media).</p>' : '') +
         '<p style="margin-top:12px;color:var(--text-muted)">' + esc(data.prize_table_note || '') + '</p></section>' +
         '<section class="cca-history-list">' + rows.slice().reverse().slice(0, 60).map(function (r) { return '<article class="cca-card cca-history-row"><div><strong>#' + esc(r.seq) + '</strong><small>' + esc(r.date) + '</small></div><div><span>hit medio ' + esc(r.avg_hits) + '</span> &middot; <span>speso &euro;' + esc(r.cost) + '</span> &middot; <span>vinto &euro;' + esc(r.estimated_prize) + '</span></div></article>'; }).join('') + '</section>';

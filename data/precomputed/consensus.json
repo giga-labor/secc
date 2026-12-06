@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 14:28:57",
+  "generated_at": "2026-12-06 16:48:28",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -419,6 +419,696 @@
       "number": 90,
       "support": 1,
       "algorithms": [
+        "equilibra-elefante"
+      ]
+    }
+  ],
+  "numbers": {
+    "1": {
+      "support": 0,
+      "algorithms": []
+    },
+    "2": {
+      "support": 4,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "distribuzione"
+      ]
+    },
+    "3": {
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "freq-delay-blend",
+        "transformer-attention"
+      ]
+    },
+    "4": {
+      "support": 1,
+      "algorithms": [
+        "autoencoder-anomaly"
+      ]
+    },
+    "5": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
+    },
+    "6": {
+      "support": 3,
+      "algorithms": [
+        "equilibra-elefante",
+        "equilibra-gatto",
+        "ritardo-massimo"
+      ]
+    },
+    "7": {
+      "support": 1,
+      "algorithms": [
+        "monte-carlo"
+      ]
+    },
+    "8": {
+      "support": 4,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "monte-carlo",
+        "ritardo-massimo"
+      ]
+    },
+    "9": {
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "ritardo-massimo"
+      ]
+    },
+    "10": {
+      "support": 2,
+      "algorithms": [
+        "autoencoder-anomaly",
+        "equilibra-elefante"
+      ]
+    },
+    "11": {
+      "support": 0,
+      "algorithms": []
+    },
+    "12": {
+      "support": 1,
+      "algorithms": [
+        "max-entropy"
+      ]
+    },
+    "13": {
+      "support": 0,
+      "algorithms": []
+    },
+    "14": {
+      "support": 0,
+      "algorithms": []
+    },
+    "15": {
+      "support": 1,
+      "algorithms": [
+        "ritardo-massimo"
+      ]
+    },
+    "16": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-elefante"
+      ]
+    },
+    "17": {
+      "support": 0,
+      "algorithms": []
+    },
+    "18": {
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "distribuzione"
+      ]
+    },
+    "19": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
+    },
+    "20": {
+      "support": 0,
+      "algorithms": []
+    },
+    "21": {
+      "support": 0,
+      "algorithms": []
+    },
+    "22": {
+      "support": 0,
+      "algorithms": []
+    },
+    "23": {
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    "24": {
+      "support": 6,
+      "algorithms": [
+        "max-entropy",
+        "adaptive-ensemble",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "autoencoder-anomaly",
+        "freq-classica"
+      ]
+    },
+    "25": {
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "equilibra-lepre"
+      ]
+    },
+    "26": {
+      "support": 0,
+      "algorithms": []
+    },
+    "27": {
+      "support": 1,
+      "algorithms": [
+        "ritardo-massimo"
+      ]
+    },
+    "28": {
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "feedforward-feature",
+        "freq-classica"
+      ]
+    },
+    "29": {
+      "support": 0,
+      "algorithms": []
+    },
+    "30": {
+      "support": 2,
+      "algorithms": [
+        "markov-chain",
+        "equilibra-gatto"
+      ]
+    },
+    "31": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
+    },
+    "32": {
+      "support": 0,
+      "algorithms": []
+    },
+    "33": {
+      "support": 1,
+      "algorithms": [
+        "markov-chain"
+      ]
+    },
+    "34": {
+      "support": 0,
+      "algorithms": []
+    },
+    "35": {
+      "support": 0,
+      "algorithms": []
+    },
+    "36": {
+      "support": 1,
+      "algorithms": [
+        "ritardo-massimo"
+      ]
+    },
+    "37": {
+      "support": 1,
+      "algorithms": [
+        "feedforward-feature"
+      ]
+    },
+    "38": {
+      "support": 0,
+      "algorithms": []
+    },
+    "39": {
+      "support": 0,
+      "algorithms": []
+    },
+    "40": {
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    "41": {
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "distribuzione",
+        "freq-classica"
+      ]
+    },
+    "42": {
+      "support": 0,
+      "algorithms": []
+    },
+    "43": {
+      "support": 0,
+      "algorithms": []
+    },
+    "44": {
+      "support": 0,
+      "algorithms": []
+    },
+    "45": {
+      "support": 0,
+      "algorithms": []
+    },
+    "46": {
+      "support": 0,
+      "algorithms": []
+    },
+    "47": {
+      "support": 1,
+      "algorithms": [
+        "autoencoder-anomaly"
+      ]
+    },
+    "48": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    "49": {
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    "50": {
+      "support": 2,
+      "algorithms": [
+        "transformer-attention",
+        "freq-classica"
+      ]
+    },
+    "51": {
+      "support": 0,
+      "algorithms": []
+    },
+    "52": {
+      "support": 1,
+      "algorithms": [
+        "distribuzione"
+      ]
+    },
+    "53": {
+      "support": 0,
+      "algorithms": []
+    },
+    "54": {
+      "support": 0,
+      "algorithms": []
+    },
+    "55": {
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    "56": {
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "freq-delay-blend",
+        "freq-classica"
+      ]
+    },
+    "57": {
+      "support": 0,
+      "algorithms": []
+    },
+    "58": {
+      "support": 2,
+      "algorithms": [
+        "freq-delay-blend",
+        "transformer-attention"
+      ]
+    },
+    "59": {
+      "support": 0,
+      "algorithms": []
+    },
+    "60": {
+      "support": 0,
+      "algorithms": []
+    },
+    "61": {
+      "support": 3,
+      "algorithms": [
+        "markov-chain",
+        "autoencoder-anomaly",
+        "distribuzione"
+      ]
+    },
+    "62": {
+      "support": 0,
+      "algorithms": []
+    },
+    "63": {
+      "support": 2,
+      "algorithms": [
+        "neural-stat-fusion",
+        "lstm-sequenziale"
+      ]
+    },
+    "64": {
+      "support": 0,
+      "algorithms": []
+    },
+    "65": {
+      "support": 0,
+      "algorithms": []
+    },
+    "66": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    "67": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
+    },
+    "68": {
+      "support": 0,
+      "algorithms": []
+    },
+    "69": {
+      "support": 1,
+      "algorithms": [
+        "markov-chain"
+      ]
+    },
+    "70": {
+      "support": 0,
+      "algorithms": []
+    },
+    "71": {
+      "support": 1,
+      "algorithms": [
+        "lstm-sequenziale"
+      ]
+    },
+    "72": {
+      "support": 0,
+      "algorithms": []
+    },
+    "73": {
+      "support": 0,
+      "algorithms": []
+    },
+    "74": {
+      "support": 1,
+      "algorithms": [
+        "freq-delay-blend"
+      ]
+    },
+    "75": {
+      "support": 5,
+      "algorithms": [
+        "adaptive-ensemble",
+        "neural-stat-fusion",
+        "feedforward-feature",
+        "lstm-sequenziale",
+        "equilibra-lepre"
+      ]
+    },
+    "76": {
+      "support": 0,
+      "algorithms": []
+    },
+    "77": {
+      "support": 0,
+      "algorithms": []
+    },
+    "78": {
+      "support": 0,
+      "algorithms": []
+    },
+    "79": {
+      "support": 3,
+      "algorithms": [
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "equilibra-gatto"
+      ]
+    },
+    "80": {
+      "support": 1,
+      "algorithms": [
+        "coppia-correlazione"
+      ]
+    },
+    "81": {
+      "support": 0,
+      "algorithms": []
+    },
+    "82": {
+      "support": 2,
+      "algorithms": [
+        "transformer-attention",
+        "equilibra-elefante"
+      ]
+    },
+    "83": {
+      "support": 0,
+      "algorithms": []
+    },
+    "84": {
+      "support": 0,
+      "algorithms": []
+    },
+    "85": {
+      "support": 12,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "transformer-attention",
+        "coppia-correlazione",
+        "distribuzione",
+        "freq-classica"
+      ]
+    },
+    "86": {
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "lstm-sequenziale"
+      ]
+    },
+    "87": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
+    },
+    "88": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-elefante"
+      ]
+    },
+    "89": {
+      "support": 1,
+      "algorithms": [
+        "autoencoder-anomaly"
+      ]
+    },
+    "90": {
+      "support": 1,
+      "algorithms": [
+        "equilibra-elefante"
+      ]
+    }
+  },
+  "top": [
+    {
+      "number": 85,
+      "support": 12,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "transformer-attention",
+        "coppia-correlazione",
+        "distribuzione",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 18,
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "distribuzione"
+      ]
+    },
+    {
+      "number": 28,
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "feedforward-feature",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 41,
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "distribuzione",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 24,
+      "support": 6,
+      "algorithms": [
+        "max-entropy",
+        "adaptive-ensemble",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "autoencoder-anomaly",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 75,
+      "support": 5,
+      "algorithms": [
+        "adaptive-ensemble",
+        "neural-stat-fusion",
+        "feedforward-feature",
+        "lstm-sequenziale",
+        "equilibra-lepre"
+      ]
+    },
+    {
+      "number": 2,
+      "support": 4,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "distribuzione"
+      ]
+    },
+    {
+      "number": 8,
+      "support": 4,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "monte-carlo",
+        "ritardo-massimo"
+      ]
+    },
+    {
+      "number": 3,
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "freq-delay-blend",
+        "transformer-attention"
+      ]
+    },
+    {
+      "number": 6,
+      "support": 3,
+      "algorithms": [
+        "equilibra-elefante",
+        "equilibra-gatto",
+        "ritardo-massimo"
+      ]
+    },
+    {
+      "number": 56,
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "freq-delay-blend",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 61,
+      "support": 3,
+      "algorithms": [
+        "markov-chain",
+        "autoencoder-anomaly",
+        "distribuzione"
+      ]
+    },
+    {
+      "number": 79,
+      "support": 3,
+      "algorithms": [
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "equilibra-gatto"
+      ]
+    },
+    {
+      "number": 9,
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "ritardo-massimo"
+      ]
+    },
+    {
+      "number": 10,
+      "support": 2,
+      "algorithms": [
+        "autoencoder-anomaly",
         "equilibra-elefante"
       ]
     }
