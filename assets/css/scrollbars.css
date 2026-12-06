@@ -1,0 +1,31 @@
+/* Barre di scorrimento larghe e ben visibili, in tutto il sito.
+   Dove una barra e' nascosta di proposito (scrollbar-width: none, es. le linguette) resta nascosta. */
+:root { --cc-sb-size: 16px; --cc-sb-thumb: #ffd966; --cc-sb-track: rgba(255, 255, 255, .09); }
+
+/* Chrome, Edge, Safari: larghezza e colori espliciti */
+@supports selector(::-webkit-scrollbar) {
+  *::-webkit-scrollbar { width: var(--cc-sb-size); height: var(--cc-sb-size); }
+  *::-webkit-scrollbar-track {
+    background: var(--cc-sb-track);
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12);
+  }
+  *::-webkit-scrollbar-thumb {
+    min-height: 56px; min-width: 56px;
+    background: linear-gradient(180deg, #ffe9ad, var(--cc-sb-thumb));
+    border: 3px solid rgba(8, 12, 18, .85);
+    border-radius: 999px;
+    box-shadow: 0 0 8px rgba(255, 217, 102, .45);
+  }
+  *::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #fff3cc, #ffe08a); }
+  *::-webkit-scrollbar-thumb:active { background: #fff3cc; }
+  *::-webkit-scrollbar-corner { background: transparent; }
+  /* Le regole "thin" della colonna annunci disattiverebbero lo stile qui sopra */
+  .ad-rail__panel, .table-scroll-fixedbar { scrollbar-width: auto !important; scrollbar-color: auto !important; }
+}
+
+/* Firefox: solo colori e larghezza standard (auto = barra piena) */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-color: var(--cc-sb-thumb) rgba(255, 255, 255, .12); }
+  html, body, .ad-rail__panel { scrollbar-width: auto; }
+}

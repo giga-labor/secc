@@ -310,10 +310,6 @@ main input[type="search"]:focus,main input[type="text"]:focus{
 [class*="bg-neon"]{background-color:rgba(110,231,255,.08)!important}
 
 /* ── SCROLLBAR ───────────────────────────────────────────────── */
-::-webkit-scrollbar{width:9px;height:9px}
-::-webkit-scrollbar-track{background:#05030c}
-::-webkit-scrollbar-thumb{background:rgba(139,92,246,.25);border-radius:5px}
-::-webkit-scrollbar-thumb:hover{background:rgba(139,92,246,.45)}
 
 /* ── SELECTION ───────────────────────────────────────────────── */
 ::selection{background:rgba(139,92,246,.35);color:var(--v8-ink)}

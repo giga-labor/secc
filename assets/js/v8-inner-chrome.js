@@ -669,7 +669,7 @@
       var l = document.createElement('link');
       l.id = 'v8skin-css';
       l.rel = 'stylesheet';
-      l.href = '/assets/css/v8skin.css?v=20260613-performance-scale';
+      l.href = '/assets/css/v8skin.css?v=20261206-scrollbar';
       document.head.appendChild(l);
     }
     injectRailSafeLayout();
