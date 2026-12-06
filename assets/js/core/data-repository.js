@@ -19,7 +19,7 @@
     const cacheKey = `${url}|${options.cache || 'default'}`;
     if (jsonCache.has(cacheKey)) return jsonCache.get(cacheKey);
     const promise = (async () => {
-      const res = await fetch(url, { cache: options.cache || 'no-store' });
+      const res = await fetch(url, { cache: options.cache || 'no-cache' });
       if (!res.ok) throw new Error(`json_fetch_failed:${res.status}:${url}`);
       return res.json();
     })();
@@ -33,7 +33,7 @@
   };
 
   const loadCardsByManifest = async (manifestPath) => {
-    const entries = await fetchJson(manifestPath, { cache: 'no-store' });
+    const entries = await fetchJson(manifestPath, { cache: 'no-cache' });
     if (!Array.isArray(entries)) return [];
     if (window.CARDS_INDEX && typeof window.CARDS_INDEX.load === 'function') {
       return window.CARDS_INDEX.load(manifestPath);
@@ -42,7 +42,7 @@
     for (const entry of entries) {
       if (typeof entry !== 'string') continue;
       try {
-        const card = await fetchJson(entry, { cache: 'no-store' });
+        const card = await fetchJson(entry, { cache: 'no-cache' });
         if (card && typeof card === 'object') out.push(card);
       } catch (_) {
         // skip invalid card

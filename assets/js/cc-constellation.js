@@ -29,12 +29,15 @@
   var ctx = canvas.getContext('2d');
   if (!ctx) return;
 
+  var perf = window.CCPerf || null;
   var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  function currentDpr() { return perf ? Math.min(perf.profile().pixelRatio(window.devicePixelRatio || 1), 2) : Math.min(window.devicePixelRatio || 1, 2); }
   var width = 0, height = 0, points = [], pointer = null, rafId = null, running = true;
 
   function pointCount(w, h) {
     var area = w * h;
-    return Math.round(Math.min(110, Math.max(36, area / 9000)));
+    var n = Math.round(Math.min(110, Math.max(36, area / 9000)));
+    return perf ? Math.round(n * perf.profile().sky) : n;
   }
 
   function makePoint(w, h) {
@@ -48,6 +51,7 @@
   }
 
   function resize() {
+    dpr = currentDpr();
     width = window.innerWidth;
     height = window.innerHeight;
     canvas.width = Math.round(width * dpr);
@@ -149,11 +153,23 @@
     });
   }
 
+  var loop = null;
   function frame() {
-    if (!running) return;
     step();
     draw();
-    rafId = requestAnimationFrame(frame);
+  }
+  function fallbackFrame() {
+    if (!running) return;
+    frame();
+    rafId = requestAnimationFrame(fallbackFrame);
+  }
+
+  // Livello low: la costellazione resta spenta (nessun loop, canvas nascosto).
+  function sync() {
+    var on = !perf || perf.profile().sky > 0;
+    canvas.style.display = on ? 'block' : 'none';
+    if (!loop) return;
+    if (on) { resize(); loop.start(); } else loop.stop();
   }
 
   function start() {
@@ -168,12 +184,18 @@
     window.addEventListener('touchend', clearPointer, { passive: true });
     window.addEventListener('touchcancel', clearPointer, { passive: true });
     window.addEventListener('resize', onResize);
-    document.addEventListener('visibilitychange', function () {
-      running = document.visibilityState === 'visible';
-      if (running && !rafId) frame();
-      else if (!running && rafId) { cancelAnimationFrame(rafId); rafId = null; }
-    });
-    frame();
+    if (perf) {
+      loop = perf.loop(frame, { bg: true, fps: { 0: 0, 1: 30, 2: 0 } });
+      perf.on(sync);
+      sync();
+    } else {
+      document.addEventListener('visibilitychange', function () {
+        running = document.visibilityState === 'visible';
+        if (running && !rafId) fallbackFrame();
+        else if (!running && rafId) { cancelAnimationFrame(rafId); rafId = null; }
+      });
+      fallbackFrame();
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);

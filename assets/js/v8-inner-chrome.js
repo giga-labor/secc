@@ -515,7 +515,7 @@
     function next() {
       if (idx >= candidates.length) return Promise.resolve(null);
       var url = candidates[idx++];
-      return fetch(url, options || { cache: 'no-store' })
+      return fetch(url, options || { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : next(); })
         .catch(next);
     }
@@ -950,9 +950,9 @@
     sheet.dataset.v8Hydrated = '1';
     var _sheetsPromise = (typeof DataRegistry !== 'undefined')
       ? DataRegistry.load('algorithms.sheets').catch(function () {
-          return v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'no-store' });
+          return v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'default' });
         })
-      : v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'no-store' });
+      : v8FetchJson('/data/precomputed/algorithm-sheets.json', { cache: 'default' });
     _sheetsPromise
       .then(function (payload) {
       var sheets = payload && payload.sheets && typeof payload.sheets === 'object' ? payload.sheets : {};
@@ -1024,7 +1024,7 @@
     if (!sheet || sheet.querySelector('#v8sheet-storico')) return;
     var base = String(window.location.pathname || '').replace(/index\.html$/i, '');
     if (base.slice(-1) !== '/') base += '/';
-    fetch(base + 'out/historical-db.csv', { cache: 'no-store' })
+    fetch(base + 'out/historical-db.csv', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.text() : null; })
       .then(function (text) {
         if (!text) return;
@@ -1236,22 +1236,51 @@
     });
   }
 
+  // Carica il regolatore di qualita' (cc-perf.js) una sola volta e chiama cb(CCPerf|null).
+  function withPerf(cb) {
+    if (window.CCPerf) return cb(window.CCPerf);
+    var el = document.getElementById('cc-perf-js');
+    if (!el) {
+      el = document.createElement('script');
+      el.id = 'cc-perf-js';
+      el.src = '/assets/js/cc-perf.js?v=02.00.030';
+      document.head.appendChild(el);
+    }
+    el.addEventListener('load', function () { cb(window.CCPerf || null); });
+    el.addEventListener('error', function () { cb(null); });
+  }
+
   function startSky(cv) {
     if (!cv || !cv.getContext) return;
+    withPerf(function (perf) { runSky(cv, perf); });
+  }
+
+  // Cielo di numeri collegati: punti, fps e visibilita' seguono il livello CCPerf
+  // (low = spento, mid = meta' dei punti a 30 fps, high = pieno). Pausa se tab nascosta.
+  function runSky(cv, perf) {
     var ctx = cv.getContext('2d');
     var W = 0, H = 0, mx = -9999, my = -9999;
+    var BASE = 90;
+    var pts = [];
+    function target() { return perf ? Math.round(BASE * perf.profile().sky) : BASE; }
     function resize() {
-
       W = cv.width = Math.max(1, cv.clientWidth || Math.round(window.innerWidth * 0.666667));
       H = cv.height = Math.max(1, cv.clientHeight || Math.round(window.innerHeight * 0.4));
     }
+    function fit() {
+      var n = target();
+      while (pts.length > n) pts.pop();
+      while (pts.length < n) {
+        var k = pts.length + 1;
+        pts.push({ n: ((k - 1) % 90) + 1, x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 0.18, vy: (Math.random() - 0.5) * 0.18 });
+      }
+    }
     resize();
+    fit();
     window.addEventListener('resize', resize, { passive: true });
     window.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; }, { passive: true });
-    var pts = [];
-    for (var i = 1; i <= 90; i++) {
-      pts.push({ n: i, x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 0.18, vy: (Math.random() - 0.5) * 0.18 });
-    }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     function frame() {
       ctx.clearRect(0, 0, W, H);
       var link = 130, link2 = link * link;
@@ -1280,9 +1309,30 @@
           ctx.fillText(p.n, p.x + 7, p.y - 6);
         }
       }
-      requestAnimationFrame(frame);
     }
-    requestAnimationFrame(frame);
+
+    if (!perf) {                      // senza regolatore: comportamento storico, ma con pausa a tab nascosta
+      if (reduce) { frame(); return; }
+      var raf = 0;
+      var run = function () { frame(); raf = requestAnimationFrame(run); };
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else if (!raf) run();
+      });
+      run();
+      return;
+    }
+
+    var loop = perf.loop(frame, { bg: true, fps: { 0: 0, 1: 30, 2: 0 } });
+    function sync() {
+      var on = perf.profile().sky > 0;
+      // v8skin.css forza display:block !important: serve !important anche inline per nasconderlo.
+      if (on) cv.style.setProperty('display', 'block'); else cv.style.setProperty('display', 'none', 'important');
+      if (!on || reduce) { loop.stop(); if (reduce && on) frame(); return; }
+      fit();
+      loop.start();
+    }
+    perf.on(sync);
+    sync();
   }
 
   // ── HERO SCHEDA ALGORITMO (score ring) ──
@@ -1298,7 +1348,7 @@
                  document.querySelector('main');
     if (!anchor) return;
 
-    v8FetchJson('/data/cards-index.json', { cache: 'no-store' })
+    v8FetchJson('/data/cards-index.json', { cache: 'no-cache' })
       .then(function (cards) {
         cards = Array.isArray(cards) ? cards : [];
         function normPagePath(value) {
@@ -1644,7 +1694,7 @@
           }
         }
 
-        fetch('out/snapshot.json', { cache: 'no-store' })
+        fetch('out/snapshot.json', { cache: 'no-cache' })
           .then(function (res) { return res.ok ? res.json() : null; })
           .then(function (snap) {
             if (!snap || !snap.metrics) return;
@@ -1663,8 +1713,8 @@
           .catch(function () {});
 
         Promise.all([
-          v8FetchJson('/data/cards-index.json', { cache: 'no-store' }).catch(function () { return null; }),
-          v8FetchJson('/data/precomputed/ranking.json', { cache: 'no-store' }).catch(function () { return null; })
+          v8FetchJson('/data/cards-index.json', { cache: 'no-cache' }).catch(function () { return null; }),
+          v8FetchJson('/data/precomputed/ranking.json', { cache: 'no-cache' }).catch(function () { return null; })
         ]).then(function (results) {
           var cards = Array.isArray(results[0]) ? results[0] : [];
           var rankingDb = results[1] && Array.isArray(results[1].rows) ? results[1].rows : [];

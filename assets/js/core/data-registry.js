@@ -41,7 +41,7 @@
 
   function _fetchRegistry() {
     if (_loadPromise) return _loadPromise;
-    _loadPromise = fetch(REGISTRY_URL, { cache: 'no-store' })
+    _loadPromise = fetch(REGISTRY_URL, { cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) throw new Error('DataRegistry: HTTP ' + r.status);
         return r.json();
@@ -98,10 +98,10 @@
         return type === 'csv' ? r.text() : r.json();
       }
 
-      return fetch(path, { cache: 'no-store' }).then(_parse).catch(function (err) {
+      return fetch(path, { cache: 'no-cache' }).then(_parse).catch(function (err) {
         if (fallback) {
           console.warn('[DataRegistry] ' + path + ' fallito, provo legacy: ' + fallback);
-          return fetch(fallback, { cache: 'no-store' }).then(_parse);
+          return fetch(fallback, { cache: 'no-cache' }).then(_parse);
         }
         throw err;
       });

@@ -993,7 +993,7 @@
     if (window.CC_REPO && typeof window.CC_REPO.loadCardsByManifest === 'function') {
       return window.CC_REPO.loadCardsByManifest('data/modules-manifest.json');
     }
-    const res = await fetch('data/modules-manifest.json', { cache: 'no-store' });
+    const res = await fetch('data/modules-manifest.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(`manifest_http_${res.status}`);
     const manifest = await res.json();
     const entries = Array.isArray(manifest?.cards) ? manifest.cards : (Array.isArray(manifest) ? manifest : []);
@@ -1003,7 +1003,7 @@
         const url = resolveWithBase(String(entry || '').trim());
         if (!url) return null;
         try {
-          const cardRes = await fetch(url, { cache: 'no-store' });
+          const cardRes = await fetch(url, { cache: 'no-cache' });
           if (!cardRes.ok) return null;
           return await cardRes.json();
         } catch (_) {
@@ -1942,7 +1942,7 @@
     if (this._latestArchiveSeqPromise) return this._latestArchiveSeqPromise;
     this._latestArchiveSeqPromise = (async () => {
       try {
-        const response = await fetch(resolveWithBase('archives/draws/draws.csv'), { cache: 'no-store' });
+        const response = await fetch(resolveWithBase('archives/draws/draws.csv'), { cache: 'no-cache' });
         if (!response.ok) return null;
         const raw = await response.text();
         const rows = this.parseCsvRows(raw);
@@ -1961,7 +1961,7 @@
     if (this._latestDrawDataPromise) return this._latestDrawDataPromise;
     this._latestDrawDataPromise = (async () => {
       try {
-        const response = await fetch(resolveWithBase('archives/draws/draws.csv'), { cache: 'no-store' });
+        const response = await fetch(resolveWithBase('archives/draws/draws.csv'), { cache: 'no-cache' });
         if (!response.ok) return null;
         const raw = await response.text();
         const rows = this.parseCsvRows(raw);
@@ -2068,7 +2068,7 @@
     if (this._csvRowsCache.has(url)) return this._csvRowsCache.get(url);
     const loadPromise = (async () => {
       try {
-        const response = await fetch(url, { cache: 'no-store' });
+        const response = await fetch(url, { cache: 'no-cache' });
         if (!response.ok) return null;
         const raw = await response.text();
         return this.parseCsvRows(raw);

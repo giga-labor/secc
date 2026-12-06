@@ -35,7 +35,7 @@ async function loadCardsIndex(path) {
     return window.CARDS_INDEX.load(path);
   }
 
-  const manifestRes = await fetch(resolveWithBase(path), { cache: 'no-store' });
+  const manifestRes = await fetch(resolveWithBase(path), { cache: 'no-cache' });
   if (!manifestRes.ok) throw new Error(`manifest ${manifestRes.status}`);
   const manifest = await manifestRes.json();
   if (!Array.isArray(manifest)) return [];
@@ -45,7 +45,7 @@ async function loadCardsIndex(path) {
       if (typeof entry !== 'string') return null;
       try {
         const normalizedEntry = String(entry).replace(/\\/g, '/');
-        const response = await fetch(resolveWithBase(normalizedEntry), { cache: 'no-store' });
+        const response = await fetch(resolveWithBase(normalizedEntry), { cache: 'no-cache' });
         if (!response.ok) return null;
         const card = await response.json();
         if (!card || typeof card !== 'object') return null;

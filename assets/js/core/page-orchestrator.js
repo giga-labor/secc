@@ -27,7 +27,7 @@
 
   const loadLayout = async (ctx, layoutPath) => {
     if (!ctx.repo || !ctx.repo.fetchJson) throw new Error('repository_unavailable');
-    return ctx.repo.fetchJson(layoutPath, { cache: 'no-store' });
+    return ctx.repo.fetchJson(layoutPath, { cache: 'no-cache' });
   };
 
   const start = async () => {

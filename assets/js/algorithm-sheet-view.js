@@ -104,7 +104,7 @@
 
         ensurePredictionHistorySection();
 
-        fetch('out/historical-db.csv', { cache: 'no-store' })
+        fetch('out/historical-db.csv', { cache: 'no-cache' })
           .then((res) => {
             if (!res.ok) throw new Error(`status ${res.status}`);
             return res.text();
@@ -241,7 +241,7 @@
         if (fixed) fixed.remove();
         if (document.body) document.body.removeAttribute('data-sheet-fixed-title-ready');
       };
-      fetch('card.json', { cache: 'no-store' })
+      fetch('card.json', { cache: 'no-cache' })
         .then((res) => (res.ok ? res.json() : null))
         .then((card) => {
           ensureFixedSheetTitle();
@@ -794,7 +794,7 @@
         return rows.filter((row) => !String(row.draw).toLowerCase().includes('nr. sequenziale') && String(row.draw).toLowerCase() !== 'concorso');
       };
 
-      fetch('out/historical-db.csv', { cache: 'no-store' })
+      fetch('out/historical-db.csv', { cache: 'no-cache' })
         .then((res) => {
           if (!res.ok) throw new Error(`status ${res.status}`);
           return res.text();
@@ -993,8 +993,8 @@
         const currentId = resolveCurrentAlgorithmId();
         if (!currentId) return Promise.resolve(null);
         const rankingFetch = (typeof DataRegistry !== 'undefined')
-          ? DataRegistry.load('algorithms.rankings_db').catch(() => fetch('../../../../data/precomputed/ranking.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null))
-          : fetch('../../../../data/precomputed/ranking.json', { cache: 'no-store' }).then(res => { if (!res.ok) throw new Error(`status ${res.status}`); return res.json(); });
+          ? DataRegistry.load('algorithms.rankings_db').catch(() => fetch('../../../../data/precomputed/ranking.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null))
+          : fetch('../../../../data/precomputed/ranking.json', { cache: 'no-cache' }).then(res => { if (!res.ok) throw new Error(`status ${res.status}`); return res.json(); });
         return rankingFetch.then((data) => {
           const rows = Array.isArray(data?.rows) ? data.rows : [];
           const idx = rows.findIndex((row) => {
@@ -1020,8 +1020,8 @@
           return;
         }
         const _rankingFetch = (typeof DataRegistry !== 'undefined')
-          ? DataRegistry.load('algorithms.rankings_db').catch(() => fetch('../../../../data/precomputed/ranking.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null))
-          : fetch('../../../../data/precomputed/ranking.json', { cache: 'no-store' }).then(res => { if (!res.ok) throw new Error(`status ${res.status}`); return res.json(); });
+          ? DataRegistry.load('algorithms.rankings_db').catch(() => fetch('../../../../data/precomputed/ranking.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null))
+          : fetch('../../../../data/precomputed/ranking.json', { cache: 'no-cache' }).then(res => { if (!res.ok) throw new Error(`status ${res.status}`); return res.json(); });
         _rankingFetch
           .then((data) => {
             const rows = Array.isArray(data?.rows) ? data.rows : [];
@@ -1049,7 +1049,7 @@
       const injectPrevNextNav = () => {
         const currentId = resolveCurrentAlgorithmId();
         if (!currentId) return;
-        fetch('../../../../data/modules-manifest.json', { cache: 'no-store' })
+        fetch('../../../../data/modules-manifest.json', { cache: 'no-cache' })
           .then(res => res.ok ? res.json() : null)
           .then(manifest => {
             const paths = (Array.isArray(manifest) ? manifest : [])
@@ -1068,8 +1068,8 @@
             const nextHref = nextId ? `../${nextId}/` : null;
             // Fetch titoli per prev/next
             const fetches = [
-              prevHref ? fetch(`../../../../pages/algoritmi/algs/${prevId}/card.json`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null),
-              nextHref ? fetch(`../../../../pages/algoritmi/algs/${nextId}/card.json`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null)
+              prevHref ? fetch(`../../../../pages/algoritmi/algs/${prevId}/card.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null),
+              nextHref ? fetch(`../../../../pages/algoritmi/algs/${nextId}/card.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null)
             ];
             Promise.all(fetches).then(([prevCard, nextCard]) => {
               const prevTitle = prevCard?.title || prevId || '←';
@@ -1338,13 +1338,13 @@
       };
 
       // Carica snapshot.json PRIMA dei CSV per pre-popolare senza "--"
-      fetch('out/snapshot.json', { cache: 'no-store' })
+      fetch('out/snapshot.json', { cache: 'no-cache' })
         .then((res) => res.ok ? res.json() : null)
         .then((snap) => { if (snap) applySnapshot(snap); })
         .catch(() => {});
 
       // CSV: sovrascrivono il snapshot con dati più completi se disponibili
-      fetch('out/algorithm-sheet.csv', { cache: 'no-store' })
+      fetch('out/algorithm-sheet.csv', { cache: 'no-cache' })
         .then((res) => {
           if (!res.ok) throw new Error(`status ${res.status}`);
           return res.text();
@@ -1359,7 +1359,7 @@
           renderOperationalAlgorithmPanel();
         });
 
-      fetch('out/metrics-db.csv', { cache: 'no-store' })
+      fetch('out/metrics-db.csv', { cache: 'no-cache' })
         .then((res) => {
           if (!res.ok) throw new Error(`status ${res.status}`);
           return res.text();
@@ -1378,7 +1378,7 @@
           setSummaryRanking(computeRanking([]));
         });
 
-      fetch('out/analysis.txt', { cache: 'no-store' })
+      fetch('out/analysis.txt', { cache: 'no-cache' })
         .then((res) => {
           if (!res.ok) throw new Error(`status ${res.status}`);
           return res.text();

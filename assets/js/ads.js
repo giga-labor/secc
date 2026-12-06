@@ -589,7 +589,7 @@ const resolveLatestDrawSeq = async () => {
   }
 
   try {
-    const response = await fetch(`${resolveSiteBase()}archives/draws/draws.csv`, { cache: 'no-store' });
+    const response = await fetch(`${resolveSiteBase()}archives/draws/draws.csv`, { cache: 'no-cache' });
     if (!response.ok) return '';
     const raw = await response.text();
     const lines = raw

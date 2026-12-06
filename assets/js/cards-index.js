@@ -9,9 +9,9 @@
     async load(cardsIndexPath) {
       const aggregatePath = resolveAggregateIndexPath(cardsIndexPath);
       if (aggregatePath) {
-        const aggregate = await fetchJson(resolveWithBase(aggregatePath), { cache: 'no-store' }, true);
+        const aggregate = await fetchJson(resolveWithBase(aggregatePath), { cache: 'no-cache' }, true);
         const manifestPath = resolveWithBase(resolveManifestPath(cardsIndexPath));
-        const manifest = await fetchJson(manifestPath, { cache: 'no-store' }, true);
+        const manifest = await fetchJson(manifestPath, { cache: 'no-cache' }, true);
         if (Array.isArray(aggregate) && aggregate.length) {
           const aggregateCards = aggregate
             .map((card) => normalizeCard(card))
@@ -24,11 +24,11 @@
         }
       }
       const manifestPath = resolveWithBase(resolveManifestPath(cardsIndexPath));
-      const manifest = await fetchJson(manifestPath, { cache: 'no-store' }, true);
+      const manifest = await fetchJson(manifestPath, { cache: 'no-cache' }, true);
       if (Array.isArray(manifest) && manifest.length) {
         return buildFromManifest(manifest);
       }
-      const fallback = await fetchJson(resolveWithBase(cardsIndexPath), { cache: 'no-store' }, false);
+      const fallback = await fetchJson(resolveWithBase(cardsIndexPath), { cache: 'no-cache' }, false);
       if (!Array.isArray(fallback)) return [];
       return fallback
         .map((card) => normalizeCard(card))
@@ -72,7 +72,7 @@
     if (typeof entry !== 'string') return null;
     const normalizedEntry = normalizePath(entry);
     const cardUrl = resolveWithBase(normalizedEntry);
-    const data = await fetchJson(cardUrl, { cache: 'no-store' }, true);
+    const data = await fetchJson(cardUrl, { cache: 'no-cache' }, true);
     if (!data || typeof data !== 'object') return null;
 
     const cardBase = normalizedEntry.replace(/card\.json$/i, '');

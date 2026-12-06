@@ -1,3 +1,10 @@
+// Regolatore qualita'/fps (cc-perf.js). Se manca, valori "high" equivalenti al comportamento storico.
+const CCP = window.CCPerf || {
+  state: () => ({ level: 2, extra: 0 }),
+  profile: () => ({ level: 2, tier: 'high', extra: 0, scale: 1, octaves: 7, stars: 72, bits: 16, lite: 0, mirror: false, aa: true, pixelRatio: (d) => Math.min(d || 1, 2) }),
+  on: () => () => {},
+  loop: (cb) => { let r = 0, l = 0; const p = (t) => { r = requestAnimationFrame(p); cb(t, l ? t - l : 16); l = t; }; return { start() { if (!r) r = requestAnimationFrame(p); }, stop() { cancelAnimationFrame(r); r = 0; } }; }
+};
 const canvases = Array.from(document.querySelectorAll('[data-wormhole-canvas]')).filter(el => el instanceof HTMLCanvasElement);
 if (!canvases.length) {
   // no-op
@@ -68,7 +75,7 @@ if (!canvases.length) {
         span.appendChild(core);
 
         const sideSign = i < mid ? -1 : (i > mid ? 1 : (Math.random() < 0.5 ? -1 : 1));
-        const bitCount = 16;
+        const bitCount = CCP.profile().bits;
         for (let b = 0; b < bitCount; b += 1) {
           const bit = document.createElement('span');
           bit.className = 'oracle-wormhole__char-bit';
@@ -158,13 +165,12 @@ if (!canvases.length) {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const particles = [];
-    const count = 1800;
-    let raf = 0, t0 = performance.now();
-    let firstTextDelayTimer = 0;
+    const count = Math.round(1800 * Math.min(1, CCP.profile().level === 2 ? 1 : 0.3));
+    let t0 = performance.now();
     const reset = p => { p.r=0.12+Math.random()*1.1; p.a=Math.random()*TAU; p.z=Math.random(); p.s=0.24+Math.random()*1.9; };
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio||1,2);
+      const dpr = CCP.profile().pixelRatio(window.devicePixelRatio||1);
       canvas.width=Math.max(1,Math.floor(rect.width*dpr));
       canvas.height=Math.max(1,Math.floor(rect.height*dpr));
       ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -183,32 +189,13 @@ if (!canvases.length) {
         ctx.strokeStyle=`rgba(170,215,255,${Math.min(.95,.08+d*.06)})`;ctx.lineWidth=Math.min(2.4,.25+d*.02);
         ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+Math.cos(p.a)*Math.min(26,2+d*.7),y+Math.sin(p.a)*Math.min(26,2+d*.7)*.76);ctx.stroke();
       }
-      raf=requestAnimationFrame(draw);
     };
-    resize();window.addEventListener('resize',resize,{passive:true});raf=requestAnimationFrame(draw);
+    resize();window.addEventListener('resize',resize,{passive:true});
+    const fallbackLoop = CCP.loop((now) => draw(now), { el: canvas });
+    fallbackLoop.start();
     if (!textAnimationsStarted) {
-      firstTextDelayTimer = window.setTimeout(() => {
-        startTextAnimations();
-        firstTextDelayTimer = 0;
-      }, FIRST_TEXT_DELAY_MS);
+      window.setTimeout(startTextAnimations, FIRST_TEXT_DELAY_MS);
     }
-    document.addEventListener('visibilitychange',()=>{
-      if(document.hidden){
-        if(raf)cancelAnimationFrame(raf);raf=0;
-        if (firstTextDelayTimer) {
-          window.clearTimeout(firstTextDelayTimer);
-          firstTextDelayTimer = 0;
-        }
-      }else if(!raf){
-        t0=performance.now();raf=requestAnimationFrame(draw);
-        if (!textAnimationsStarted && !firstTextDelayTimer) {
-          firstTextDelayTimer = window.setTimeout(() => {
-            startTextAnimations();
-            firstTextDelayTimer = 0;
-          }, FIRST_TEXT_DELAY_MS);
-        }
-      }
-    });
   };
 
   // ── THREE.JS – WORMHOLE FOTOGRAFICO (un'istanza per occhio) ──────────
@@ -220,9 +207,10 @@ if (!canvases.length) {
       const eyeLerp = 0.032 + (Math.sin(eyeSeed) * 0.5 + 0.5) * 0.022;
       const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js');
 
-      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+      const perf0 = CCP.profile();
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: perf0.aa, alpha: true, powerPreference: perf0.level === 2 ? 'high-performance' : 'default' });
       renderer.setClearColor(0x000000, 0);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setPixelRatio(perf0.pixelRatio(window.devicePixelRatio));
 
       const scene  = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(80, 16 / 9, 0.01, 50);
@@ -236,7 +224,10 @@ if (!canvases.length) {
           uStarFlow: { value: 0.0 },
           uSpeed:  { value: 1.0 },
           uAspect: { value: 16 / 9 },
-          uMouse:  { value: new THREE.Vector2(0, 0) }
+          uMouse:  { value: new THREE.Vector2(0, 0) },
+          uOct:    { value: 7 },
+          uStars:  { value: 72 },
+          uLite:   { value: 0.0 }
         },
         vertexShader: /* glsl */`
           varying vec2 vUv;
@@ -251,6 +242,9 @@ if (!canvases.length) {
           uniform float uSpeed;
           uniform float uAspect;
           uniform vec2  uMouse;
+          uniform int   uOct;
+          uniform int   uStars;
+          uniform float uLite;
 
           // ── Hash / noise ───────────────────────────────────────────
           float h11(float n){ return fract(sin(n)*43758.5453); }
@@ -266,7 +260,7 @@ if (!canvases.length) {
 
           float fbm(vec2 p){
             float v=0.,a=.5;
-            for(int i=0;i<7;i++){ v+=vnoise(p)*a; p*=2.03; a*=.49; }
+            for(int i=0;i<7;i++){ if(i>=uOct) break; v+=vnoise(p)*a; p*=2.03; a*=.49; }
             return v;
           }
 
@@ -348,6 +342,7 @@ if (!canvases.length) {
             float rr = length(uv);
 
             for(int i = 0; i < 72; i++){
+              if(i >= uStars) break;
               float id = float(i);
               float seed = id * 19.137;
               float a0 = h11(seed + 0.3) * 6.2831853;
@@ -433,18 +428,26 @@ if (!canvases.length) {
 
             // Nebulosa: in rallentamento diventa piu piena/morbida, ma sempre in avanzamento.
             float calmFactor = smoothstep(1.12, 0.62, speedFactor);
-            vec2 calmJit = vec2(
-              fbm(lensedSky * 3.1 + vec2(uTime * 0.05, -uTime * 0.04)) - 0.5,
-              fbm(lensedSky.yx * 2.7 + vec2(-uTime * 0.04, uTime * 0.05)) - 0.5
-            );
-            vec2 calmSkyA = lensedSky * 0.22 + 0.5 + calmJit * (0.08 * calmFactor);
             vec3 nebFast = nebula(skyA);
-            vec3 nebCalm = nebula(calmSkyA) * 1.18;
-            space += mix(nebFast, nebCalm, calmFactor * 0.85);
+            if(calmFactor > 0.001 && uLite < 0.5){
+              vec2 calmJit = vec2(
+                fbm(lensedSky * 3.1 + vec2(uTime * 0.05, -uTime * 0.04)) - 0.5,
+                fbm(lensedSky.yx * 2.7 + vec2(-uTime * 0.04, uTime * 0.05)) - 0.5
+              );
+              vec2 calmSkyA = lensedSky * 0.22 + 0.5 + calmJit * (0.08 * calmFactor);
+              vec3 nebCalm = nebula(calmSkyA) * 1.18;
+              space += mix(nebFast, nebCalm, calmFactor * 0.85);
+            } else {
+              space += nebFast;
+            }
 
             // Campo stellare multi-scala (stelle vicine, medie, lontane)
-            vec2 st1 = starGrid(flowSky * 0.28 + 0.5, 38.0, 0.065);
-            vec2 st2 = starGrid(flowSky * 0.20 + 0.5, 26.0, 0.055);
+            vec2 st1 = vec2(0.0);
+            vec2 st2 = vec2(0.0);
+            if(uLite < 0.5){
+              st1 = starGrid(flowSky * 0.28 + 0.5, 38.0, 0.065);
+              st2 = starGrid(flowSky * 0.20 + 0.5, 26.0, 0.055);
+            }
             vec2 st3 = starGrid(flowSky * 0.14 + 0.5, 16.0, 0.045);
             vec2 st4 = starGrid(flowSky * 0.09 + 0.5,  9.0, 0.035);
 
@@ -504,8 +507,12 @@ if (!canvases.length) {
             // Distorsione del nucleo senza cerchi visibili.
             float coreZone = smoothstep(throatR * 2.25, throatR * 0.92, r);
             float mirrorAxis = atan(uv.y, -uv.x);
-            float shear = sin(mirrorAxis * 7.0 - uTime * 1.55 + fbm(uv * 7.2 + uTime * 0.25) * 3.5);
-            float swirl = sin(mirrorAxis * 4.0 + uTime * 1.2 + fbm(uv * 5.0 - uTime * 0.2) * 2.4);
+            float shear = 0.0;
+            float swirl = 0.0;
+            if(coreZone > 0.0){
+              shear = sin(mirrorAxis * 7.0 - uTime * 1.55 + fbm(uv * 7.2 + uTime * 0.25) * 3.5);
+              swirl = sin(mirrorAxis * 4.0 + uTime * 1.2 + fbm(uv * 5.0 - uTime * 0.2) * 2.4);
+            }
             vec3 sceneTint = normalize(space + vec3(0.02, 0.015, 0.01));
             vec3 warped = vec3(
               space.r * (1.0 + 0.20 * coreZone * shear),
@@ -519,7 +526,8 @@ if (!canvases.length) {
             float annulusIn = smoothstep(throatR * 1.00, throatR * 1.22, r);
             float annulusOut = 1.0 - smoothstep(throatR * 1.95, throatR * 2.28, r);
             float annulus = annulusIn * annulusOut;
-            float annNoise = fbm(uv * 10.0 + vec2(uTime * 0.42, -uTime * 0.33));
+            float annNoise = 0.0;
+            if(annulus > 0.0) annNoise = fbm(uv * 10.0 + vec2(uTime * 0.42, -uTime * 0.33));
             float annWave = sin(mirrorAxis * 8.5 - uTime * 1.7 + annNoise * 3.6);
             float annTwist = sin(mirrorAxis * 3.0 + uTime * 1.15);
             float lensPower = annulus * (0.75 + 0.25 * annNoise);
@@ -559,11 +567,14 @@ if (!canvases.length) {
       bgPlane.position.z = -10.0;
       scene.add(bgPlane);
 
-      // ── RESIZE ─────────────────────────────────────────────────────────
+      // ── QUALITA' ADATTIVA: risoluzione, shader e fps seguono il livello di CCPerf ──
+      let lastRect = { w: 1, h: 1 };
       const setSize = () => {
         const rect = canvas.getBoundingClientRect();
         const w = Math.max(1, Math.floor(rect.width  || 1));
         const h = Math.max(1, Math.floor(rect.height || 1));
+        lastRect = { w, h };
+        renderer.setPixelRatio(CCP.profile().pixelRatio(window.devicePixelRatio));
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h, false);
@@ -575,21 +586,28 @@ if (!canvases.length) {
         const planeH  = 2 * Math.tan(fovRad / 2) * dist;
         const planeW  = planeH * (w / h);
         bgPlane.scale.set(planeW * 1.05, planeH * 1.05, 1);
+        // Occhi specchiati (livello low): stessa dimensione di buffer dell'occhio reale.
+        mirrors.forEach((m) => { m.canvas.width = canvas.width; m.canvas.height = canvas.height; });
       };
-      setSize();
+      const applyPerf = () => {
+        const p = CCP.profile();
+        wormholeMat.uniforms.uOct.value = p.octaves - (p.extra >= 2 ? 1 : 0);
+        wormholeMat.uniforms.uStars.value = p.stars;
+        wormholeMat.uniforms.uLite.value = p.lite;
+        setSize();
+      };
+      applyPerf();
       window.addEventListener('resize', setSize, { passive: true });
+      CCP.on(applyPerf);
 
       const mouseVec = new THREE.Vector2(0, 0);
 
       // ── LOOP ───────────────────────────────────────────────────────────
-      let raf = 0;
-      let t0  = performance.now();
+      // Tetto fps per livello, pausa a tab nascosta o occhi fuori schermo.
       let firstFrameRendered = false;
-      let firstTextDelayTimer = 0;
 
-      const animate = now => {
-        const dt = Math.min(0.05, (now - t0) / 1000);
-        t0 = now;
+      const animate = (now, dtMs) => {
+        const dt = Math.min(0.05, dtMs / 1000);
         if (textAnimationsStarted && textTracks.length) {
           textTracks.forEach((track) => {
             const phase = (((now - textCycleStartMs) + track.phaseOffsetMs) % TEXT_CYCLE_MS) / TEXT_CYCLE_MS;
@@ -616,35 +634,41 @@ if (!canvases.length) {
         wormholeMat.uniforms.uMouse.value.lerp(mouseVec, eyeLerp);
 
         renderer.render(scene, camera);
+        // drawImage subito dopo render(): il buffer WebGL e' ancora valido.
+        for (let i = 0; i < mirrors.length; i += 1) {
+          const m = mirrors[i];
+          m.ctx.drawImage(canvas, 0, 0, m.canvas.width, m.canvas.height);
+        }
         if (!firstFrameRendered) {
           firstFrameRendered = true;
-          firstTextDelayTimer = window.setTimeout(() => {
-            startTextAnimations();
-            firstTextDelayTimer = 0;
-          }, FIRST_TEXT_DELAY_MS);
+          window.setTimeout(startTextAnimations, FIRST_TEXT_DELAY_MS);
         }
-        raf = requestAnimationFrame(animate);
       };
-      raf = requestAnimationFrame(animate);
+      const eyeLoop = CCP.loop(animate, { el: eyesWrap || canvas });
+      eyeLoop.start();
+      // Se gli occhi non risultano mai visibili il testo parte comunque.
+      window.setTimeout(startTextAnimations, FIRST_TEXT_DELAY_MS + 1500);
 
-      document.addEventListener('visibilitychange', () => {
-        if (document.hidden) {
-          if (raf) { cancelAnimationFrame(raf); raf = 0; }
-          if (firstTextDelayTimer) {
-            window.clearTimeout(firstTextDelayTimer);
-            firstTextDelayTimer = 0;
-          }
-        } else if (!raf) {
-          t0 = performance.now();
-          raf = requestAnimationFrame(animate);
-        }
-      });
+      // Contesto perso (memoria bassa su mobile): permette il ripristino automatico di three.js.
+      canvas.addEventListener('webglcontextlost', (ev) => ev.preventDefault());
 
     } catch (_) {
+      mirrors.forEach((m) => bootFallback2D(m.canvas));
+      mirrors.length = 0;
       bootFallback2D(canvas);
     }
   };
-  canvases.forEach((canvas, i) => bootWormhole3D(canvas, i));
+
+  // Livello low: un solo renderer WebGL, il secondo occhio e' una copia 2D (meta' del lavoro GPU).
+  const mirrors = [];
+  const useMirror = canvases.length > 1 && CCP.profile().mirror;
+  canvases.forEach((canvas, i) => {
+    if (useMirror && i > 0) {
+      const ctx2d = canvas.getContext('2d');
+      if (ctx2d) { mirrors.push({ canvas, ctx: ctx2d }); return; }
+    }
+    bootWormhole3D(canvas, i);
+  });
 }
 
 

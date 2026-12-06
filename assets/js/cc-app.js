@@ -194,12 +194,14 @@
     container.insertBefore(canvas, container.firstChild);
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const perf = window.CCPerf || null;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
     let width = 0, height = 0, points = [], pointer = null, rafId = null, running = true;
 
     function pointCount(w, h) {
       const area = w * h;
-      return Math.round(Math.min(110, Math.max(36, area / 9000)));
+      const n = Math.round(Math.min(110, Math.max(36, area / 9000)));
+      return perf ? Math.max(14, Math.round(n * Math.max(perf.profile().sky, 0.4))) : n;
     }
     function makePoint(w, h) {
       return {
@@ -211,6 +213,7 @@
       };
     }
     function resize() {
+      if (perf) dpr = Math.min(perf.profile().pixelRatio(window.devicePixelRatio || 1), 2);
       const rect = container.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
@@ -297,10 +300,13 @@
       });
     }
     function frame() {
-      if (!running) return;
       step();
       draw();
-      rafId = requestAnimationFrame(frame);
+    }
+    function legacyFrame() {
+      if (!running) return;
+      frame();
+      rafId = requestAnimationFrame(legacyFrame);
     }
     resize();
     if (reduceMotion) { draw(); return; }
@@ -310,12 +316,19 @@
     window.addEventListener("touchend", clearPointer, { passive: true });
     window.addEventListener("touchcancel", clearPointer, { passive: true });
     window.addEventListener("resize", onResize);
-    document.addEventListener("visibilitychange", () => {
-      running = document.visibilityState === "visible";
-      if (running && !rafId) frame();
-      else if (!running && rafId) { cancelAnimationFrame(rafId); rafId = null; }
-    });
-    frame();
+    if (perf) {
+      // fps ridotti nei livelli mid/low e pausa quando la card esce dallo schermo o la tab e' nascosta.
+      const loop = perf.loop(frame, { el: container, bg: true, fps: { 0: 24, 1: 30, 2: 0 } });
+      perf.on(resize);
+      loop.start();
+    } else {
+      document.addEventListener("visibilitychange", () => {
+        running = document.visibilityState === "visible";
+        if (running && !rafId) legacyFrame();
+        else if (!running && rafId) { cancelAnimationFrame(rafId); rafId = null; }
+      });
+      legacyFrame();
+    }
   }
 
   function renderHome() {

@@ -178,7 +178,7 @@ const buildFetchCandidates = (path) => {
   return Array.from(new Set([fromBase, rootAbsolute, pageRelative, direct].filter(Boolean)));
 };
 
-const fetchFirstOk = async (path, init = { cache: 'no-store' }) => {
+const fetchFirstOk = async (path, init = { cache: 'no-cache' }) => {
   const candidates = buildFetchCandidates(path);
   for (let i = 0; i < candidates.length; i += 1) {
     try {
@@ -192,7 +192,7 @@ const fetchFirstOk = async (path, init = { cache: 'no-store' }) => {
 };
 
 const fetchJsonFirstOk = async (path) => {
-  const res = await fetchFirstOk(path, { cache: 'no-store' });
+  const res = await fetchFirstOk(path, { cache: 'no-cache' });
   if (!res) return null;
   try {
     return await res.json();
@@ -202,7 +202,7 @@ const fetchJsonFirstOk = async (path) => {
 };
 
 const fetchTextFirstOk = async (path) => {
-  const res = await fetchFirstOk(path, { cache: 'no-store' });
+  const res = await fetchFirstOk(path, { cache: 'no-cache' });
   if (!res) return '';
   try {
     return await res.text();
@@ -385,7 +385,7 @@ async function loadLaboratorioTechnicalCatalog() {
     let validEntries = Array.isArray(precomputed?.entries) ? precomputed.entries.filter(Boolean) : [];
 
     if (!validEntries.length) {
-      const manifestRes = await fetch(resolveWithBase('data/modules-manifest.json'), { cache: 'no-store' });
+      const manifestRes = await fetch(resolveWithBase('data/modules-manifest.json'), { cache: 'no-cache' });
       if (!manifestRes.ok) throw new Error(`status ${manifestRes.status}`);
       const manifest = await manifestRes.json();
       const cardPaths = (Array.isArray(manifest) ? manifest : [])
@@ -394,7 +394,7 @@ async function loadLaboratorioTechnicalCatalog() {
 
       const cards = (await Promise.all(cardPaths.map(async (path) => {
         try {
-          const res = await fetch(resolveWithBase(path), { cache: 'no-store' });
+          const res = await fetch(resolveWithBase(path), { cache: 'no-cache' });
           if (!res.ok) return null;
           return await res.json();
         } catch (_) {
@@ -414,8 +414,8 @@ async function loadLaboratorioTechnicalCatalog() {
         const sheetUrl = resolveWithBase(`${pageDir}out/algorithm-sheet.csv`);
         const analysisUrl = resolveWithBase(`${pageDir}out/analysis.txt`);
         const [sheetText, analysisText] = await Promise.all([
-          fetch(sheetUrl, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
-          fetch(analysisUrl, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : '')).catch(() => '')
+          fetch(sheetUrl, { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
+          fetch(analysisUrl, { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : '')).catch(() => '')
         ]);
         const rows = parseCsvRows(sheetText);
         const map = new Map(rows.map((row) => [String(row.CHIAVE || '').trim().toUpperCase(), String(row.VALORE || '').trim()]));

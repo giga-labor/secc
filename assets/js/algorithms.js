@@ -68,7 +68,7 @@ async function loadCardsIndex(path) {
     return window.CARDS_INDEX.load(path);
   }
   const resolved = resolveWithBase(path);
-  const response = await fetch(resolved, { cache: 'no-store' });
+  const response = await fetch(resolved, { cache: 'no-cache' });
   if (!response.ok) {
     throw new Error(`status ${response.status}`);
   }

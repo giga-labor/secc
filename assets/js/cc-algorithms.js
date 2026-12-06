@@ -103,7 +103,7 @@
     bindTheme();
     document.documentElement.classList.add('cc-ui-ready');
 
-    fetch('../../data/cards-index.json', { cache: 'no-store' }).then(function (response) {
+    fetch('../../data/cards-index.json', { cache: 'no-cache' }).then(function (response) {
       if (!response.ok) throw new Error('cards-index');
       return response.json();
     }).then(function (cards) {
@@ -391,16 +391,16 @@
 
   function loadDetailData(card) {
     Promise.all([
-      fetch('out/algorithm-sheet.csv', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
-      fetch('../../../../data/algorithm-scoring-explanations.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      fetch('out/algorithm-sheet.csv', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
+      fetch('../../../../data/algorithm-scoring-explanations.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
     ]).then(function (data) { renderMethodSheet(data[0], card, data[1] && data[1][card.id]); });
-    fetch('out/analysis.txt', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (text) {
+    fetch('out/analysis.txt', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (text) {
       var host = document.querySelector('[data-analysis-text]');
       if (host) host.textContent = text.trim() || 'Analisi non disponibile.';
     }).catch(function () {});
-    fetch('out/historical-db.csv', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(renderHistory).catch(function () {});
-    fetch('out/metrics-db.csv', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(renderMetrics).catch(function () {});
-    fetch('out/charts-data.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (charts) {
+    fetch('out/historical-db.csv', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(renderHistory).catch(function () {});
+    fetch('out/metrics-db.csv', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(renderMetrics).catch(function () {});
+    fetch('out/charts-data.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (charts) {
       renderHitChart(charts.hit_distribution || {});
       renderFrequencyChart(charts.number_frequency || {});
       renderTimelineChart(charts.hit_timeline || {});
@@ -409,9 +409,9 @@
 
   function buildDetail() {
     Promise.all([
-      fetch('card.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch('out/snapshot.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch('../../../../data/cards-index.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+      fetch('card.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('out/snapshot.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('../../../../data/cards-index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
     ]).then(function (data) {
       var card = data[0] || {};
       var indexed = (Array.isArray(data[2]) ? data[2] : []).find(function (item) { return item && item.id === card.id; });

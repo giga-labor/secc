@@ -53,11 +53,21 @@
     document.documentElement.dataset.theme = 'dark';
   }
 
+  // Il regolatore di qualita' va caricato prima degli occhi: ne decide risoluzione, fps e shader.
   function startWormhole() {
-    var script = document.createElement('script');
-    script.src = '../../assets/js/oracle-wormhole.js?v=02.00.014';
-    script.defer = true;
-    body.appendChild(script);
+    function boot() {
+      var script = document.createElement('script');
+      script.src = '../../assets/js/oracle-wormhole.js?v=02.00.030';
+      script.defer = true;
+      body.appendChild(script);
+    }
+    if (window.CCPerf) return boot();
+    var perf = document.createElement('script');
+    perf.id = 'cc-perf-js';
+    perf.src = '../../assets/js/cc-perf.js?v=02.00.030';
+    perf.onload = boot;
+    perf.onerror = boot;
+    document.head.appendChild(perf);
   }
 
   function render(reading) {
@@ -81,7 +91,7 @@
   }
 
   setTheme();
-  fetch('../../data/oracle-reading.json', { cache: 'no-store' })
+  fetch('../../data/oracle-reading.json', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw new Error('reading'); return response.json(); })
     .then(render)
     .catch(function () {

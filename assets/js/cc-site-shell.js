@@ -142,20 +142,63 @@
     if (document.getElementById('v8-sky') || document.getElementById('cc-constellation')) return;
     if (document.querySelector('script[src*="cc-constellation.js"]')) return;
     var script = document.createElement('script');
-    script.src = '/assets/js/cc-constellation.js';
+    script.src = '/assets/js/cc-constellation.js?v=02.00.030';
     script.defer = true;
     document.body.appendChild(script);
+  }
+
+  // Regolatore qualita'/fps: carica cc-perf.js una sola volta (imposta html[data-perf]).
+  function loadPerf(cb) {
+    if (window.CCPerf) return cb();
+    var s = document.getElementById('cc-perf-js');
+    if (!s) {
+      s = document.createElement('script');
+      s.id = 'cc-perf-js';
+      s.src = '/assets/js/cc-perf.js?v=02.00.030';
+      document.head.appendChild(s);
+    }
+    s.addEventListener('load', cb);
+    s.addEventListener('error', cb);
+  }
+
+  // Le mutazioni vengono raggruppate in un unico passaggio per frame: prima ogni singolo
+  // nodo aggiunto (l'oracolo ne crea centinaia a ogni parola) rilanciava query su tutto il documento.
+  var pending = [];
+  var scheduled = false;
+  function flush() {
+    scheduled = false;
+    var nodes = pending;
+    pending = [];
+    var navDone = false;
+    nodes.forEach(function (node) {
+      if (!node.isConnected) return;
+      var el = node.nodeType === Node.ELEMENT_NODE ? node : node.parentElement;
+      if (el && el.closest && el.closest('.oracle-wormhole__word, canvas')) return;
+      if (!navDone) {
+        document.querySelectorAll('.cc-bottom-nav,.cca-bottom-nav,.cc-site-nav').forEach(normalizeNavigation);
+        document.querySelectorAll('.cc-topbar,.cca-topbar').forEach(normalizeTopbar);
+        navDone = true;
+      }
+      normalizeTerms(node);
+    });
+  }
+  function queue(node) {
+    pending.push(node);
+    if (!scheduled) {
+      scheduled = true;
+      (window.requestAnimationFrame || window.setTimeout)(flush);
+    }
   }
 
   function start() {
     restoreTheme();
     apply(document.body);
-    loadConstellation();
+    loadPerf(function () { loadConstellation(); });
     new MutationObserver(function (mutations) {
       mutations.forEach(function (mutation) {
-        if (mutation.type === 'characterData') normalizeTerms(mutation.target);
+        if (mutation.type === 'characterData') { queue(mutation.target); return; }
         mutation.addedNodes.forEach(function (node) {
-          if (node.nodeType === Node.ELEMENT_NODE || node.nodeType === Node.TEXT_NODE) apply(node);
+          if (node.nodeType === Node.ELEMENT_NODE || node.nodeType === Node.TEXT_NODE) queue(node);
         });
       });
     }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });

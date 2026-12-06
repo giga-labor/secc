@@ -347,7 +347,7 @@
     async loadHomeSummary(path) {
       if (!ctx.repo || typeof ctx.repo.fetchJson !== 'function') return null;
       try {
-        const payload = await ctx.repo.fetchJson(path, { cache: 'no-store' });
+        const payload = await ctx.repo.fetchJson(path, { cache: 'no-cache' });
         if (!payload || typeof payload !== 'object') return null;
         return payload;
       } catch (_) {
@@ -358,7 +358,7 @@
     async loadCommunityFeed(path) {
       if (!ctx.repo || typeof ctx.repo.fetchJson !== 'function') return null;
       try {
-        const payload = await ctx.repo.fetchJson(path, { cache: 'no-store' });
+        const payload = await ctx.repo.fetchJson(path, { cache: 'no-cache' });
         if (!payload || typeof payload !== 'object') return null;
         return payload;
       } catch (_) {
@@ -369,7 +369,7 @@
     async loadIargosStatus(path) {
       if (!ctx.repo || typeof ctx.repo.fetchJson !== 'function') return null;
       try {
-        const payload = await ctx.repo.fetchJson(path, { cache: 'no-store' });
+        const payload = await ctx.repo.fetchJson(path, { cache: 'no-cache' });
         if (!payload || typeof payload !== 'object') return null;
         return payload;
       } catch (_) {
@@ -382,7 +382,7 @@
       if (!source) return [];
       try {
         const url = ctx.resolveWithBase(source);
-        const res = await fetch(url, { cache: 'no-store' });
+        const res = await fetch(url, { cache: 'no-cache' });
         if (!res.ok) return [];
         const raw = await res.text();
         return this.parseDrawsCsv(raw);

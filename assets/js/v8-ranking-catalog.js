@@ -38,7 +38,7 @@
     var candidates = buildFetchCandidates(path);
     for (var i = 0; i < candidates.length; i += 1) {
       try {
-        var res = await fetch(candidates[i], { cache: 'no-store' });
+        var res = await fetch(candidates[i], { cache: 'no-cache' });
         if (res.ok) return await res.json();
       } catch (_) {}
     }

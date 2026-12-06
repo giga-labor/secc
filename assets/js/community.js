@@ -379,7 +379,7 @@
   const load = async () => {
     initFeedbackForm();
     try {
-      const response = await fetch(resolveWithBase(FEED_PATH), { cache: 'no-store' });
+      const response = await fetch(resolveWithBase(FEED_PATH), { cache: 'no-cache' });
       if (!response.ok) throw new Error(`status ${response.status}`);
       const feed = await response.json();
       // Mostra timestamp aggiornamento dati
