@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:46:18",
+  "generated_at": "2026-12-11T22:24:21",
   "count": 20,
   "rows": [
     {
@@ -13,10 +13,10 @@
       "value_text": "43,5%",
       "bar": 43.47,
       "trend": {
-        "score_text": "+3,3%",
-        "score_tone": "is-up",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -30,10 +30,10 @@
       "value_text": "42,5%",
       "bar": 42.45,
       "trend": {
-        "score_text": "+3,4%",
-        "score_tone": "is-up",
-        "position_text": "+7 posti",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -47,10 +47,10 @@
       "value_text": "41,8%",
       "bar": 41.77,
       "trend": {
-        "score_text": "-3,2%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -64,10 +64,10 @@
       "value_text": "41,3%",
       "bar": 41.3,
       "trend": {
-        "score_text": "-6,3%",
-        "score_tone": "is-down",
-        "position_text": "-3 posti",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -81,10 +81,10 @@
       "value_text": "40,7%",
       "bar": 40.68,
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -98,10 +98,10 @@
       "value_text": "40,6%",
       "bar": 40.62,
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -115,10 +115,10 @@
       "value_text": "40,4%",
       "bar": 40.42,
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -132,14 +132,31 @@
       "value_text": "40,3%",
       "bar": 40.31,
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "09.",
+      "id": "astro-statistical",
+      "title": "Astro Statistical",
+      "family": "ibrido",
+      "href": "/pages/algoritmi/algs/astro-statistical/",
+      "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
+      "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
+      "value_text": "40,3%",
+      "bar": 40.26,
+      "trend": {
+        "score_text": "+3,6%",
+        "score_tone": "is-up",
+        "position_text": "+3 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "10.",
       "id": "neural-stat-fusion",
       "title": "Neural Stat Fusion",
       "family": "ibrido",
@@ -149,14 +166,14 @@
       "value_text": "40,1%",
       "bar": 40.12,
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
         "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "10.",
+      "rank_text": "11.",
       "id": "equilibra-elefante",
       "title": "Equilibra Elefante",
       "family": "statistica",
@@ -166,14 +183,14 @@
       "value_text": "39,8%",
       "bar": 39.77,
       "trend": {
-        "score_text": "+7,5%",
-        "score_tone": "is-up",
-        "position_text": "+6 posti",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "11.",
+      "rank_text": "12.",
       "id": "bayesian-inference",
       "title": "Bayesian Inference",
       "family": "generativi",
@@ -183,27 +200,10 @@
       "value_text": "39%",
       "bar": 38.98,
       "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "12.",
-      "id": "astro-statistical",
-      "title": "Astro Statistical",
-      "family": "ibrido",
-      "href": "/pages/algoritmi/algs/astro-statistical/",
-      "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
-      "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
-      "value_text": "38,9%",
-      "bar": 38.86,
-      "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
@@ -219,12 +219,29 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "14.",
+      "id": "ritardo-massimo",
+      "title": "Ritardo Massimo",
+      "family": "statistica",
+      "href": "/pages/algoritmi/algs/ritardo-massimo/",
+      "image": "/pages/algoritmi/algs/ritardo-massimo/img.webp",
+      "copy": "Numeri più in ritardo rispetto al loro intervallo medio storico atteso",
+      "value_text": "38,3%",
+      "bar": 38.26,
+      "trend": {
+        "score_text": "+3,7%",
+        "score_tone": "is-up",
+        "position_text": "+2 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "15.",
       "id": "oracle",
       "title": "L'Oracolo",
       "family": "oracolo",
@@ -234,14 +251,14 @@
       "value_text": "37,6%",
       "bar": 37.6,
       "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "15.",
+      "rank_text": "16.",
       "id": "monte-carlo",
       "title": "Monte Carlo",
       "family": "generativi",
@@ -249,29 +266,12 @@
       "image": "/pages/algoritmi/algs/monte-carlo/img.webp",
       "copy": "Simulazione probabilistica su N scenari — frequenza empirica campionata",
       "value_text": "37,5%",
-      "bar": 37.53,
-      "trend": {
-        "score_text": "-3,6%",
-        "score_tone": "is-down",
-        "position_text": "-4 posti",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "16.",
-      "id": "ritardo-massimo",
-      "title": "Ritardo Massimo",
-      "family": "statistica",
-      "href": "/pages/algoritmi/algs/ritardo-massimo/",
-      "image": "/pages/algoritmi/algs/ritardo-massimo/img.webp",
-      "copy": "Numeri più in ritardo rispetto al loro intervallo medio storico atteso",
-      "value_text": "36,9%",
-      "bar": 36.88,
+      "bar": 37.54,
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
@@ -282,13 +282,13 @@
       "href": "/pages/algoritmi/algs/freq-delay-blend/",
       "image": "/pages/algoritmi/algs/freq-delay-blend/img.webp",
       "copy": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
-      "value_text": "36,1%",
-      "bar": 36.05,
+      "value_text": "37,4%",
+      "bar": 37.44,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "score_text": "+3,9%",
+        "score_tone": "is-up",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -299,13 +299,13 @@
       "href": "/pages/algoritmi/algs/equilibra-gatto/",
       "image": "/pages/algoritmi/algs/equilibra-gatto/img.webp",
       "copy": "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale).",
-      "value_text": "36%",
-      "bar": 35.95,
+      "value_text": "37,3%",
+      "bar": 37.34,
       "trend": {
-        "score_text": "+13,0%",
+        "score_text": "+3,9%",
         "score_tone": "is-up",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -319,10 +319,10 @@
       "value_text": "35,8%",
       "bar": 35.82,
       "trend": {
-        "score_text": "-3,7%",
-        "score_tone": "is-down",
-        "position_text": "-4 posti",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -333,13 +333,13 @@
       "href": "/pages/algoritmi/algs/feedforward-feature/",
       "image": "/pages/algoritmi/algs/feedforward-feature/img.webp",
       "copy": "MLP su feature engineered per numero — frequenze, ritardi, parità, range",
-      "value_text": "32,2%",
-      "bar": 32.2,
+      "value_text": "33,6%",
+      "bar": 33.59,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+4,3%",
+        "score_tone": "is-up",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     }
   ]

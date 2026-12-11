@@ -1,5 +1,41 @@
 [
   {
+    "concorso": 4302,
+    "data": "10/12/2026",
+    "estratti": [
+      3,
+      27,
+      37,
+      61,
+      62,
+      67
+    ],
+    "proposte": [
+      14,
+      31,
+      46,
+      52,
+      67,
+      80
+    ],
+    "proposte_marcate": [
+      "14",
+      "31",
+      "46",
+      "52",
+      "[67]",
+      "80"
+    ],
+    "indovinati": [
+      67
+    ],
+    "hit_count": 1,
+    "fonte_verifica": "archives/draws/draws.csv",
+    "edizione": "OR-2026-12-06-1428",
+    "salt": "b7ec6941cceaabcc",
+    "sigillo_sha256": "5811c393c88f095b6a19a2bd3a70ed9044254cb20c9163a7ded14ac4e7dafa81"
+  },
+  {
     "concorso": 4301,
     "data": "05/12/2026",
     "estratti": [
