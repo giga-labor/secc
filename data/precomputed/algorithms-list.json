@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:26:10",
+  "generated_at": "2026-12-11T22:52:04",
   "count": 20,
   "rows": [
     {
@@ -225,23 +225,6 @@
     },
     {
       "rank_text": "14.",
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "href": "/pages/algoritmi/algs/oracle/",
-      "image": "/pages/algoritmi/algs/oracle/img.webp",
-      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-      "value_text": "37,6%",
-      "bar": 37.6,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "15.",
       "id": "monte-carlo",
       "title": "Monte Carlo",
       "family": "generativi",
@@ -253,12 +236,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "16.",
+      "rank_text": "15.",
       "id": "freq-delay-blend",
       "title": "Freq Delay Blend",
       "family": "ibrido",
@@ -270,12 +253,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "17.",
+      "rank_text": "16.",
       "id": "equilibra-gatto",
       "title": "Equilibra Gatto",
       "family": "statistica",
@@ -287,12 +270,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "18.",
+      "rank_text": "17.",
       "id": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistica",
@@ -304,12 +287,12 @@
       "trend": {
         "score_text": "-3,6%",
         "score_tone": "is-down",
-        "position_text": "-4 posti",
+        "position_text": "-3 posti",
         "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "19.",
+      "rank_text": "18.",
       "id": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistica",
@@ -321,8 +304,25 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "19.",
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "href": "/pages/algoritmi/algs/oracle/",
+      "image": "/pages/algoritmi/algs/oracle/img.webp",
+      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
+      "value_text": "35,1%",
+      "bar": 35.12,
+      "trend": {
+        "score_text": "-6,6%",
+        "score_tone": "is-down",
+        "position_text": "-4 posti",
+        "position_tone": "is-down"
       }
     },
     {

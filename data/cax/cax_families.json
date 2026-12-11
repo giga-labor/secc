@@ -2,7 +2,7 @@
   {
     "family": "neurali",
     "algorithms_count": 4,
-    "cax_f": 39.1,
+    "cax_f": 39.2,
     "avg_edge_index": 35.0,
     "avg_stability_index": 45.2,
     "avg_risk_index": 57.5
@@ -34,9 +34,9 @@
   {
     "family": "oracle",
     "algorithms_count": 1,
-    "cax_f": 29.3,
+    "cax_f": 28.3,
     "avg_edge_index": 29.3,
-    "avg_stability_index": 47.8,
+    "avg_stability_index": 48.4,
     "avg_risk_index": 50.0
   }
 ]

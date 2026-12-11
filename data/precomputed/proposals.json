@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:26:10",
+  "generated_at": "2026-12-11T22:52:04",
   "next": {
     "next_seq": 4304,
     "next_weekday": "Sabato",
@@ -118,8 +118,8 @@
         3,
         28,
         63,
-        67,
-        85
+        85,
+        86
       ],
       "state": "ok"
     },
@@ -252,12 +252,12 @@
         "position_tone": "is-up"
       },
       "proposal": [
-        13,
-        32,
-        54,
-        57,
-        59,
-        82
+        4,
+        11,
+        19,
+        21,
+        55,
+        79
       ],
       "state": "ok"
     },
@@ -309,22 +309,6 @@
     },
     {
       "rank": 14,
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "page": "pages/algoritmi/algs/oracle/",
-      "value_text": "37,6%",
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
-      },
-      "proposal": [],
-      "state": "unavailable"
-    },
-    {
-      "rank": 15,
       "id": "monte-carlo",
       "title": "Monte Carlo",
       "family": "generativi",
@@ -333,7 +317,7 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       },
       "proposal": [
@@ -347,7 +331,7 @@
       "state": "ok"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "freq-delay-blend",
       "title": "Freq Delay Blend",
       "family": "ibrido",
@@ -356,7 +340,7 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       },
       "proposal": [
@@ -370,7 +354,7 @@
       "state": "ok"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "equilibra-gatto",
       "title": "Equilibra Gatto",
       "family": "statistica",
@@ -379,21 +363,21 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       },
       "proposal": [
-        4,
-        22,
-        39,
-        51,
-        60,
-        67
+        5,
+        33,
+        37,
+        54,
+        59,
+        86
       ],
       "state": "ok"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistica",
@@ -402,7 +386,7 @@
       "trend": {
         "score_text": "-3,6%",
         "score_tone": "is-down",
-        "position_text": "-4 posti",
+        "position_text": "-3 posti",
         "position_tone": "is-down"
       },
       "proposal": [
@@ -416,7 +400,7 @@
       "state": "ok"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistica",
@@ -425,8 +409,8 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
       },
       "proposal": [
         2,
@@ -437,6 +421,22 @@
         85
       ],
       "state": "ok"
+    },
+    {
+      "rank": 19,
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "page": "pages/algoritmi/algs/oracle/",
+      "value_text": "35,1%",
+      "trend": {
+        "score_text": "-6,6%",
+        "score_tone": "is-down",
+        "position_text": "-4 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [],
+      "state": "sealed"
     },
     {
       "rank": 20,

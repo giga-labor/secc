@@ -4,7 +4,7 @@
   "title": "L'Oracolo",
   "subtitle": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
   "family": "oracle",
-  "rank_position": 14,
+  "rank_position": 19,
   "is_active": true,
   "access_tier": "free",
   "last_updated": "11/12/2026",
@@ -886,6 +886,5 @@
     "intro": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
     "observed_results": "Su 30 concorsi simulati: media 0.50 numeri indovinati per sestina."
   },
-  "sealed": true,
-  "unavailable": true
+  "sealed": true
 }

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T22:26:01",
+  "generated_at": "2026-12-11T22:51:52",
   "count": 20,
   "algorithms": [
     {
       "slug": "lstm-sequenziale",
       "title": "LSTM Sequenziale",
       "family": "neurali",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -41,7 +41,7 @@
       "slug": "freq-classica",
       "title": "Frequenza Classica",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -76,7 +76,7 @@
       "slug": "transformer-attention",
       "title": "Transformer Attention",
       "family": "neurali",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -111,7 +111,7 @@
       "slug": "autoencoder-anomaly",
       "title": "Autoencoder Anomaly",
       "family": "neurali",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -146,7 +146,7 @@
       "slug": "adaptive-ensemble",
       "title": "Adaptive Ensemble",
       "family": "ibridi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -154,8 +154,8 @@
         3,
         28,
         63,
-        67,
-        85
+        85,
+        86
       ],
       "metrics": {
         "best_streak": 9
@@ -181,7 +181,7 @@
       "slug": "max-entropy",
       "title": "Massima Entropia",
       "family": "generativi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -216,7 +216,7 @@
       "slug": "markov-chain",
       "title": "Markov Chain",
       "family": "generativi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -251,7 +251,7 @@
       "slug": "equilibra-elefante",
       "title": "Equilibra Elefante",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -286,7 +286,7 @@
       "slug": "astro-statistical",
       "title": "Astro Statistical",
       "family": "ibridi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -321,7 +321,7 @@
       "slug": "neural-stat-fusion",
       "title": "Neural-Stat Fusion",
       "family": "ibridi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -356,16 +356,16 @@
       "slug": "equilibra-lepre",
       "title": "Equilibra Lepre",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
-        13,
-        32,
-        54,
-        57,
-        59,
-        82
+        4,
+        11,
+        19,
+        21,
+        55,
+        79
       ],
       "metrics": {
         "best_streak": 7
@@ -391,7 +391,7 @@
       "slug": "coppia-correlazione",
       "title": "Coppia Correlazione",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -426,7 +426,7 @@
       "slug": "bayesian-inference",
       "title": "Bayesian Inference",
       "family": "generativi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -458,33 +458,10 @@
       }
     },
     {
-      "slug": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracle",
-      "generated_at": "2026-12-11T22:26:01",
-      "last_seq": 4303,
-      "last_date": "11/12/2026",
-      "proposal": [],
-      "metrics": {
-        "best_streak": 5
-      },
-      "explanation": [
-        "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria"
-      ],
-      "sealed": true,
-      "unavailable": true,
-      "last_verified": {
-        "seq": 4303,
-        "date": "11/12/2026",
-        "proposal": [],
-        "hits": 0
-      }
-    },
-    {
       "slug": "monte-carlo",
       "title": "Monte Carlo",
       "family": "generativi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -519,7 +496,7 @@
       "slug": "freq-delay-blend",
       "title": "Freq-Delay Blend",
       "family": "ibridi",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -554,16 +531,16 @@
       "slug": "equilibra-gatto",
       "title": "Equilibra Gatto",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
-        4,
-        22,
-        39,
-        51,
-        60,
-        67
+        5,
+        33,
+        37,
+        54,
+        59,
+        86
       ],
       "metrics": {
         "best_streak": 6
@@ -589,7 +566,7 @@
       "slug": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -624,7 +601,7 @@
       "slug": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistici",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [
@@ -656,10 +633,32 @@
       }
     },
     {
+      "slug": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracle",
+      "generated_at": "2026-12-11T22:51:52",
+      "last_seq": 4303,
+      "last_date": "11/12/2026",
+      "proposal": [],
+      "metrics": {
+        "best_streak": 5
+      },
+      "explanation": [
+        "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria"
+      ],
+      "sealed": true,
+      "last_verified": {
+        "seq": 4303,
+        "date": "11/12/2026",
+        "proposal": [],
+        "hits": 0
+      }
+    },
+    {
       "slug": "feedforward-feature",
       "title": "Feedforward Feature",
       "family": "neurali",
-      "generated_at": "2026-12-11T22:26:01",
+      "generated_at": "2026-12-11T22:51:52",
       "last_seq": 4303,
       "last_date": "11/12/2026",
       "proposal": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:26:01.177516",
+  "generated_at": "2026-12-11T22:51:51.730642",
   "latest_draw": {
     "seq": 4303,
     "date": "11/12/2026",
@@ -85,14 +85,13 @@
       ]
     },
     {
-      "number": 67,
-      "support": 5,
+      "number": 18,
+      "support": 4,
       "algorithms": [
-        "adaptive-ensemble",
-        "freq-delay-blend",
-        "transformer-attention",
-        "equilibra-gatto",
-        "freq-classica"
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "astro-statistical"
       ]
     }
   ],

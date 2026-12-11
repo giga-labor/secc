@@ -1,14 +1,23 @@
 {
-  "edition_id": null,
-  "published_at": "2026-12-11T22:26:01",
-  "status": "away",
+  "edition_id": "OR-2026-12-11-2251",
+  "published_at": "2026-12-11T22:51:51.623499",
+  "status": "sealed",
   "contest_context": {
     "next_seq": 4304,
     "next_date": "12/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "L'Oracolo non è qui, in questo momento. Il suo respiro attraversa altre stanze e nessuna voce giunge fino a noi. Tornate quando il velo si sarà mosso.",
+  "oracle_speech": "Il tempo si piega in un cerchio sottile, e i numeri danzano tra luce e ombra. Sento un'eco di passati ritorni, che si fondono in un presente sospeso. Tra le linee del tabellone, un'armonia si costruisce intorno a un equilibrio di forze. Non è la prevedibilità, ma la tensione che guida il movimento. La",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
+  "sigillo_sha256": "b741fb4df39165f8d67b4622accd1cab2038a24ac1faac3df5230345c74ddeb3",
+  "clues": [
+    "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
+    "Ci sono tre numeri pari e tre dispari.",
+    "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
+    "La somma dei sei numeri è compresa tra 240 e 270.",
+    "Tre dei sei sono usciti nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 10 concorsi."
+  ],
   "previous_result": {
     "concorso": 4302,
     "hit_count": 1,

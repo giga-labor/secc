@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 22:26:01",
+  "generated_at": "2026-12-11 22:51:51",
   "total_algorithms": 20,
   "consensus": [
     {
@@ -74,17 +74,6 @@
       ]
     },
     {
-      "number": 67,
-      "support": 5,
-      "algorithms": [
-        "adaptive-ensemble",
-        "freq-delay-blend",
-        "transformer-attention",
-        "equilibra-gatto",
-        "freq-classica"
-      ]
-    },
-    {
       "number": 18,
       "support": 4,
       "algorithms": [
@@ -92,6 +81,16 @@
         "max-entropy",
         "monte-carlo",
         "astro-statistical"
+      ]
+    },
+    {
+      "number": 86,
+      "support": 4,
+      "algorithms": [
+        "adaptive-ensemble",
+        "feedforward-feature",
+        "lstm-sequenziale",
+        "equilibra-gatto"
       ]
     },
     {
@@ -113,11 +112,38 @@
       ]
     },
     {
+      "number": 55,
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "coppia-correlazione",
+        "equilibra-lepre"
+      ]
+    },
+    {
+      "number": 67,
+      "support": 3,
+      "algorithms": [
+        "freq-delay-blend",
+        "transformer-attention",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 79,
+      "support": 3,
+      "algorithms": [
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "equilibra-lepre"
+      ]
+    },
+    {
       "number": 4,
       "support": 2,
       "algorithms": [
         "autoencoder-anomaly",
-        "equilibra-gatto"
+        "equilibra-lepre"
       ]
     },
     {
@@ -137,6 +163,22 @@
       ]
     },
     {
+      "number": 33,
+      "support": 2,
+      "algorithms": [
+        "feedforward-feature",
+        "equilibra-gatto"
+      ]
+    },
+    {
+      "number": 37,
+      "support": 2,
+      "algorithms": [
+        "equilibra-elefante",
+        "equilibra-gatto"
+      ]
+    },
+    {
       "number": 47,
       "support": 2,
       "algorithms": [
@@ -153,19 +195,11 @@
       ]
     },
     {
-      "number": 55,
-      "support": 2,
-      "algorithms": [
-        "astro-statistical",
-        "coppia-correlazione"
-      ]
-    },
-    {
       "number": 59,
       "support": 2,
       "algorithms": [
         "feedforward-feature",
-        "equilibra-lepre"
+        "equilibra-gatto"
       ]
     },
     {
@@ -185,19 +219,10 @@
       ]
     },
     {
-      "number": 79,
-      "support": 2,
+      "number": 5,
+      "support": 1,
       "algorithms": [
-        "neural-stat-fusion",
-        "lstm-sequenziale"
-      ]
-    },
-    {
-      "number": 86,
-      "support": 2,
-      "algorithms": [
-        "feedforward-feature",
-        "lstm-sequenziale"
+        "equilibra-gatto"
       ]
     },
     {
@@ -229,7 +254,7 @@
       ]
     },
     {
-      "number": 13,
+      "number": 11,
       "support": 1,
       "algorithms": [
         "equilibra-lepre"
@@ -250,10 +275,17 @@
       ]
     },
     {
-      "number": 22,
+      "number": 19,
       "support": 1,
       "algorithms": [
-        "equilibra-gatto"
+        "equilibra-lepre"
+      ]
+    },
+    {
+      "number": 21,
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
       ]
     },
     {
@@ -264,38 +296,10 @@
       ]
     },
     {
-      "number": 32,
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
-    },
-    {
-      "number": 33,
-      "support": 1,
-      "algorithms": [
-        "feedforward-feature"
-      ]
-    },
-    {
       "number": 36,
       "support": 1,
       "algorithms": [
         "ritardo-massimo"
-      ]
-    },
-    {
-      "number": 37,
-      "support": 1,
-      "algorithms": [
-        "equilibra-elefante"
-      ]
-    },
-    {
-      "number": 39,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
       ]
     },
     {
@@ -313,13 +317,6 @@
       ]
     },
     {
-      "number": 51,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
-    },
-    {
       "number": 52,
       "support": 1,
       "algorithms": [
@@ -330,7 +327,7 @@
       "number": 54,
       "support": 1,
       "algorithms": [
-        "equilibra-lepre"
+        "equilibra-gatto"
       ]
     },
     {
@@ -341,24 +338,10 @@
       ]
     },
     {
-      "number": 57,
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
-    },
-    {
       "number": 58,
       "support": 1,
       "algorithms": [
         "freq-delay-blend"
-      ]
-    },
-    {
-      "number": 60,
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
       ]
     },
     {
@@ -432,13 +415,6 @@
       ]
     },
     {
-      "number": 82,
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
-    },
-    {
       "number": 89,
       "support": 1,
       "algorithms": [
@@ -485,12 +461,14 @@
       "support": 2,
       "algorithms": [
         "autoencoder-anomaly",
-        "equilibra-gatto"
+        "equilibra-lepre"
       ]
     },
     "5": {
-      "support": 0,
-      "algorithms": []
+      "support": 1,
+      "algorithms": [
+        "equilibra-gatto"
+      ]
     },
     "6": {
       "support": 1,
@@ -524,8 +502,10 @@
       ]
     },
     "11": {
-      "support": 0,
-      "algorithms": []
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
     },
     "12": {
       "support": 3,
@@ -536,10 +516,8 @@
       ]
     },
     "13": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "14": {
       "support": 0,
@@ -571,22 +549,24 @@
       ]
     },
     "19": {
-      "support": 0,
-      "algorithms": []
+      "support": 1,
+      "algorithms": [
+        "equilibra-lepre"
+      ]
     },
     "20": {
       "support": 0,
       "algorithms": []
     },
     "21": {
-      "support": 0,
-      "algorithms": []
-    },
-    "22": {
       "support": 1,
       "algorithms": [
-        "equilibra-gatto"
+        "equilibra-lepre"
       ]
+    },
+    "22": {
+      "support": 0,
+      "algorithms": []
     },
     "23": {
       "support": 1,
@@ -642,15 +622,14 @@
       "algorithms": []
     },
     "32": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "33": {
-      "support": 1,
+      "support": 2,
       "algorithms": [
-        "feedforward-feature"
+        "feedforward-feature",
+        "equilibra-gatto"
       ]
     },
     "34": {
@@ -668,9 +647,10 @@
       ]
     },
     "37": {
-      "support": 1,
+      "support": 2,
       "algorithms": [
-        "equilibra-elefante"
+        "equilibra-elefante",
+        "equilibra-gatto"
       ]
     },
     "38": {
@@ -678,10 +658,8 @@
       "algorithms": []
     },
     "39": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "40": {
       "support": 1,
@@ -742,10 +720,8 @@
       ]
     },
     "51": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "52": {
       "support": 1,
@@ -760,14 +736,15 @@
     "54": {
       "support": 1,
       "algorithms": [
-        "equilibra-lepre"
+        "equilibra-gatto"
       ]
     },
     "55": {
-      "support": 2,
+      "support": 3,
       "algorithms": [
         "astro-statistical",
-        "coppia-correlazione"
+        "coppia-correlazione",
+        "equilibra-lepre"
       ]
     },
     "56": {
@@ -777,10 +754,8 @@
       ]
     },
     "57": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "58": {
       "support": 1,
@@ -792,14 +767,12 @@
       "support": 2,
       "algorithms": [
         "feedforward-feature",
-        "equilibra-lepre"
+        "equilibra-gatto"
       ]
     },
     "60": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-gatto"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "61": {
       "support": 2,
@@ -839,12 +812,10 @@
       "algorithms": []
     },
     "67": {
-      "support": 5,
+      "support": 3,
       "algorithms": [
-        "adaptive-ensemble",
         "freq-delay-blend",
         "transformer-attention",
-        "equilibra-gatto",
         "freq-classica"
       ]
     },
@@ -908,10 +879,11 @@
       "algorithms": []
     },
     "79": {
-      "support": 2,
+      "support": 3,
       "algorithms": [
         "neural-stat-fusion",
-        "lstm-sequenziale"
+        "lstm-sequenziale",
+        "equilibra-lepre"
       ]
     },
     "80": {
@@ -927,10 +899,8 @@
       ]
     },
     "82": {
-      "support": 1,
-      "algorithms": [
-        "equilibra-lepre"
-      ]
+      "support": 0,
+      "algorithms": []
     },
     "83": {
       "support": 0,
@@ -958,10 +928,12 @@
       ]
     },
     "86": {
-      "support": 2,
+      "support": 4,
       "algorithms": [
+        "adaptive-ensemble",
         "feedforward-feature",
-        "lstm-sequenziale"
+        "lstm-sequenziale",
+        "equilibra-gatto"
       ]
     },
     "87": {
@@ -1058,17 +1030,6 @@
       ]
     },
     {
-      "number": 67,
-      "support": 5,
-      "algorithms": [
-        "adaptive-ensemble",
-        "freq-delay-blend",
-        "transformer-attention",
-        "equilibra-gatto",
-        "freq-classica"
-      ]
-    },
-    {
       "number": 18,
       "support": 4,
       "algorithms": [
@@ -1076,6 +1037,16 @@
         "max-entropy",
         "monte-carlo",
         "astro-statistical"
+      ]
+    },
+    {
+      "number": 86,
+      "support": 4,
+      "algorithms": [
+        "adaptive-ensemble",
+        "feedforward-feature",
+        "lstm-sequenziale",
+        "equilibra-gatto"
       ]
     },
     {
@@ -1097,11 +1068,38 @@
       ]
     },
     {
+      "number": 55,
+      "support": 3,
+      "algorithms": [
+        "astro-statistical",
+        "coppia-correlazione",
+        "equilibra-lepre"
+      ]
+    },
+    {
+      "number": 67,
+      "support": 3,
+      "algorithms": [
+        "freq-delay-blend",
+        "transformer-attention",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 79,
+      "support": 3,
+      "algorithms": [
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "equilibra-lepre"
+      ]
+    },
+    {
       "number": 4,
       "support": 2,
       "algorithms": [
         "autoencoder-anomaly",
-        "equilibra-gatto"
+        "equilibra-lepre"
       ]
     },
     {
@@ -1118,30 +1116,6 @@
       "algorithms": [
         "monte-carlo",
         "autoencoder-anomaly"
-      ]
-    },
-    {
-      "number": 47,
-      "support": 2,
-      "algorithms": [
-        "markov-chain",
-        "autoencoder-anomaly"
-      ]
-    },
-    {
-      "number": 50,
-      "support": 2,
-      "algorithms": [
-        "transformer-attention",
-        "freq-classica"
-      ]
-    },
-    {
-      "number": 55,
-      "support": 2,
-      "algorithms": [
-        "astro-statistical",
-        "coppia-correlazione"
       ]
     }
   ]
