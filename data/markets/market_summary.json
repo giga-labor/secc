@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 22:24:21",
+  "updated_at": "2026-12-11 22:26:10",
   "cax": {
-    "cax_g": 33.3,
+    "cax_g": 33.5,
     "phase": "Contrazione",
     "trend": "negativo",
     "best_algorithm": "Feedforward Feature",
     "best_family": "neurali"
   },
   "cnx": {
-    "cnx_g": 54.8,
+    "cnx_g": 55.1,
     "phase": "stable",
     "trend": "neutro",
     "best_group": "Alti 46-90",
@@ -18,8 +18,8 @@
       82,
       77,
       80,
-      78
+      28
     ]
   },
-  "system_comment": "Indici descrittivi calcolati su 4302 estrazioni e 20 algoritmi attivi. Non prevedono l'esito dei concorsi e non aumentano la probabilità di vincita."
+  "system_comment": "Indici descrittivi calcolati su 4303 estrazioni e 20 algoritmi attivi. Non prevedono l'esito dei concorsi e non aumentano la probabilità di vincita."
 }

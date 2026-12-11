@@ -1,26 +1,95 @@
 {
-  "generated_at": "2026-12-11 22:24:07",
+  "generated_at": "2026-12-11 22:26:02",
   "contest": {
-    "seq": 4302,
-    "date": "10/12/2026",
+    "seq": 4303,
+    "date": "11/12/2026",
     "nums": [
       3,
-      27,
+      28,
       37,
-      61,
-      62,
-      67
+      39,
+      67,
+      90
     ]
   },
   "counts": {
-    "2": 0,
+    "2": 4,
     "3": 0,
     "4": 0,
     "5": 0,
     "6": 0
   },
   "tiers": {
-    "2": [],
+    "2": [
+      {
+        "slug": "adaptive-ensemble",
+        "title": "Adaptive Ensemble",
+        "family": "ibridi",
+        "proposal": [
+          3,
+          9,
+          18,
+          24,
+          28,
+          85
+        ],
+        "matched": [
+          3,
+          28
+        ]
+      },
+      {
+        "slug": "freq-classica",
+        "title": "Frequenza Classica",
+        "family": "statistici",
+        "proposal": [
+          3,
+          24,
+          28,
+          41,
+          50,
+          85
+        ],
+        "matched": [
+          3,
+          28
+        ]
+      },
+      {
+        "slug": "max-entropy",
+        "title": "Massima Entropia",
+        "family": "generativi",
+        "proposal": [
+          2,
+          3,
+          12,
+          18,
+          28,
+          85
+        ],
+        "matched": [
+          3,
+          28
+        ]
+      },
+      {
+        "slug": "transformer-attention",
+        "title": "Transformer Attention",
+        "family": "neurali",
+        "proposal": [
+          3,
+          13,
+          50,
+          62,
+          67,
+          85
+        ],
+        "matched": [
+          3,
+          67
+        ]
+      }
+    ],
     "3": [],
     "4": [],
     "5": [],
