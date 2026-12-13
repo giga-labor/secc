@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:52:04",
+  "generated_at": "2026-12-13T11:07:02",
   "count": 20,
   "rows": [
     {
@@ -10,11 +10,11 @@
       "href": "/pages/algoritmi/algs/lstm-sequenziale/",
       "image": "/pages/algoritmi/algs/lstm-sequenziale/img.webp",
       "copy": "Rete ricorrente LSTM addestrata su sequenze di estrazioni — predice probabilità per ogni numero",
-      "value_text": "43,5%",
-      "bar": 43.47,
+      "value_text": "44,9%",
+      "bar": 44.86,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
+        "score_text": "+3,2%",
+        "score_tone": "is-up",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       }
@@ -28,12 +28,12 @@
       "image": "/pages/algoritmi/algs/freq-classica/img.webp",
       "copy": "Hot numbers su finestre mobili 30/90/180/full con pesi decrescenti",
       "value_text": "43,2%",
-      "bar": 43.16,
+      "bar": 43.15,
       "trend": {
-        "score_text": "+3,3%",
-        "score_tone": "is-up",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -45,118 +45,101 @@
       "image": "/pages/algoritmi/algs/transformer-attention/img.webp",
       "copy": "Self-attention su finestra recente — pesa le estrazioni passate in modo differenziale",
       "value_text": "43,1%",
-      "bar": 43.07,
+      "bar": 43.08,
       "trend": {
-        "score_text": "+6,8%",
-        "score_tone": "is-up",
-        "position_text": "+5 posti",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "04.",
-      "id": "autoencoder-anomaly",
-      "title": "Autoencoder Anomaly",
-      "family": "neurale",
-      "href": "/pages/algoritmi/algs/autoencoder-anomaly/",
-      "image": "/pages/algoritmi/algs/autoencoder-anomaly/img.webp",
-      "copy": "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo",
-      "value_text": "42,5%",
-      "bar": 42.45,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "05.",
-      "id": "adaptive-ensemble",
-      "title": "Adaptive Ensemble",
-      "family": "ibrido",
-      "href": "/pages/algoritmi/algs/adaptive-ensemble/",
-      "image": "/pages/algoritmi/algs/adaptive-ensemble/img.webp",
-      "copy": "Meta-algoritmo: combina tutti gli algoritmi attivi pesati per ranking corrente — gira per ultimo",
-      "value_text": "42,1%",
-      "bar": 42.06,
-      "trend": {
-        "score_text": "+3,4%",
-        "score_tone": "is-up",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
-      }
-    },
-    {
-      "rank_text": "06.",
-      "id": "max-entropy",
-      "title": "Massima Entropia",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/max-entropy/",
-      "image": "/pages/algoritmi/algs/max-entropy/img.webp",
-      "copy": "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias",
-      "value_text": "42%",
-      "bar": 42.0,
-      "trend": {
-        "score_text": "+3,4%",
-        "score_tone": "is-up",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
-      }
-    },
-    {
-      "rank_text": "07.",
-      "id": "markov-chain",
-      "title": "Markov Chain",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/markov-chain/",
-      "image": "/pages/algoritmi/algs/markov-chain/img.webp",
-      "copy": "Probabilità di transizione tra numeri — catena di Markov sullo storico",
-      "value_text": "41,3%",
-      "bar": 41.31,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-3 posti",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "08.",
-      "id": "equilibra-elefante",
-      "title": "Equilibra Elefante",
-      "family": "statistica",
-      "href": "/pages/algoritmi/algs/equilibra-elefante/",
-      "image": "/pages/algoritmi/algs/equilibra-elefante/img.webp",
-      "copy": "EQUILIBRA, ramo memoria lunga: graduatoria per spinta (frequenza storica+ultime 48 vs teorica 1/15), posizioni-obiettivo mu come media cumulativa di tutte le estrazioni osservate.",
-      "value_text": "41,2%",
-      "bar": 41.16,
-      "trend": {
-        "score_text": "+3,5%",
-        "score_tone": "is-up",
-        "position_text": "+3 posti",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "09.",
       "id": "astro-statistical",
       "title": "Astro Statistical",
       "family": "ibrido",
       "href": "/pages/algoritmi/algs/astro-statistical/",
       "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
       "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
-      "value_text": "40,3%",
-      "bar": 40.25,
+      "value_text": "41,6%",
+      "bar": 41.64,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "+3,5%",
+        "score_tone": "is-up",
+        "position_text": "+5 posti",
+        "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "10.",
+      "rank_text": "05.",
+      "id": "equilibra-lepre",
+      "title": "Equilibra Lepre",
+      "family": "statistica",
+      "href": "/pages/algoritmi/algs/equilibra-lepre/",
+      "image": "/pages/algoritmi/algs/equilibra-lepre/img.webp",
+      "copy": "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso).",
+      "value_text": "41,3%",
+      "bar": 41.28,
+      "trend": {
+        "score_text": "+3,5%",
+        "score_tone": "is-up",
+        "position_text": "+6 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "06.",
+      "id": "autoencoder-anomaly",
+      "title": "Autoencoder Anomaly",
+      "family": "neurale",
+      "href": "/pages/algoritmi/algs/autoencoder-anomaly/",
+      "image": "/pages/algoritmi/algs/autoencoder-anomaly/img.webp",
+      "copy": "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo",
+      "value_text": "41,1%",
+      "bar": 41.06,
+      "trend": {
+        "score_text": "-3,3%",
+        "score_tone": "is-down",
+        "position_text": "-2 posti",
+        "position_tone": "is-down"
+      }
+    },
+    {
+      "rank_text": "07.",
+      "id": "adaptive-ensemble",
+      "title": "Adaptive Ensemble",
+      "family": "ibrido",
+      "href": "/pages/algoritmi/algs/adaptive-ensemble/",
+      "image": "/pages/algoritmi/algs/adaptive-ensemble/img.webp",
+      "copy": "Meta-algoritmo: combina tutti gli algoritmi attivi pesati per ranking corrente — gira per ultimo",
+      "value_text": "40,7%",
+      "bar": 40.67,
+      "trend": {
+        "score_text": "-3,3%",
+        "score_tone": "is-down",
+        "position_text": "-2 posti",
+        "position_tone": "is-down"
+      }
+    },
+    {
+      "rank_text": "08.",
+      "id": "max-entropy",
+      "title": "Massima Entropia",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/max-entropy/",
+      "image": "/pages/algoritmi/algs/max-entropy/img.webp",
+      "copy": "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias",
+      "value_text": "40,6%",
+      "bar": 40.61,
+      "trend": {
+        "score_text": "-3,3%",
+        "score_tone": "is-down",
+        "position_text": "-2 posti",
+        "position_tone": "is-down"
+      }
+    },
+    {
+      "rank_text": "09.",
       "id": "neural-stat-fusion",
       "title": "Neural Stat Fusion",
       "family": "ibrido",
@@ -168,25 +151,42 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "10.",
+      "id": "markov-chain",
+      "title": "Markov Chain",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/markov-chain/",
+      "image": "/pages/algoritmi/algs/markov-chain/img.webp",
+      "copy": "Probabilità di transizione tra numeri — catena di Markov sullo storico",
+      "value_text": "39,9%",
+      "bar": 39.92,
+      "trend": {
+        "score_text": "-3,4%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
       }
     },
     {
       "rank_text": "11.",
-      "id": "equilibra-lepre",
-      "title": "Equilibra Lepre",
+      "id": "equilibra-elefante",
+      "title": "Equilibra Elefante",
       "family": "statistica",
-      "href": "/pages/algoritmi/algs/equilibra-lepre/",
-      "image": "/pages/algoritmi/algs/equilibra-lepre/img.webp",
-      "copy": "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso).",
-      "value_text": "39,9%",
-      "bar": 39.9,
+      "href": "/pages/algoritmi/algs/equilibra-elefante/",
+      "image": "/pages/algoritmi/algs/equilibra-elefante/img.webp",
+      "copy": "EQUILIBRA, ramo memoria lunga: graduatoria per spinta (frequenza storica+ultime 48 vs teorica 1/15), posizioni-obiettivo mu come media cumulativa di tutte le estrazioni osservate.",
+      "value_text": "39,8%",
+      "bar": 39.77,
       "trend": {
-        "score_text": "+3,6%",
-        "score_tone": "is-up",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "score_text": "-3,4%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
       }
     },
     {
@@ -200,10 +200,10 @@
       "value_text": "39%",
       "bar": 39.03,
       "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-5 posti",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -214,34 +214,17 @@
       "href": "/pages/algoritmi/algs/bayesian-inference/",
       "image": "/pages/algoritmi/algs/bayesian-inference/img.webp",
       "copy": "Prior uniforme aggiornato con estrazioni recenti — posterior pesata temporalmente",
-      "value_text": "39%",
-      "bar": 38.98,
+      "value_text": "37,6%",
+      "bar": 37.6,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "-3,5%",
+        "score_tone": "is-down",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "14.",
-      "id": "monte-carlo",
-      "title": "Monte Carlo",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/monte-carlo/",
-      "image": "/pages/algoritmi/algs/monte-carlo/img.webp",
-      "copy": "Simulazione probabilistica su N scenari — frequenza empirica campionata",
-      "value_text": "37,5%",
-      "bar": 37.53,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "15.",
       "id": "freq-delay-blend",
       "title": "Freq Delay Blend",
       "family": "ibrido",
@@ -253,29 +236,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+2 posti",
+        "position_text": "+1 posto",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "16.",
-      "id": "equilibra-gatto",
-      "title": "Equilibra Gatto",
-      "family": "statistica",
-      "href": "/pages/algoritmi/algs/equilibra-gatto/",
-      "image": "/pages/algoritmi/algs/equilibra-gatto/img.webp",
-      "copy": "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale).",
-      "value_text": "37,3%",
-      "bar": 37.34,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "17.",
+      "rank_text": "15.",
       "id": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistica",
@@ -285,7 +251,41 @@
       "value_text": "36,9%",
       "bar": 36.88,
       "trend": {
-        "score_text": "-3,6%",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+2 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "16.",
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "href": "/pages/algoritmi/algs/oracle/",
+      "image": "/pages/algoritmi/algs/oracle/img.webp",
+      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
+      "value_text": "36,7%",
+      "bar": 36.69,
+      "trend": {
+        "score_text": "+4,5%",
+        "score_tone": "is-up",
+        "position_text": "+3 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "17.",
+      "id": "monte-carlo",
+      "title": "Monte Carlo",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/monte-carlo/",
+      "image": "/pages/algoritmi/algs/monte-carlo/img.webp",
+      "copy": "Simulazione probabilistica su N scenari — frequenza empirica campionata",
+      "value_text": "36,2%",
+      "bar": 36.15,
+      "trend": {
+        "score_text": "-3,7%",
         "score_tone": "is-down",
         "position_text": "-3 posti",
         "position_tone": "is-down"
@@ -293,6 +293,23 @@
     },
     {
       "rank_text": "18.",
+      "id": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "family": "statistica",
+      "href": "/pages/algoritmi/algs/equilibra-gatto/",
+      "image": "/pages/algoritmi/algs/equilibra-gatto/img.webp",
+      "copy": "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale).",
+      "value_text": "36%",
+      "bar": 35.95,
+      "trend": {
+        "score_text": "-3,7%",
+        "score_tone": "is-down",
+        "position_text": "-2 posti",
+        "position_tone": "is-down"
+      }
+    },
+    {
+      "rank_text": "19.",
       "id": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistica",
@@ -300,28 +317,11 @@
       "image": "/pages/algoritmi/algs/distribuzione/img.webp",
       "copy": "Sestina bilanciata per range, parità e somma target storica",
       "value_text": "35,8%",
-      "bar": 35.82,
+      "bar": 35.83,
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "19.",
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "href": "/pages/algoritmi/algs/oracle/",
-      "image": "/pages/algoritmi/algs/oracle/img.webp",
-      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-      "value_text": "35,1%",
-      "bar": 35.12,
-      "trend": {
-        "score_text": "-6,6%",
-        "score_tone": "is-down",
-        "position_text": "-4 posti",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
@@ -333,11 +333,11 @@
       "href": "/pages/algoritmi/algs/feedforward-feature/",
       "image": "/pages/algoritmi/algs/feedforward-feature/img.webp",
       "copy": "MLP su feature engineered per numero — frequenze, ritardi, parità, range",
-      "value_text": "33,6%",
-      "bar": 33.59,
+      "value_text": "32,2%",
+      "bar": 32.21,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
+        "score_text": "-4,1%",
+        "score_tone": "is-down",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       }

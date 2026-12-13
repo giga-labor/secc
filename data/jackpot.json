@@ -5,8 +5,8 @@
   "jackpot_source": "superenalotto_com",
   "jackpot_source_url": "https://www.superenalotto.com/",
   "jackpot_fetched_at": "2026-12-11 22:52:01",
-  "jackpot_checked_at": "2026-12-11 22:52:01",
-  "jackpot_stale": false,
+  "jackpot_checked_at": "2026-12-13 11:06:46",
+  "jackpot_stale": true,
   "next_draw_datetime_iso": "2026-12-12T20:00:00",
   "next_draw_source": "superenalotto_com",
   "next_draw_source_url": "https://www.superenalotto.com/",
@@ -14,7 +14,8 @@
   "next_draw_crosscheck_datetime_iso": "2026-12-12T20:00:00",
   "next_draw_sources_agree": true,
   "next_draw_fetched_at": "2026-12-11 22:52:01",
-  "next_draw_checked_at": "2026-12-11 22:52:01",
+  "next_draw_checked_at": "2026-12-13 11:06:46",
   "next_draw_confirmed": true,
-  "next_draw_stale": false
+  "next_draw_stale": true,
+  "jackpot_error": "<urlopen error [WinError 10054] Connessione in corso interrotta forzatamente dall'host remoto>"
 }

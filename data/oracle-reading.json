@@ -1,28 +1,28 @@
 {
-  "edition_id": "OR-2026-12-11-2251",
-  "published_at": "2026-12-11T22:51:51.623499",
+  "edition_id": "OR-2026-12-13-1106",
+  "published_at": "2026-12-13T11:06:40.944465",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4304,
-    "next_date": "12/12/2026"
+    "next_seq": 4305,
+    "next_date": "15/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo si piega in un cerchio sottile, e i numeri danzano tra luce e ombra. Sento un'eco di passati ritorni, che si fondono in un presente sospeso. Tra le linee del tabellone, un'armonia si costruisce intorno a un equilibrio di forze. Non è la prevedibilità, ma la tensione che guida il movimento. La",
+  "oracle_speech": "Vedo una danza di forze antagone, una tensione che si svela in un equilibrio fragile. I numeri si muovono tra le zone alte e quelle basse, come se cercassero di risolvere un antico conflitto. Alcuni tornano con forza, altri attendono il loro momento. La",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "b741fb4df39165f8d67b4622accd1cab2038a24ac1faac3df5230345c74ddeb3",
+  "sigillo_sha256": "9c2257cecf2d769374e3dc99b9ec0509004d948589845554b49df41b792338b4",
   "clues": [
-    "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
+    "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
     "Ci sono tre numeri pari e tre dispari.",
-    "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 240 e 270.",
-    "Tre dei sei sono usciti nell'ultima estrazione.",
+    "Toccano cinque decine diverse su nove (1-10, 11-20, … 81-90).",
+    "La somma dei sei numeri è compresa tra 300 e 330.",
+    "Uno dei sei è uscito nell'ultima estrazione.",
     "Il più in ritardo manca da almeno 10 concorsi."
   ],
   "previous_result": {
-    "concorso": 4302,
+    "concorso": 4304,
     "hit_count": 1,
     "hit_numbers": [
-      67
+      50
     ]
   }
 }

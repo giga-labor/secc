@@ -2,104 +2,104 @@
   {
     "name": "Alti 46-90",
     "type": "metà",
-    "cnx_f": 58.4,
-    "avg_cnx_a": 35.8,
+    "cnx_f": 57.0,
+    "avg_cnx_a": 35.9,
     "dominant_phase": "stable",
     "numbers_count": 45
   },
   {
     "name": "Dispari",
     "type": "parità",
-    "cnx_f": 57.8,
+    "cnx_f": 56.1,
     "avg_cnx_a": 34.8,
     "dominant_phase": "stable",
     "numbers_count": 45
   },
   {
-    "name": "81-90",
-    "type": "decina",
-    "cnx_f": 53.4,
-    "avg_cnx_a": 35.6,
-    "dominant_phase": "cold",
-    "numbers_count": 10
-  },
-  {
     "name": "Pari",
     "type": "parità",
-    "cnx_f": 52.5,
-    "avg_cnx_a": 36.6,
+    "cnx_f": 53.9,
+    "avg_cnx_a": 37.3,
     "dominant_phase": "stable",
     "numbers_count": 45
   },
   {
     "name": "71-80",
     "type": "decina",
-    "cnx_f": 50.7,
-    "avg_cnx_a": 39.7,
+    "cnx_f": 53.7,
+    "avg_cnx_a": 40.9,
+    "dominant_phase": "stable",
+    "numbers_count": 10
+  },
+  {
+    "name": "81-90",
+    "type": "decina",
+    "cnx_f": 53.7,
+    "avg_cnx_a": 36.0,
+    "dominant_phase": "cold",
+    "numbers_count": 10
+  },
+  {
+    "name": "Bassi 1-45",
+    "type": "metà",
+    "cnx_f": 50.0,
+    "avg_cnx_a": 36.2,
+    "dominant_phase": "stable",
+    "numbers_count": 45
+  },
+  {
+    "name": "11-20",
+    "type": "decina",
+    "cnx_f": 47.6,
+    "avg_cnx_a": 37.8,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
   {
     "name": "51-60",
     "type": "decina",
-    "cnx_f": 47.6,
-    "avg_cnx_a": 33.4,
-    "dominant_phase": "stable",
-    "numbers_count": 10
-  },
-  {
-    "name": "Bassi 1-45",
-    "type": "metà",
-    "cnx_f": 46.5,
-    "avg_cnx_a": 35.6,
-    "dominant_phase": "stable",
-    "numbers_count": 45
-  },
-  {
-    "name": "41-50",
-    "type": "decina",
-    "cnx_f": 44.4,
-    "avg_cnx_a": 37.4,
+    "cnx_f": 45.1,
+    "avg_cnx_a": 33.0,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
   {
     "name": "1-10",
     "type": "decina",
-    "cnx_f": 44.1,
-    "avg_cnx_a": 36.0,
+    "cnx_f": 44.9,
+    "avg_cnx_a": 36.3,
     "dominant_phase": "undervalued",
+    "numbers_count": 10
+  },
+  {
+    "name": "41-50",
+    "type": "decina",
+    "cnx_f": 43.9,
+    "avg_cnx_a": 36.3,
+    "dominant_phase": "rising",
     "numbers_count": 10
   },
   {
     "name": "21-30",
     "type": "decina",
-    "cnx_f": 43.5,
-    "avg_cnx_a": 34.0,
+    "cnx_f": 43.8,
+    "avg_cnx_a": 34.5,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
   {
     "name": "31-40",
     "type": "decina",
-    "cnx_f": 43.4,
+    "cnx_f": 42.9,
     "avg_cnx_a": 35.0,
-    "dominant_phase": "stable",
-    "numbers_count": 10
-  },
-  {
-    "name": "11-20",
-    "type": "decina",
-    "cnx_f": 41.2,
-    "avg_cnx_a": 35.4,
     "dominant_phase": "stable",
     "numbers_count": 10
   },
   {
     "name": "61-70",
     "type": "decina",
-    "cnx_f": 40.0,
-    "avg_cnx_a": 34.8,
+    "cnx_f": 39.8,
+    "avg_cnx_a": 34.6,
     "dominant_phase": "stable",
     "numbers_count": 10
   }

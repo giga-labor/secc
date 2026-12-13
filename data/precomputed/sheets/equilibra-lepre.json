@@ -4,53 +4,21 @@
   "title": "Equilibra Lepre",
   "subtitle": "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso).",
   "family": "statistici",
-  "rank_position": 11,
+  "rank_position": 5,
   "is_active": true,
   "access_tier": "free",
-  "last_updated": "11/12/2026",
+  "last_updated": "12/12/2026",
   "proposal": [
-    4,
-    11,
-    19,
-    21,
-    55,
-    79
+    3,
+    25,
+    26,
+    29,
+    33,
+    86
   ],
   "performance": {
     "label": "Performance - ultimi 40 concorsi",
     "rows": [
-      {
-        "seq": "4264",
-        "date": "02/10/2026",
-        "hit": 1,
-        "picks": [
-          {
-            "number": 1,
-            "hit": false
-          },
-          {
-            "number": 14,
-            "hit": false
-          },
-          {
-            "number": 21,
-            "hit": false
-          },
-          {
-            "number": 38,
-            "hit": false
-          },
-          {
-            "number": 39,
-            "hit": false
-          },
-          {
-            "number": 73,
-            "hit": true
-          }
-        ],
-        "moving_avg": 1.0
-      },
       {
         "seq": "4265",
         "date": "03/10/2026",
@@ -81,7 +49,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 1.5
+        "moving_avg": 2.0
       },
       {
         "seq": "4266",
@@ -209,7 +177,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 1.17
+        "moving_avg": 1.2
       },
       {
         "seq": "4270",
@@ -273,7 +241,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.88
+        "moving_avg": 0.86
       },
       {
         "seq": "4272",
@@ -337,7 +305,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.9
+        "moving_avg": 0.89
       },
       {
         "seq": "4274",
@@ -369,7 +337,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.91
+        "moving_avg": 0.9
       },
       {
         "seq": "4275",
@@ -401,7 +369,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.83
+        "moving_avg": 0.82
       },
       {
         "seq": "4276",
@@ -433,7 +401,7 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.85
+        "moving_avg": 0.83
       },
       {
         "seq": "4277",
@@ -465,7 +433,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.86
+        "moving_avg": 0.85
       },
       {
         "seq": "4278",
@@ -497,7 +465,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.8
+        "moving_avg": 0.79
       },
       {
         "seq": "4279",
@@ -529,7 +497,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.88
+        "moving_avg": 0.87
       },
       {
         "seq": "4280",
@@ -561,7 +529,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.82
+        "moving_avg": 0.81
       },
       {
         "seq": "4281",
@@ -593,7 +561,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.83
+        "moving_avg": 0.82
       },
       {
         "seq": "4282",
@@ -625,7 +593,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.79
+        "moving_avg": 0.78
       },
       {
         "seq": "4283",
@@ -657,7 +625,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.75
+        "moving_avg": 0.74
       },
       {
         "seq": "4284",
@@ -689,7 +657,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.76
+        "moving_avg": 0.75
       },
       {
         "seq": "4285",
@@ -721,7 +689,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.77
+        "moving_avg": 0.76
       },
       {
         "seq": "4286",
@@ -753,7 +721,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.74
+        "moving_avg": 0.73
       },
       {
         "seq": "4287",
@@ -785,7 +753,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.71
+        "moving_avg": 0.7
       },
       {
         "seq": "4288",
@@ -817,7 +785,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.72
+        "moving_avg": 0.71
       },
       {
         "seq": "4289",
@@ -849,7 +817,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.69
+        "moving_avg": 0.68
       },
       {
         "seq": "4290",
@@ -881,7 +849,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.7
+        "moving_avg": 0.69
       },
       {
         "seq": "4291",
@@ -913,7 +881,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.71
+        "moving_avg": 0.7
       },
       {
         "seq": "4292",
@@ -945,7 +913,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.69
+        "moving_avg": 0.68
       },
       {
         "seq": "4293",
@@ -977,7 +945,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.67
+        "moving_avg": 0.66
       },
       {
         "seq": "4294",
@@ -1009,7 +977,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.65
+        "moving_avg": 0.63
       },
       {
         "seq": "4295",
@@ -1041,7 +1009,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.62
+        "moving_avg": 0.61
       },
       {
         "seq": "4296",
@@ -1073,7 +1041,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.61
+        "moving_avg": 0.59
       },
       {
         "seq": "4297",
@@ -1105,7 +1073,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.62
+        "moving_avg": 0.61
       },
       {
         "seq": "4298",
@@ -1137,7 +1105,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.6
+        "moving_avg": 0.59
       },
       {
         "seq": "4299",
@@ -1169,7 +1137,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.58
+        "moving_avg": 0.57
       },
       {
         "seq": "4300",
@@ -1201,7 +1169,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.57
+        "moving_avg": 0.56
       },
       {
         "seq": "4301",
@@ -1233,7 +1201,7 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.58
+        "moving_avg": 0.57
       },
       {
         "seq": "4302",
@@ -1265,7 +1233,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.56
+        "moving_avg": 0.55
       },
       {
         "seq": "4303",
@@ -1297,7 +1265,39 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.57
+        "moving_avg": 0.56
+      },
+      {
+        "seq": "4304",
+        "date": "12/12/2026",
+        "hit": 2,
+        "picks": [
+          {
+            "number": 4,
+            "hit": false
+          },
+          {
+            "number": 11,
+            "hit": false
+          },
+          {
+            "number": 19,
+            "hit": false
+          },
+          {
+            "number": 21,
+            "hit": false
+          },
+          {
+            "number": 55,
+            "hit": true
+          },
+          {
+            "number": 79,
+            "hit": true
+          }
+        ],
+        "moving_avg": 0.6
       }
     ]
   },
@@ -1306,11 +1306,11 @@
     "avg_hits": "0.40",
     "hit_rate_gte_2": "5.0%",
     "hit_rate_gte_3": "0.3%",
-    "last_200_avg": "0.4600",
-    "std_hit": "0.5955"
+    "last_200_avg": "0.4700",
+    "std_hit": "0.5960"
   },
   "method": {
     "intro": "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso).",
-    "observed_results": "Su 4241 concorsi simulati: media 0.40 numeri indovinati per sestina."
+    "observed_results": "Su 4242 concorsi simulati: media 0.40 numeri indovinati per sestina."
   }
 }
