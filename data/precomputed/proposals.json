@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T11:07:02",
+  "generated_at": "2026-12-15T22:35:54",
   "next": {
-    "next_seq": 4305,
-    "next_weekday": "Martedi",
-    "next_date": "15/12/2026",
+    "next_seq": 4306,
+    "next_weekday": "Giovedi",
+    "next_date": "17/12/2026",
     "next_time": "20:00"
   },
   "count": 20,
@@ -14,10 +14,10 @@
       "title": "LSTM Sequenziale",
       "family": "neurale",
       "page": "pages/algoritmi/algs/lstm-sequenziale/",
-      "value_text": "44,9%",
+      "value_text": "43,5%",
       "trend": {
-        "score_text": "+3,2%",
-        "score_tone": "is-up",
+        "score_text": "-3,1%",
+        "score_tone": "is-down",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       },
@@ -33,22 +33,22 @@
     },
     {
       "rank": 2,
-      "id": "freq-classica",
-      "title": "Frequenza Classica",
-      "family": "statistica",
-      "page": "pages/algoritmi/algs/freq-classica/",
-      "value_text": "43,1%",
+      "id": "transformer-attention",
+      "title": "Transformer Attention",
+      "family": "neurale",
+      "page": "pages/algoritmi/algs/transformer-attention/",
+      "value_text": "41,7%",
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "-3,2%",
+        "score_tone": "is-down",
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
       },
       "proposal": [
         3,
-        28,
-        41,
+        24,
         50,
+        56,
         67,
         85
       ],
@@ -56,85 +56,39 @@
     },
     {
       "rank": 3,
-      "id": "transformer-attention",
-      "title": "Transformer Attention",
-      "family": "neurale",
-      "page": "pages/algoritmi/algs/transformer-attention/",
-      "value_text": "43,1%",
+      "id": "equilibra-elefante",
+      "title": "Equilibra Elefante",
+      "family": "statistica",
+      "page": "pages/algoritmi/algs/equilibra-elefante/",
+      "value_text": "41,1%",
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "+3,4%",
+        "score_tone": "is-up",
+        "position_text": "+8 posti",
+        "position_tone": "is-up"
       },
       "proposal": [
-        3,
-        13,
-        50,
-        67,
-        79,
-        85
+        45,
+        57,
+        72,
+        74,
+        87,
+        88
       ],
       "state": "ok"
     },
     {
       "rank": 4,
-      "id": "astro-statistical",
-      "title": "Astro Statistical",
-      "family": "ibrido",
-      "page": "pages/algoritmi/algs/astro-statistical/",
-      "value_text": "41,6%",
-      "trend": {
-        "score_text": "+3,5%",
-        "score_tone": "is-up",
-        "position_text": "+5 posti",
-        "position_tone": "is-up"
-      },
-      "proposal": [
-        3,
-        28,
-        41,
-        64,
-        74,
-        85
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 5,
-      "id": "equilibra-lepre",
-      "title": "Equilibra Lepre",
-      "family": "statistica",
-      "page": "pages/algoritmi/algs/equilibra-lepre/",
-      "value_text": "41,3%",
-      "trend": {
-        "score_text": "+3,5%",
-        "score_tone": "is-up",
-        "position_text": "+6 posti",
-        "position_tone": "is-up"
-      },
-      "proposal": [
-        3,
-        25,
-        26,
-        29,
-        33,
-        86
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 6,
       "id": "autoencoder-anomaly",
       "title": "Autoencoder Anomaly",
       "family": "neurale",
       "page": "pages/algoritmi/algs/autoencoder-anomaly/",
       "value_text": "41,1%",
       "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+2 posti",
+        "position_tone": "is-up"
       },
       "proposal": [
         4,
@@ -147,132 +101,17 @@
       "state": "ok"
     },
     {
-      "rank": 7,
-      "id": "adaptive-ensemble",
-      "title": "Adaptive Ensemble",
-      "family": "ibrido",
-      "page": "pages/algoritmi/algs/adaptive-ensemble/",
-      "value_text": "40,7%",
-      "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
-      },
-      "proposal": [
-        3,
-        28,
-        33,
-        75,
-        85,
-        86
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 8,
-      "id": "max-entropy",
-      "title": "Massima Entropia",
-      "family": "generativi",
-      "page": "pages/algoritmi/algs/max-entropy/",
-      "value_text": "40,6%",
-      "trend": {
-        "score_text": "-3,3%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
-      },
-      "proposal": [
-        2,
-        3,
-        12,
-        18,
-        28,
-        85
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 9,
-      "id": "neural-stat-fusion",
-      "title": "Neural Stat Fusion",
-      "family": "ibrido",
-      "page": "pages/algoritmi/algs/neural-stat-fusion/",
-      "value_text": "40,1%",
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
-      },
-      "proposal": [
-        3,
-        28,
-        63,
-        75,
-        79,
-        85
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 10,
-      "id": "markov-chain",
-      "title": "Markov Chain",
-      "family": "generativi",
-      "page": "pages/algoritmi/algs/markov-chain/",
-      "value_text": "39,9%",
-      "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-3 posti",
-        "position_tone": "is-down"
-      },
-      "proposal": [
-        8,
-        17,
-        28,
-        37,
-        82,
-        85
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 11,
-      "id": "equilibra-elefante",
-      "title": "Equilibra Elefante",
-      "family": "statistica",
-      "page": "pages/algoritmi/algs/equilibra-elefante/",
-      "value_text": "39,8%",
-      "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-3 posti",
-        "position_tone": "is-down"
-      },
-      "proposal": [
-        10,
-        42,
-        52,
-        65,
-        74,
-        81
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 12,
+      "rank": 5,
       "id": "coppia-correlazione",
       "title": "Coppia Correlazione",
       "family": "statistica",
       "page": "pages/algoritmi/algs/coppia-correlazione/",
-      "value_text": "39,0%",
+      "value_text": "40,4%",
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "+3,6%",
+        "score_tone": "is-up",
+        "position_text": "+7 posti",
+        "position_tone": "is-up"
       },
       "proposal": [
         2,
@@ -285,101 +124,85 @@
       "state": "ok"
     },
     {
-      "rank": 13,
-      "id": "bayesian-inference",
-      "title": "Bayesian Inference",
-      "family": "generativi",
-      "page": "pages/algoritmi/algs/bayesian-inference/",
-      "value_text": "37,6%",
+      "rank": 6,
+      "id": "freq-classica",
+      "title": "Frequenza Classica",
+      "family": "statistica",
+      "page": "pages/algoritmi/algs/freq-classica/",
+      "value_text": "40,4%",
       "trend": {
-        "score_text": "-3,5%",
+        "score_text": "-6,4%",
         "score_tone": "is-down",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
-      },
-      "proposal": [
-        2,
-        3,
-        18,
-        28,
-        41,
-        85
-      ],
-      "state": "ok"
-    },
-    {
-      "rank": 14,
-      "id": "freq-delay-blend",
-      "title": "Freq Delay Blend",
-      "family": "ibrido",
-      "page": "pages/algoritmi/algs/freq-delay-blend/",
-      "value_text": "37,4%",
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "position_text": "-4 posti",
+        "position_tone": "is-down"
       },
       "proposal": [
         3,
         28,
-        38,
-        58,
+        50,
+        56,
         67,
         85
       ],
       "state": "ok"
     },
     {
-      "rank": 15,
-      "id": "ritardo-massimo",
-      "title": "Ritardo Massimo",
-      "family": "statistica",
-      "page": "pages/algoritmi/algs/ritardo-massimo/",
-      "value_text": "36,9%",
+      "rank": 7,
+      "id": "astro-statistical",
+      "title": "Astro Statistical",
+      "family": "ibrido",
+      "page": "pages/algoritmi/algs/astro-statistical/",
+      "value_text": "40,3%",
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "score_text": "-3,3%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
       },
       "proposal": [
-        6,
-        7,
-        8,
-        9,
-        15,
-        36
+        28,
+        41,
+        55,
+        56,
+        80,
+        85
       ],
       "state": "ok"
     },
     {
-      "rank": 16,
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "page": "pages/algoritmi/algs/oracle/",
-      "value_text": "36,7%",
+      "rank": 8,
+      "id": "equilibra-lepre",
+      "title": "Equilibra Lepre",
+      "family": "statistica",
+      "page": "pages/algoritmi/algs/equilibra-lepre/",
+      "value_text": "39,9%",
       "trend": {
-        "score_text": "+4,5%",
-        "score_tone": "is-up",
-        "position_text": "+3 posti",
-        "position_tone": "is-up"
-      },
-      "proposal": [],
-      "state": "sealed"
-    },
-    {
-      "rank": 17,
-      "id": "monte-carlo",
-      "title": "Monte Carlo",
-      "family": "generativi",
-      "page": "pages/algoritmi/algs/monte-carlo/",
-      "value_text": "36,1%",
-      "trend": {
-        "score_text": "-3,7%",
+        "score_text": "-3,4%",
         "score_tone": "is-down",
         "position_text": "-3 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [
+        23,
+        31,
+        49,
+        55,
+        63,
+        86
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 9,
+      "id": "max-entropy",
+      "title": "Massima Entropia",
+      "family": "generativi",
+      "page": "pages/algoritmi/algs/max-entropy/",
+      "value_text": "39,2%",
+      "trend": {
+        "score_text": "-3,4%",
+        "score_tone": "is-down",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       },
       "proposal": [
@@ -393,12 +216,120 @@
       "state": "ok"
     },
     {
-      "rank": 18,
-      "id": "equilibra-gatto",
-      "title": "Equilibra Gatto",
+      "rank": 10,
+      "id": "ritardo-massimo",
+      "title": "Ritardo Massimo",
       "family": "statistica",
-      "page": "pages/algoritmi/algs/equilibra-gatto/",
-      "value_text": "36,0%",
+      "page": "pages/algoritmi/algs/ritardo-massimo/",
+      "value_text": "38,3%",
+      "trend": {
+        "score_text": "+3,8%",
+        "score_tone": "is-up",
+        "position_text": "+5 posti",
+        "position_tone": "is-up"
+      },
+      "proposal": [
+        6,
+        8,
+        9,
+        15,
+        36,
+        84
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 11,
+      "id": "adaptive-ensemble",
+      "title": "Adaptive Ensemble",
+      "family": "ibrido",
+      "page": "pages/algoritmi/algs/adaptive-ensemble/",
+      "value_text": "37,9%",
+      "trend": {
+        "score_text": "-6,8%",
+        "score_tone": "is-down",
+        "position_text": "-4 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [
+        3,
+        18,
+        28,
+        56,
+        85,
+        86
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 12,
+      "id": "neural-stat-fusion",
+      "title": "Neural Stat Fusion",
+      "family": "ibrido",
+      "page": "pages/algoritmi/algs/neural-stat-fusion/",
+      "value_text": "37,3%",
+      "trend": {
+        "score_text": "-6,9%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [
+        3,
+        28,
+        56,
+        75,
+        79,
+        85
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 13,
+      "id": "markov-chain",
+      "title": "Markov Chain",
+      "family": "generativi",
+      "page": "pages/algoritmi/algs/markov-chain/",
+      "value_text": "37,1%",
+      "trend": {
+        "score_text": "-7,0%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [
+        16,
+        29,
+        38,
+        52,
+        58,
+        68
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 14,
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "page": "pages/algoritmi/algs/oracle/",
+      "value_text": "36,8%",
+      "trend": {
+        "score_text": "+0,2%",
+        "score_tone": "is-up",
+        "position_text": "+2 posti",
+        "position_tone": "is-up"
+      },
+      "proposal": [],
+      "state": "sealed"
+    },
+    {
+      "rank": 15,
+      "id": "bayesian-inference",
+      "title": "Bayesian Inference",
+      "family": "generativi",
+      "page": "pages/algoritmi/algs/bayesian-inference/",
+      "value_text": "36,2%",
       "trend": {
         "score_text": "-3,7%",
         "score_tone": "is-down",
@@ -406,12 +337,81 @@
         "position_tone": "is-down"
       },
       "proposal": [
-        5,
-        33,
-        35,
+        2,
+        18,
+        28,
+        41,
+        56,
+        85
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 16,
+      "id": "monte-carlo",
+      "title": "Monte Carlo",
+      "family": "generativi",
+      "page": "pages/algoritmi/algs/monte-carlo/",
+      "value_text": "36,1%",
+      "trend": {
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      },
+      "proposal": [
+        3,
+        7,
+        18,
+        28,
+        56,
+        85
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 17,
+      "id": "freq-delay-blend",
+      "title": "Freq Delay Blend",
+      "family": "ibrido",
+      "page": "pages/algoritmi/algs/freq-delay-blend/",
+      "value_text": "36,0%",
+      "trend": {
+        "score_text": "-3,7%",
+        "score_tone": "is-down",
+        "position_text": "-3 posti",
+        "position_tone": "is-down"
+      },
+      "proposal": [
+        3,
+        28,
         38,
-        62,
-        78
+        56,
+        58,
+        67
+      ],
+      "state": "ok"
+    },
+    {
+      "rank": 18,
+      "id": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "family": "statistica",
+      "page": "pages/algoritmi/algs/equilibra-gatto/",
+      "value_text": "36,0%",
+      "trend": {
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
+      },
+      "proposal": [
+        14,
+        23,
+        25,
+        31,
+        77,
+        81
       ],
       "state": "ok"
     },
@@ -421,18 +421,18 @@
       "title": "Distribuzione Bilanciata",
       "family": "statistica",
       "page": "pages/algoritmi/algs/distribuzione/",
-      "value_text": "35,8%",
+      "value_text": "34,4%",
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "-3,9%",
+        "score_tone": "is-down",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       },
       "proposal": [
         3,
         28,
         33,
-        52,
+        56,
         63,
         76
       ],
@@ -446,17 +446,17 @@
       "page": "pages/algoritmi/algs/feedforward-feature/",
       "value_text": "32,2%",
       "trend": {
-        "score_text": "-4,1%",
-        "score_tone": "is-down",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       },
       "proposal": [
         9,
-        33,
+        28,
         42,
         59,
-        75,
+        66,
         86
       ],
       "state": "ok"

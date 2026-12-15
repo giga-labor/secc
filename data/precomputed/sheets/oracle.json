@@ -4,13 +4,13 @@
   "title": "L'Oracolo",
   "subtitle": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
   "family": "oracle",
-  "rank_position": 16,
+  "rank_position": 14,
   "is_active": true,
   "access_tier": "free",
-  "last_updated": "12/12/2026",
+  "last_updated": "14/12/2026",
   "proposal": [],
   "performance": {
-    "label": "Performance - ultimi 31 concorsi",
+    "label": "Performance - ultimi 32 concorsi",
     "rows": [
       {
         "seq": "4274",
@@ -903,20 +903,52 @@
           }
         ],
         "moving_avg": 0.52
+      },
+      {
+        "seq": "4305",
+        "date": "14/12/2026",
+        "hit": 0,
+        "picks": [
+          {
+            "number": 3,
+            "hit": false
+          },
+          {
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 50,
+            "hit": false
+          },
+          {
+            "number": 67,
+            "hit": false
+          },
+          {
+            "number": 85,
+            "hit": false
+          },
+          {
+            "number": 86,
+            "hit": false
+          }
+        ],
+        "moving_avg": 0.5
       }
     ]
   },
   "metrics": {
     "ranking_stability_pct": 49,
-    "avg_hits": "0.52",
-    "hit_rate_gte_2": "6.5%",
+    "avg_hits": "0.50",
+    "hit_rate_gte_2": "6.2%",
     "hit_rate_gte_3": "0.0%",
-    "last_200_avg": "0.5161",
-    "std_hit": "0.6154"
+    "last_200_avg": "0.5000",
+    "std_hit": "0.6124"
   },
   "method": {
     "intro": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-    "observed_results": "Su 31 concorsi simulati: media 0.52 numeri indovinati per sestina."
+    "observed_results": "Su 32 concorsi simulati: media 0.50 numeri indovinati per sestina."
   },
   "sealed": true
 }

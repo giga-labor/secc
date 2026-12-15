@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13 11:06:42",
+  "generated_at": "2026-12-15 22:35:42",
   "contest": {
-    "seq": 4304,
-    "date": "12/12/2026",
+    "seq": 4305,
+    "date": "14/12/2026",
     "nums": [
-      13,
-      32,
+      7,
+      21,
       42,
-      50,
-      55,
-      79
+      56,
+      60,
+      81
     ]
   },
   "counts": {
@@ -22,20 +22,20 @@
   "tiers": {
     "2": [
       {
-        "slug": "equilibra-lepre",
-        "title": "Equilibra Lepre",
+        "slug": "equilibra-elefante",
+        "title": "Equilibra Elefante",
         "family": "statistici",
         "proposal": [
-          4,
-          11,
-          19,
-          21,
-          55,
-          79
+          10,
+          42,
+          52,
+          65,
+          74,
+          81
         ],
         "matched": [
-          55,
-          79
+          42,
+          81
         ]
       }
     ],

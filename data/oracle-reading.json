@@ -1,28 +1,26 @@
 {
-  "edition_id": "OR-2026-12-13-1106",
-  "published_at": "2026-12-13T11:06:40.944465",
+  "edition_id": "OR-2026-12-15-2235",
+  "published_at": "2026-12-15T22:35:39.889055",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4305,
-    "next_date": "15/12/2026"
+    "next_seq": 4306,
+    "next_date": "17/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Vedo una danza di forze antagone, una tensione che si svela in un equilibrio fragile. I numeri si muovono tra le zone alte e quelle basse, come se cercassero di risolvere un antico conflitto. Alcuni tornano con forza, altri attendono il loro momento. La",
+  "oracle_speech": "Il tempo si piega in un cerchio sottile, e i numeri danzano tra luce e ombra. Un equilibrio si forma tra i vecchi e i nuovi, tra il caldo e il freddo. Ascolta il respiro della sorte, e cerca il punto dove si incrocia il passato e il futuro. La verità è nel movimento, non nella quiete.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "9c2257cecf2d769374e3dc99b9ec0509004d948589845554b49df41b792338b4",
+  "sigillo_sha256": "9c081c735bb119a63f1eac6fa783bd88df689fd92496240bb08e14c99889a1f7",
   "clues": [
     "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
-    "Ci sono tre numeri pari e tre dispari.",
+    "Ci sono quattro numeri pari e due dispari.",
     "Toccano cinque decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 300 e 330.",
-    "Uno dei sei è uscito nell'ultima estrazione.",
-    "Il più in ritardo manca da almeno 10 concorsi."
+    "La somma dei sei numeri è compresa tra 330 e 360.",
+    "Nessuno dei sei è uscito nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 20 concorsi."
   ],
   "previous_result": {
-    "concorso": 4304,
-    "hit_count": 1,
-    "hit_numbers": [
-      50
-    ]
+    "concorso": 4305,
+    "hit_count": 0,
+    "hit_numbers": []
   }
 }

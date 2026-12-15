@@ -4,53 +4,21 @@
   "title": "Freq-Delay Blend",
   "subtitle": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
   "family": "ibridi",
-  "rank_position": 14,
+  "rank_position": 17,
   "is_active": true,
   "access_tier": "free",
-  "last_updated": "12/12/2026",
+  "last_updated": "14/12/2026",
   "proposal": [
     3,
     28,
     38,
+    56,
     58,
-    67,
-    85
+    67
   ],
   "performance": {
     "label": "Performance - ultimi 40 concorsi",
     "rows": [
-      {
-        "seq": "4265",
-        "date": "03/10/2026",
-        "hit": 0,
-        "picks": [
-          {
-            "number": 22,
-            "hit": false
-          },
-          {
-            "number": 34,
-            "hit": false
-          },
-          {
-            "number": 49,
-            "hit": false
-          },
-          {
-            "number": 80,
-            "hit": false
-          },
-          {
-            "number": 83,
-            "hit": false
-          },
-          {
-            "number": 87,
-            "hit": false
-          }
-        ],
-        "moving_avg": 0.0
-      },
       {
         "seq": "4266",
         "date": "06/10/2026",
@@ -209,7 +177,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.17
+        "moving_avg": 0.2
       },
       {
         "seq": "4271",
@@ -241,7 +209,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.43
+        "moving_avg": 0.5
       },
       {
         "seq": "4272",
@@ -273,7 +241,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.38
+        "moving_avg": 0.43
       },
       {
         "seq": "4273",
@@ -305,7 +273,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.38
       },
       {
         "seq": "4274",
@@ -337,7 +305,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.33
       },
       {
         "seq": "4275",
@@ -369,7 +337,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.27
+        "moving_avg": 0.3
       },
       {
         "seq": "4276",
@@ -401,7 +369,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.36
       },
       {
         "seq": "4277",
@@ -433,7 +401,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.33
       },
       {
         "seq": "4278",
@@ -465,7 +433,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.31
       },
       {
         "seq": "4279",
@@ -497,7 +465,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.27
+        "moving_avg": 0.29
       },
       {
         "seq": "4280",
@@ -529,7 +497,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.33
       },
       {
         "seq": "4281",
@@ -561,7 +529,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.31
       },
       {
         "seq": "4282",
@@ -593,7 +561,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.28
+        "moving_avg": 0.29
       },
       {
         "seq": "4283",
@@ -625,7 +593,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.33
       },
       {
         "seq": "4284",
@@ -657,7 +625,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.32
       },
       {
         "seq": "4285",
@@ -689,7 +657,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.35
       },
       {
         "seq": "4286",
@@ -721,7 +689,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.33
       },
       {
         "seq": "4287",
@@ -753,7 +721,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.32
       },
       {
         "seq": "4288",
@@ -785,7 +753,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.3
       },
       {
         "seq": "4289",
@@ -817,7 +785,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.28
+        "moving_avg": 0.29
       },
       {
         "seq": "4290",
@@ -849,7 +817,7 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.32
       },
       {
         "seq": "4291",
@@ -881,7 +849,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.31
       },
       {
         "seq": "4292",
@@ -913,7 +881,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.3
       },
       {
         "seq": "4293",
@@ -945,7 +913,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.28
+        "moving_avg": 0.29
       },
       {
         "seq": "4294",
@@ -977,7 +945,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.31
       },
       {
         "seq": "4295",
@@ -1009,7 +977,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.33
       },
       {
         "seq": "4296",
@@ -1041,7 +1009,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.32
       },
       {
         "seq": "4297",
@@ -1073,7 +1041,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.3
+        "moving_avg": 0.31
       },
       {
         "seq": "4298",
@@ -1105,7 +1073,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.3
       },
       {
         "seq": "4299",
@@ -1169,7 +1137,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.28
+        "moving_avg": 0.29
       },
       {
         "seq": "4301",
@@ -1201,7 +1169,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.27
+        "moving_avg": 0.28
       },
       {
         "seq": "4302",
@@ -1233,7 +1201,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.29
+        "moving_avg": 0.3
       },
       {
         "seq": "4303",
@@ -1265,7 +1233,7 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.32
       },
       {
         "seq": "4304",
@@ -1297,6 +1265,38 @@
             "hit": false
           }
         ],
+        "moving_avg": 0.31
+      },
+      {
+        "seq": "4305",
+        "date": "14/12/2026",
+        "hit": 0,
+        "picks": [
+          {
+            "number": 3,
+            "hit": false
+          },
+          {
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 38,
+            "hit": false
+          },
+          {
+            "number": 58,
+            "hit": false
+          },
+          {
+            "number": 67,
+            "hit": false
+          },
+          {
+            "number": 85,
+            "hit": false
+          }
+        ],
         "moving_avg": 0.3
       }
     ]
@@ -1306,11 +1306,11 @@
     "avg_hits": "0.39",
     "hit_rate_gte_2": "4.5%",
     "hit_rate_gte_3": "0.3%",
-    "last_200_avg": "0.3600",
+    "last_200_avg": "0.3550",
     "std_hit": "0.5845"
   },
   "method": {
     "intro": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
-    "observed_results": "Su 4202 concorsi simulati: media 0.39 numeri indovinati per sestina."
+    "observed_results": "Su 4203 concorsi simulati: media 0.39 numeri indovinati per sestina."
   }
 }

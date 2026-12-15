@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-13T11:06:41.055727",
+  "generated_at": "2026-12-15T22:35:40.116252",
   "latest_draw": {
-    "seq": 4304,
-    "date": "12/12/2026",
+    "seq": 4305,
+    "date": "14/12/2026",
     "nums": [
-      13,
-      32,
+      7,
+      21,
       42,
-      50,
-      55,
-      79
+      56,
+      60,
+      81
     ]
   },
   "consensus_top": [
     {
-      "number": 3,
-      "support": 11,
+      "number": 28,
+      "support": 10,
       "algorithms": [
         "bayesian-inference",
         "max-entropy",
@@ -24,23 +24,36 @@
         "astro-statistical",
         "freq-delay-blend",
         "neural-stat-fusion",
-        "transformer-attention",
+        "feedforward-feature",
         "distribuzione",
-        "equilibra-lepre",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 56,
+      "support": 10,
+      "algorithms": [
+        "bayesian-inference",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "coppia-correlazione",
+        "distribuzione",
         "freq-classica"
       ]
     },
     {
       "number": 85,
-      "support": 11,
+      "support": 9,
       "algorithms": [
         "bayesian-inference",
-        "markov-chain",
         "max-entropy",
         "monte-carlo",
         "adaptive-ensemble",
         "astro-statistical",
-        "freq-delay-blend",
         "neural-stat-fusion",
         "lstm-sequenziale",
         "transformer-attention",
@@ -48,50 +61,38 @@
       ]
     },
     {
-      "number": 28,
-      "support": 10,
+      "number": 3,
+      "support": 8,
       "algorithms": [
-        "bayesian-inference",
-        "markov-chain",
         "max-entropy",
         "monte-carlo",
         "adaptive-ensemble",
-        "astro-statistical",
         "freq-delay-blend",
         "neural-stat-fusion",
+        "transformer-attention",
         "distribuzione",
         "freq-classica"
       ]
     },
     {
-      "number": 33,
+      "number": 18,
       "support": 5,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "coppia-correlazione"
+      ]
+    },
+    {
+      "number": 86,
+      "support": 4,
       "algorithms": [
         "adaptive-ensemble",
         "feedforward-feature",
-        "distribuzione",
-        "equilibra-gatto",
+        "lstm-sequenziale",
         "equilibra-lepre"
-      ]
-    },
-    {
-      "number": 2,
-      "support": 4,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "coppia-correlazione"
-      ]
-    },
-    {
-      "number": 18,
-      "support": 4,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "coppia-correlazione"
       ]
     }
   ],
@@ -101,35 +102,16 @@
       "title": "LSTM Sequenziale",
       "page": "pages/algoritmi/algs/lstm-sequenziale/",
       "family": "neurali",
-      "ranking": 44.86,
-      "rankingContest": "4304",
+      "ranking": 43.47,
+      "rankingContest": "4305",
       "rankProfile": {
         "edge": -0.0306,
         "edgePercent": -29.14,
         "observedScore": 0.0744,
         "expectedScore": 0.105,
-        "stability": 48.17,
-        "recentForm": 47.61,
+        "stability": 48.18,
+        "recentForm": 43.64,
         "sampleConfidence": 98.45,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "freq-classica",
-      "title": "Frequenza Classica",
-      "page": "pages/algoritmi/algs/freq-classica/",
-      "family": "statistici",
-      "ranking": 43.15,
-      "rankingContest": "4304",
-      "rankProfile": {
-        "edge": -0.0396,
-        "edgePercent": -37.71,
-        "observedScore": 0.0654,
-        "expectedScore": 0.105,
-        "stability": 51.74,
-        "recentForm": 39.68,
-        "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -139,52 +121,33 @@
       "title": "Transformer Attention",
       "page": "pages/algoritmi/algs/transformer-attention/",
       "family": "neurali",
-      "ranking": 43.08,
-      "rankingContest": "4304",
+      "ranking": 41.69,
+      "rankingContest": "4305",
       "rankProfile": {
         "edge": -0.0399,
         "edgePercent": -38.0,
         "observedScore": 0.0651,
         "expectedScore": 0.105,
         "stability": 51.54,
-        "recentForm": 39.68,
+        "recentForm": 35.71,
         "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
       }
     },
     {
-      "id": "astro-statistical",
-      "title": "Astro Statistical",
-      "page": "pages/algoritmi/algs/astro-statistical/",
-      "family": "ibridi",
-      "ranking": 41.64,
-      "rankingContest": "4304",
-      "rankProfile": {
-        "edge": -0.0379,
-        "edgePercent": -36.1,
-        "observedScore": 0.0671,
-        "expectedScore": 0.105,
-        "stability": 51.31,
-        "recentForm": 35.71,
-        "sampleConfidence": 98.46,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "equilibra-lepre",
-      "title": "Equilibra Lepre",
-      "page": "pages/algoritmi/algs/equilibra-lepre/",
+      "id": "equilibra-elefante",
+      "title": "Equilibra Elefante",
+      "page": "pages/algoritmi/algs/equilibra-elefante/",
       "family": "statistici",
-      "ranking": 41.28,
-      "rankingContest": "4304",
+      "ranking": 41.14,
+      "rankingContest": "4305",
       "rankProfile": {
-        "edge": -0.039,
-        "edgePercent": -37.14,
-        "observedScore": 0.066,
+        "edge": -0.0391,
+        "edgePercent": -37.24,
+        "observedScore": 0.0659,
         "expectedScore": 0.105,
-        "stability": 50.34,
+        "stability": 49.95,
         "recentForm": 35.71,
         "sampleConfidence": 98.46,
         "risk": "medio",
@@ -196,16 +159,54 @@
       "title": "Autoencoder Anomaly",
       "page": "pages/algoritmi/algs/autoencoder-anomaly/",
       "family": "neurali",
-      "ranking": 41.06,
-      "rankingContest": "4304",
+      "ranking": 41.07,
+      "rankingContest": "4305",
       "rankProfile": {
         "edge": -0.0357,
         "edgePercent": -34.0,
         "observedScore": 0.0693,
         "expectedScore": 0.105,
-        "stability": 49.53,
+        "stability": 49.54,
         "recentForm": 35.71,
         "sampleConfidence": 98.44,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "coppia-correlazione",
+      "title": "Coppia Correlazione",
+      "page": "pages/algoritmi/algs/coppia-correlazione/",
+      "family": "statistici",
+      "ranking": 40.42,
+      "rankingContest": "4305",
+      "rankProfile": {
+        "edge": -0.0398,
+        "edgePercent": -37.9,
+        "observedScore": 0.0652,
+        "expectedScore": 0.105,
+        "stability": 51.89,
+        "recentForm": 31.74,
+        "sampleConfidence": 98.46,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "freq-classica",
+      "title": "Frequenza Classica",
+      "page": "pages/algoritmi/algs/freq-classica/",
+      "family": "statistici",
+      "ranking": 40.38,
+      "rankingContest": "4305",
+      "rankProfile": {
+        "edge": -0.0396,
+        "edgePercent": -37.71,
+        "observedScore": 0.0654,
+        "expectedScore": 0.105,
+        "stability": 51.75,
+        "recentForm": 31.74,
+        "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -218,9 +219,9 @@
     "5": 0,
     "6": 0
   },
-  "avg_hits_last_contest": 0.45,
-  "avg_hits_last_contest_text": "0,45",
-  "avg_hits_last_contest_ring": 7.5,
+  "avg_hits_last_contest": 0.25,
+  "avg_hits_last_contest_text": "0,25",
+  "avg_hits_last_contest_ring": 4.2,
   "coverage_last_contest": 20,
   "best_hits_last_contest": 2
 }
