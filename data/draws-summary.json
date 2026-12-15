@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-15 22:35:52",
-  "archive_count": 4305,
+  "generated_at": "2026-12-15 22:55:35",
+  "archive_count": 4306,
   "latest": {
-    "seq": 4305,
-    "date": "14/12/2026",
+    "seq": 4306,
+    "date": "15/12/2026",
     "nums": [
-      7,
-      21,
-      42,
-      56,
-      60,
-      81
+      1,
+      11,
+      27,
+      39,
+      71,
+      80
     ]
   },
   "critical_delay": {
     "number": 9,
-    "draws": 69
+    "draws": 70
   },
   "hot_recent": {
     "window": 90,

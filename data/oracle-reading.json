@@ -1,25 +1,25 @@
 {
-  "edition_id": "OR-2026-12-15-2235",
-  "published_at": "2026-12-15T22:35:39.889055",
+  "edition_id": "OR-2026-12-15-2255",
+  "published_at": "2026-12-15T22:55:27.782344",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4306,
+    "next_seq": 4307,
     "next_date": "17/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo si piega in un cerchio sottile, e i numeri danzano tra luce e ombra. Un equilibrio si forma tra i vecchi e i nuovi, tra il caldo e il freddo. Ascolta il respiro della sorte, e cerca il punto dove si incrocia il passato e il futuro. La verità è nel movimento, non nella quiete.",
+  "oracle_speech": "Il tempo sussurra di una sinfonia interrotta, ma i numeri danzano in una luce che non si spegne. Tra il freddo e il caldo, si scorgono tracce di una volontà che si fa strada. Ascolta il silenzio tra le linee, dove il destino si annida. Non è il passato che si ripete, ma il futuro che si prepara. La verità è lì, nascosta nel riflesso.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "9c081c735bb119a63f1eac6fa783bd88df689fd92496240bb08e14c99889a1f7",
+  "sigillo_sha256": "1e9a6d6353f950cd61c389154e4ac8ada681aca234186e083d8c2f07f42e1598",
   "clues": [
-    "Quattro numeri sono nella parte alta del tabellone (da 46 a 90), due in quella bassa (da 1 a 45).",
-    "Ci sono quattro numeri pari e due dispari.",
-    "Toccano cinque decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 330 e 360.",
+    "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
+    "Ci sono tre numeri pari e tre dispari.",
+    "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
+    "La somma dei sei numeri è compresa tra 240 e 270.",
     "Nessuno dei sei è uscito nell'ultima estrazione.",
     "Il più in ritardo manca da almeno 20 concorsi."
   ],
   "previous_result": {
-    "concorso": 4305,
+    "concorso": 4306,
     "hit_count": 0,
     "hit_numbers": []
   }
