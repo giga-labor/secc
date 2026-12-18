@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:55:40",
+  "generated_at": "2026-12-19T00:07:40",
   "count": 20,
   "rows": [
     {
@@ -10,64 +10,64 @@
       "href": "/pages/algoritmi/algs/lstm-sequenziale/",
       "image": "/pages/algoritmi/algs/lstm-sequenziale/img.webp",
       "copy": "Rete ricorrente LSTM addestrata su sequenze di estrazioni — predice probabilità per ogni numero",
-      "value_text": "44,9%",
-      "bar": 44.86,
+      "value_text": "43,5%",
+      "bar": 43.47,
       "trend": {
-        "score_text": "+3,2%",
-        "score_tone": "is-up",
+        "score_text": "-3,1%",
+        "score_tone": "is-down",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "02.",
-      "id": "transformer-attention",
-      "title": "Transformer Attention",
-      "family": "neurale",
-      "href": "/pages/algoritmi/algs/transformer-attention/",
-      "image": "/pages/algoritmi/algs/transformer-attention/img.webp",
-      "copy": "Self-attention su finestra recente — pesa le estrazioni passate in modo differenziale",
-      "value_text": "41,7%",
-      "bar": 41.69,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
-      }
-    },
-    {
-      "rank_text": "03.",
       "id": "astro-statistical",
       "title": "Astro Statistical",
       "family": "ibrido",
       "href": "/pages/algoritmi/algs/astro-statistical/",
       "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
       "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
-      "value_text": "41,6%",
-      "bar": 41.64,
+      "value_text": "43%",
+      "bar": 43.03,
       "trend": {
-        "score_text": "+3,4%",
+        "score_text": "+3,3%",
         "score_tone": "is-up",
-        "position_text": "+4 posti",
+        "position_text": "+1 posto",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "04.",
+      "rank_text": "03.",
       "id": "equilibra-elefante",
       "title": "Equilibra Elefante",
       "family": "statistica",
       "href": "/pages/algoritmi/algs/equilibra-elefante/",
       "image": "/pages/algoritmi/algs/equilibra-elefante/img.webp",
       "copy": "EQUILIBRA, ramo memoria lunga: graduatoria per spinta (frequenza storica+ultime 48 vs teorica 1/15), posizioni-obiettivo mu come media cumulativa di tutte le estrazioni osservate.",
-      "value_text": "41,2%",
-      "bar": 41.15,
+      "value_text": "42,5%",
+      "bar": 42.54,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+3,4%",
+        "score_tone": "is-up",
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "04.",
+      "id": "autoencoder-anomaly",
+      "title": "Autoencoder Anomaly",
+      "family": "neurale",
+      "href": "/pages/algoritmi/algs/autoencoder-anomaly/",
+      "image": "/pages/algoritmi/algs/autoencoder-anomaly/img.webp",
+      "copy": "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo",
+      "value_text": "41,1%",
+      "bar": 41.07,
+      "trend": {
+        "score_text": "+3,5%",
+        "score_tone": "is-up",
+        "position_text": "+4 posti",
+        "position_tone": "is-up"
       }
     },
     {
@@ -96,7 +96,7 @@
       "image": "/pages/algoritmi/algs/freq-classica/img.webp",
       "copy": "Hot numbers su finestre mobili 30/90/180/full con pesi decrescenti",
       "value_text": "40,4%",
-      "bar": 40.38,
+      "bar": 40.37,
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
@@ -106,6 +106,23 @@
     },
     {
       "rank_text": "07.",
+      "id": "transformer-attention",
+      "title": "Transformer Attention",
+      "family": "neurale",
+      "href": "/pages/algoritmi/algs/transformer-attention/",
+      "image": "/pages/algoritmi/algs/transformer-attention/img.webp",
+      "copy": "Self-attention su finestra recente — pesa le estrazioni passate in modo differenziale",
+      "value_text": "40,3%",
+      "bar": 40.3,
+      "trend": {
+        "score_text": "-3,3%",
+        "score_tone": "is-down",
+        "position_text": "-5 posti",
+        "position_tone": "is-down"
+      }
+    },
+    {
+      "rank_text": "08.",
       "id": "equilibra-lepre",
       "title": "Equilibra Lepre",
       "family": "statistica",
@@ -113,50 +130,16 @@
       "image": "/pages/algoritmi/algs/equilibra-lepre/img.webp",
       "copy": "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso).",
       "value_text": "39,9%",
-      "bar": 39.89,
+      "bar": 39.9,
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "08.",
-      "id": "autoencoder-anomaly",
-      "title": "Autoencoder Anomaly",
-      "family": "neurale",
-      "href": "/pages/algoritmi/algs/autoencoder-anomaly/",
-      "image": "/pages/algoritmi/algs/autoencoder-anomaly/img.webp",
-      "copy": "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo",
-      "value_text": "39,7%",
-      "bar": 39.68,
-      "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-4 posti",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
     {
       "rank_text": "09.",
-      "id": "max-entropy",
-      "title": "Massima Entropia",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/max-entropy/",
-      "image": "/pages/algoritmi/algs/max-entropy/img.webp",
-      "copy": "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias",
-      "value_text": "39,2%",
-      "bar": 39.22,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
-      }
-    },
-    {
-      "rank_text": "10.",
       "id": "adaptive-ensemble",
       "title": "Adaptive Ensemble",
       "family": "ibrido",
@@ -164,7 +147,7 @@
       "image": "/pages/algoritmi/algs/adaptive-ensemble/img.webp",
       "copy": "Meta-algoritmo: combina tutti gli algoritmi attivi pesati per ranking corrente — gira per ultimo",
       "value_text": "37,9%",
-      "bar": 37.89,
+      "bar": 37.9,
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
@@ -173,19 +156,36 @@
       }
     },
     {
+      "rank_text": "10.",
+      "id": "max-entropy",
+      "title": "Massima Entropia",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/max-entropy/",
+      "image": "/pages/algoritmi/algs/max-entropy/img.webp",
+      "copy": "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias",
+      "value_text": "37,8%",
+      "bar": 37.84,
+      "trend": {
+        "score_text": "-3,5%",
+        "score_tone": "is-down",
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
+      }
+    },
+    {
       "rank_text": "11.",
-      "id": "neural-stat-fusion",
-      "title": "Neural Stat Fusion",
-      "family": "ibrido",
-      "href": "/pages/algoritmi/algs/neural-stat-fusion/",
-      "image": "/pages/algoritmi/algs/neural-stat-fusion/img.webp",
-      "copy": "Late fusion LSTM + frequenza classica con pesi adattativi da ranking recente",
+      "id": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "family": "statistica",
+      "href": "/pages/algoritmi/algs/equilibra-gatto/",
+      "image": "/pages/algoritmi/algs/equilibra-gatto/img.webp",
+      "copy": "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale).",
       "value_text": "37,3%",
       "bar": 37.34,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+1 posto",
+        "score_text": "+3,9%",
+        "score_tone": "is-up",
+        "position_text": "+7 posti",
         "position_tone": "is-up"
       }
     },
@@ -202,12 +202,29 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
+      }
+    },
+    {
+      "rank_text": "13.",
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "href": "/pages/algoritmi/algs/oracle/",
+      "image": "/pages/algoritmi/algs/oracle/img.webp",
+      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
+      "value_text": "36,9%",
+      "bar": 36.91,
+      "trend": {
+        "score_text": "+0,2%",
+        "score_tone": "is-up",
         "position_text": "+1 posto",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "13.",
+      "rank_text": "14.",
       "id": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistica",
@@ -217,27 +234,10 @@
       "value_text": "36,9%",
       "bar": 36.88,
       "trend": {
-        "score_text": "-3,6%",
-        "score_tone": "is-down",
-        "position_text": "-3 posti",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "14.",
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "href": "/pages/algoritmi/algs/oracle/",
-      "image": "/pages/algoritmi/algs/oracle/img.webp",
-      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-      "value_text": "36,8%",
-      "bar": 36.83,
-      "trend": {
-        "score_text": "+0,2%",
-        "score_tone": "is-up",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
       }
     },
     {
@@ -293,19 +293,19 @@
     },
     {
       "rank_text": "18.",
-      "id": "equilibra-gatto",
-      "title": "Equilibra Gatto",
-      "family": "statistica",
-      "href": "/pages/algoritmi/algs/equilibra-gatto/",
-      "image": "/pages/algoritmi/algs/equilibra-gatto/img.webp",
-      "copy": "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale).",
+      "id": "neural-stat-fusion",
+      "title": "Neural Stat Fusion",
+      "family": "ibrido",
+      "href": "/pages/algoritmi/algs/neural-stat-fusion/",
+      "image": "/pages/algoritmi/algs/neural-stat-fusion/img.webp",
+      "copy": "Late fusion LSTM + frequenza classica con pesi adattativi da ranking recente",
       "value_text": "36%",
       "bar": 35.95,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "-3,7%",
+        "score_tone": "is-down",
+        "position_text": "-7 posti",
+        "position_tone": "is-down"
       }
     },
     {

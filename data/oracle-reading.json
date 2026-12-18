@@ -1,25 +1,25 @@
 {
-  "edition_id": "OR-2026-12-15-2255",
-  "published_at": "2026-12-15T22:55:27.782344",
+  "edition_id": "OR-2026-12-19-0007",
+  "published_at": "2026-12-19T00:07:27.717564",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4307,
-    "next_date": "17/12/2026"
+    "next_seq": 4308,
+    "next_date": "19/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo sussurra di una sinfonia interrotta, ma i numeri danzano in una luce che non si spegne. Tra il freddo e il caldo, si scorgono tracce di una volontà che si fa strada. Ascolta il silenzio tra le linee, dove il destino si annida. Non è il passato che si ripete, ma il futuro che si prepara. La verità è lì, nascosta nel riflesso.",
+  "oracle_speech": "Il tempo si piega su se stesso, rivelando un equilibrio tra luce e ombra. Tra le zone alte e quelle basse, un filo sottile lega i numeri che tornano e quelli che aspettano. Sento un movimento nel vento, un'eco di passati che si risveglia. Il futuro non è un punto, ma un'onda che si propaga. Ascolta il silenzio tra i numeri, e troverai la verità.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "1e9a6d6353f950cd61c389154e4ac8ada681aca234186e083d8c2f07f42e1598",
+  "sigillo_sha256": "ade83a51ddf9a7755222b4df2b9403bdc185b5098c56afa6110d615b69aefee2",
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
-    "Ci sono tre numeri pari e tre dispari.",
+    "Ci sono due numeri pari e quattro dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 240 e 270.",
-    "Nessuno dei sei è uscito nell'ultima estrazione.",
-    "Il più in ritardo manca da almeno 20 concorsi."
+    "La somma dei sei numeri è compresa tra 270 e 300.",
+    "Uno dei sei è uscito nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 10 concorsi."
   ],
   "previous_result": {
-    "concorso": 4306,
+    "concorso": 4307,
     "hit_count": 0,
     "hit_numbers": []
   }
