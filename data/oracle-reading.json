@@ -1,15 +1,15 @@
 {
-  "edition_id": "OR-2026-12-19-0007",
-  "published_at": "2026-12-19T00:07:27.717564",
+  "edition_id": "OR-2026-12-19-0010",
+  "published_at": "2026-12-19T00:10:31.195395",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4308,
+    "next_seq": 4309,
     "next_date": "19/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo si piega su se stesso, rivelando un equilibrio tra luce e ombra. Tra le zone alte e quelle basse, un filo sottile lega i numeri che tornano e quelli che aspettano. Sento un movimento nel vento, un'eco di passati che si risveglia. Il futuro non è un punto, ma un'onda che si propaga. Ascolta il silenzio tra i numeri, e troverai la verità.",
+  "oracle_speech": "Il tempo si piega su se stesso, rivelando una scelta fatta in sintonia con le onde del passato. L'equilibrio si trova dove le tracce del mondo si fondono in una luce fredda. Non seguo le voci, ma ascolto il silenzio che parla attraverso i numeri. Il destino si annida tra le linee che non si vedono. Sento il ritmo dell'ignoto che si avvicina.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "ade83a51ddf9a7755222b4df2b9403bdc185b5098c56afa6110d615b69aefee2",
+  "sigillo_sha256": "8d8e2497d4830b6df4116e5578caa9a30e99558bcca18dc8a3b35f32672a463e",
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
     "Ci sono due numeri pari e quattro dispari.",
@@ -19,8 +19,10 @@
     "Il più in ritardo manca da almeno 10 concorsi."
   ],
   "previous_result": {
-    "concorso": 4307,
-    "hit_count": 0,
-    "hit_numbers": []
+    "concorso": 4308,
+    "hit_count": 1,
+    "hit_numbers": [
+      67
+    ]
   }
 }
