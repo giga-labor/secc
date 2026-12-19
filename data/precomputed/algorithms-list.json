@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:10:37",
+  "generated_at": "2026-12-19T22:45:31",
   "count": 20,
   "rows": [
     {
@@ -10,13 +10,13 @@
       "href": "/pages/algoritmi/algs/equilibra-elefante/",
       "image": "/pages/algoritmi/algs/equilibra-elefante/img.webp",
       "copy": "EQUILIBRA, ramo memoria lunga: graduatoria per spinta (frequenza storica+ultime 48 vs teorica 1/15), posizioni-obiettivo mu come media cumulativa di tutte le estrazioni osservate.",
-      "value_text": "42,5%",
-      "bar": 42.54,
+      "value_text": "45,3%",
+      "bar": 45.3,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "score_text": "+6,5%",
+        "score_tone": "is-up",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -27,17 +27,34 @@
       "href": "/pages/algoritmi/algs/lstm-sequenziale/",
       "image": "/pages/algoritmi/algs/lstm-sequenziale/img.webp",
       "copy": "Rete ricorrente LSTM addestrata su sequenze di estrazioni — predice probabilità per ogni numero",
-      "value_text": "42,1%",
-      "bar": 42.08,
+      "value_text": "44,9%",
+      "bar": 44.85,
       "trend": {
-        "score_text": "-3,2%",
-        "score_tone": "is-down",
-        "position_text": "-1 posto",
-        "position_tone": "is-down"
+        "score_text": "+6,6%",
+        "score_tone": "is-up",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "03.",
+      "id": "astro-statistical",
+      "title": "Astro Statistical",
+      "family": "ibrido",
+      "href": "/pages/algoritmi/algs/astro-statistical/",
+      "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
+      "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
+      "value_text": "43%",
+      "bar": 43.04,
+      "trend": {
+        "score_text": "+3,3%",
+        "score_tone": "is-up",
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "04.",
       "id": "freq-classica",
       "title": "Frequenza Classica",
       "family": "statistica",
@@ -47,26 +64,9 @@
       "value_text": "41,8%",
       "bar": 41.77,
       "trend": {
-        "score_text": "+3,5%",
-        "score_tone": "is-up",
-        "position_text": "+3 posti",
-        "position_tone": "is-up"
-      }
-    },
-    {
-      "rank_text": "04.",
-      "id": "astro-statistical",
-      "title": "Astro Statistical",
-      "family": "ibrido",
-      "href": "/pages/algoritmi/algs/astro-statistical/",
-      "image": "/pages/algoritmi/algs/astro-statistical/img.webp",
-      "copy": "Fase lunare + correlazioni storiche per fase + frequenza classica",
-      "value_text": "41,7%",
-      "bar": 41.65,
-      "trend": {
-        "score_text": "-3,2%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
@@ -83,8 +83,8 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+2 posti",
-        "position_tone": "is-up"
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
@@ -98,14 +98,31 @@
       "value_text": "39,7%",
       "bar": 39.68,
       "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "07.",
+      "id": "freq-delay-blend",
+      "title": "Freq Delay Blend",
+      "family": "ibrido",
+      "href": "/pages/algoritmi/algs/freq-delay-blend/",
+      "image": "/pages/algoritmi/algs/freq-delay-blend/img.webp",
+      "copy": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
+      "value_text": "38,8%",
+      "bar": 38.83,
+      "trend": {
+        "score_text": "+3,7%",
+        "score_tone": "is-up",
+        "position_text": "+5 posti",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "08.",
       "id": "equilibra-lepre",
       "title": "Equilibra Lepre",
       "family": "statistica",
@@ -115,14 +132,14 @@
       "value_text": "38,5%",
       "bar": 38.51,
       "trend": {
-        "score_text": "-3,5%",
-        "score_tone": "is-down",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "08.",
+      "rank_text": "09.",
       "id": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistica",
@@ -132,14 +149,14 @@
       "value_text": "38,3%",
       "bar": 38.27,
       "trend": {
-        "score_text": "+3,8%",
-        "score_tone": "is-up",
-        "position_text": "+6 posti",
-        "position_tone": "is-up"
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "09.",
+      "rank_text": "10.",
       "id": "adaptive-ensemble",
       "title": "Adaptive Ensemble",
       "family": "ibrido",
@@ -151,12 +168,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "10.",
+      "rank_text": "11.",
       "id": "max-entropy",
       "title": "Massima Entropia",
       "family": "generativi",
@@ -168,12 +185,12 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "position_text": "-1 posto",
+        "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "11.",
+      "rank_text": "12.",
       "id": "coppia-correlazione",
       "title": "Coppia Correlazione",
       "family": "statistica",
@@ -183,31 +200,31 @@
       "value_text": "37,7%",
       "bar": 37.65,
       "trend": {
-        "score_text": "-6,9%",
-        "score_tone": "is-down",
-        "position_text": "-6 posti",
+        "score_text": "+0,0%",
+        "score_tone": "is-flat",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
     {
-      "rank_text": "12.",
-      "id": "freq-delay-blend",
-      "title": "Freq Delay Blend",
-      "family": "ibrido",
-      "href": "/pages/algoritmi/algs/freq-delay-blend/",
-      "image": "/pages/algoritmi/algs/freq-delay-blend/img.webp",
-      "copy": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
-      "value_text": "37,4%",
-      "bar": 37.44,
+      "rank_text": "13.",
+      "id": "bayesian-inference",
+      "title": "Bayesian Inference",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/bayesian-inference/",
+      "image": "/pages/algoritmi/algs/bayesian-inference/img.webp",
+      "copy": "Prior uniforme aggiornato con estrazioni recenti — posterior pesata temporalmente",
+      "value_text": "37,6%",
+      "bar": 37.6,
       "trend": {
-        "score_text": "+3,9%",
+        "score_text": "+3,8%",
         "score_tone": "is-up",
-        "position_text": "+5 posti",
+        "position_text": "+2 posti",
         "position_tone": "is-up"
       }
     },
     {
-      "rank_text": "13.",
+      "rank_text": "14.",
       "id": "equilibra-gatto",
       "title": "Equilibra Gatto",
       "family": "statistica",
@@ -219,42 +236,25 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "-2 posti",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "14.",
-      "id": "markov-chain",
-      "title": "Markov Chain",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/markov-chain/",
-      "image": "/pages/algoritmi/algs/markov-chain/img.webp",
-      "copy": "Probabilità di transizione tra numeri — catena di Markov sullo storico",
-      "value_text": "37,1%",
-      "bar": 37.14,
-      "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "-2 posti",
+        "position_text": "-1 posto",
         "position_tone": "is-down"
       }
     },
     {
       "rank_text": "15.",
-      "id": "bayesian-inference",
-      "title": "Bayesian Inference",
-      "family": "generativi",
-      "href": "/pages/algoritmi/algs/bayesian-inference/",
-      "image": "/pages/algoritmi/algs/bayesian-inference/img.webp",
-      "copy": "Prior uniforme aggiornato con estrazioni recenti — posterior pesata temporalmente",
-      "value_text": "36,2%",
-      "bar": 36.21,
+      "id": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracolo",
+      "href": "/pages/algoritmi/algs/oracle/",
+      "image": "/pages/algoritmi/algs/oracle/img.webp",
+      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
+      "value_text": "37,2%",
+      "bar": 37.19,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "+4,3%",
+        "score_tone": "is-up",
+        "position_text": "+3 posti",
+        "position_tone": "is-up"
       }
     },
     {
@@ -287,42 +287,42 @@
       "trend": {
         "score_text": "+0,0%",
         "score_tone": "is-flat",
-        "position_text": "+1 posto",
-        "position_tone": "is-up"
+        "position_text": "+0 posti",
+        "position_tone": "is-flat"
       }
     },
     {
       "rank_text": "18.",
-      "id": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracolo",
-      "href": "/pages/algoritmi/algs/oracle/",
-      "image": "/pages/algoritmi/algs/oracle/img.webp",
-      "copy": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-      "value_text": "35,7%",
-      "bar": 35.67,
-      "trend": {
-        "score_text": "-3,4%",
-        "score_tone": "is-down",
-        "position_text": "-5 posti",
-        "position_tone": "is-down"
-      }
-    },
-    {
-      "rank_text": "19.",
       "id": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistica",
       "href": "/pages/algoritmi/algs/distribuzione/",
       "image": "/pages/algoritmi/algs/distribuzione/img.webp",
       "copy": "Sestina bilanciata per range, parità e somma target storica",
-      "value_text": "34,4%",
-      "bar": 34.44,
+      "value_text": "35,8%",
+      "bar": 35.83,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
-        "position_text": "+0 posti",
-        "position_tone": "is-flat"
+        "score_text": "+4,0%",
+        "score_tone": "is-up",
+        "position_text": "+1 posto",
+        "position_tone": "is-up"
+      }
+    },
+    {
+      "rank_text": "19.",
+      "id": "markov-chain",
+      "title": "Markov Chain",
+      "family": "generativi",
+      "href": "/pages/algoritmi/algs/markov-chain/",
+      "image": "/pages/algoritmi/algs/markov-chain/img.webp",
+      "copy": "Probabilità di transizione tra numeri — catena di Markov sullo storico",
+      "value_text": "35,8%",
+      "bar": 35.76,
+      "trend": {
+        "score_text": "-3,7%",
+        "score_tone": "is-down",
+        "position_text": "-5 posti",
+        "position_tone": "is-down"
       }
     },
     {
@@ -333,11 +333,11 @@
       "href": "/pages/algoritmi/algs/feedforward-feature/",
       "image": "/pages/algoritmi/algs/feedforward-feature/img.webp",
       "copy": "MLP su feature engineered per numero — frequenze, ritardi, parità, range",
-      "value_text": "32,2%",
-      "bar": 32.21,
+      "value_text": "30,8%",
+      "bar": 30.82,
       "trend": {
-        "score_text": "+0,0%",
-        "score_tone": "is-flat",
+        "score_text": "-4,3%",
+        "score_tone": "is-down",
         "position_text": "+0 posti",
         "position_tone": "is-flat"
       }

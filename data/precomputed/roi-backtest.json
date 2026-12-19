@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T00:10:33.936816",
+  "generated_at": "2026-12-19T22:45:24.583164",
   "period_days": 365,
   "contests_covered": 195,
-  "total_cost_eur": 3771.0,
-  "total_estimated_prize_eur": 1455.0,
-  "roi_pct": -61.42,
+  "total_cost_eur": 3772.0,
+  "total_estimated_prize_eur": 1465.0,
+  "roi_pct": -61.16,
   "category_counts": {
-    "2": 176,
+    "2": 178,
     "3": 11,
     "4": 1,
     "5": 0,
@@ -15,13 +15,6 @@
   "jackpot_events": [],
   "prize_table_note": "Premi stimati a tabella fissa: 2 punti 5 euro, 3 punti 25 euro, 4 punti 300 euro, 5 punti 30.000 euro. I 6 punti (jackpot) sono esclusi dal vinto stimato perché troppo variabili.",
   "rows": [
-    {
-      "seq": 4112,
-      "date": "18/12/2025",
-      "avg_hits": 0.47,
-      "cost": 19.0,
-      "estimated_prize": 0.0
-    },
     {
       "seq": 4113,
       "date": "19/12/2025",
@@ -1379,173 +1372,180 @@
       "avg_hits": 0.3,
       "cost": 20.0,
       "estimated_prize": 0.0
+    },
+    {
+      "seq": 4309,
+      "date": "19/12/2026",
+      "avg_hits": 0.5,
+      "cost": 20.0,
+      "estimated_prize": 10.0
     }
   ],
   "summary": {
-    "total_spent": 80247.0,
-    "total_won": 95895.0,
-    "roi_pct": 19.5
+    "total_spent": 80267.0,
+    "total_won": 95905.0,
+    "roi_pct": 19.48
   },
   "algorithms": [
     {
       "id": "equilibra-lepre",
       "name": "Equilibra Lepre",
-      "contests": 4246,
-      "spent": 4246.0,
+      "contests": 4247,
+      "spent": 4247.0,
       "won": 31300.0,
-      "roi_pct": 637.16
+      "roi_pct": 636.99
     },
     {
       "id": "equilibra-gatto",
       "name": "Equilibra Gatto",
-      "contests": 4246,
-      "spent": 4246.0,
+      "contests": 4247,
+      "spent": 4247.0,
       "won": 31190.0,
-      "roi_pct": 634.57
+      "roi_pct": 634.4
     },
     {
       "id": "feedforward-feature",
       "name": "Feedforward Feature",
-      "contests": 4106,
-      "spent": 4106.0,
+      "contests": 4107,
+      "spent": 4107.0,
       "won": 9780.0,
-      "roi_pct": 138.19
+      "roi_pct": 138.13
     },
     {
       "id": "lstm-sequenziale",
       "name": "LSTM Sequenziale",
-      "contests": 4144,
-      "spent": 4144.0,
-      "won": 2935.0,
-      "roi_pct": -29.17
+      "contests": 4145,
+      "spent": 4145.0,
+      "won": 2940.0,
+      "roi_pct": -29.07
     },
     {
       "id": "distribuzione",
       "name": "Distribuzione Bilanciata",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1845.0,
-      "roi_pct": -56.65
+      "roi_pct": -56.66
     },
     {
       "id": "ritardo-massimo",
       "name": "Ritardo Massimo",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1750.0,
-      "roi_pct": -58.88
+      "roi_pct": -58.89
     },
     {
       "id": "equilibra-elefante",
       "name": "Equilibra Elefante",
-      "contests": 4246,
-      "spent": 4246.0,
-      "won": 1720.0,
-      "roi_pct": -59.49
+      "contests": 4247,
+      "spent": 4247.0,
+      "won": 1725.0,
+      "roi_pct": -59.38
     },
     {
       "id": "markov-chain",
       "name": "Markov Chain",
-      "contests": 4206,
-      "spent": 4206.0,
+      "contests": 4207,
+      "spent": 4207.0,
       "won": 1660.0,
-      "roi_pct": -60.53
+      "roi_pct": -60.54
     },
     {
       "id": "adaptive-ensemble",
       "name": "Adaptive Ensemble",
-      "contests": 4276,
-      "spent": 4276.0,
+      "contests": 4277,
+      "spent": 4277.0,
       "won": 1645.0,
-      "roi_pct": -61.53
+      "roi_pct": -61.54
     },
     {
       "id": "autoencoder-anomaly",
       "name": "Autoencoder Anomaly",
-      "contests": 4106,
-      "spent": 4106.0,
+      "contests": 4107,
+      "spent": 4107.0,
       "won": 1410.0,
-      "roi_pct": -65.66
+      "roi_pct": -65.67
     },
     {
       "id": "monte-carlo",
       "name": "Monte Carlo",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1430.0,
-      "roi_pct": -66.4
+      "roi_pct": -66.41
     },
     {
       "id": "astro-statistical",
       "name": "Astro Statistical",
-      "contests": 4206,
-      "spent": 4206.0,
+      "contests": 4207,
+      "spent": 4207.0,
       "won": 1220.0,
-      "roi_pct": -70.99
+      "roi_pct": -71.0
     },
     {
       "id": "freq-delay-blend",
       "name": "Freq-Delay Blend",
-      "contests": 4206,
-      "spent": 4206.0,
+      "contests": 4207,
+      "spent": 4207.0,
       "won": 1215.0,
-      "roi_pct": -71.11
-    },
-    {
-      "id": "oracle",
-      "name": "L'Oracolo",
-      "contests": 35,
-      "spent": 35.0,
-      "won": 10.0,
-      "roi_pct": -71.43
+      "roi_pct": -71.12
     },
     {
       "id": "neural-stat-fusion",
       "name": "Neural-Stat Fusion",
-      "contests": 4206,
-      "spent": 4206.0,
+      "contests": 4207,
+      "spent": 4207.0,
       "won": 1185.0,
       "roi_pct": -71.83
     },
     {
       "id": "transformer-attention",
       "name": "Transformer Attention",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1185.0,
       "roi_pct": -72.16
     },
     {
+      "id": "oracle",
+      "name": "L'Oracolo",
+      "contests": 36,
+      "spent": 36.0,
+      "won": 10.0,
+      "roi_pct": -72.22
+    },
+    {
       "id": "bayesian-inference",
       "name": "Bayesian Inference",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1135.0,
-      "roi_pct": -73.33
+      "roi_pct": -73.34
     },
     {
       "id": "freq-classica",
       "name": "Frequenza Classica",
-      "contests": 4276,
-      "spent": 4276.0,
+      "contests": 4277,
+      "spent": 4277.0,
       "won": 1135.0,
       "roi_pct": -73.46
     },
     {
       "id": "coppia-correlazione",
       "name": "Coppia Correlazione",
-      "contests": 4206,
-      "spent": 4206.0,
+      "contests": 4207,
+      "spent": 4207.0,
       "won": 1110.0,
-      "roi_pct": -73.61
+      "roi_pct": -73.62
     },
     {
       "id": "max-entropy",
       "name": "Massima Entropia",
-      "contests": 4256,
-      "spent": 4256.0,
+      "contests": 4257,
+      "spent": 4257.0,
       "won": 1035.0,
-      "roi_pct": -75.68
+      "roi_pct": -75.69
     }
   ]
 }

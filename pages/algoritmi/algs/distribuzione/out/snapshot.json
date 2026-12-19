@@ -7,32 +7,32 @@
     63,
     76
   ],
-  "generated_at": "2026-12-19T00:07:47.800491",
-  "contest_ref": 4308,
+  "generated_at": "2026-12-19T22:44:57.029167",
+  "contest_ref": 4309,
   "metrics": {
     "observed_score": 0.0677,
     "expected_score": 0.105,
     "edge": -0.0373,
     "edge_pct": -35.52,
     "stability": 50.52,
-    "recent_form": 15.87,
+    "recent_form": 19.84,
     "sample_confidence": 98.47,
     "confidence": 0.0677,
     "risk": "medio",
-    "total_contests": 4256,
+    "total_contests": 4257,
     "hit_distribution": {
       "0": 2746,
-      "1": 1307,
+      "1": 1308,
       "2": 189,
       "3": 12,
       "4": 2,
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4256,
+    "draws_covered": 4257,
     "avg_hits": 0.41,
     "hit_rate_gte_2": 4.8,
     "best_streak": 7
   },
-  "last_seq": 4308
+  "last_seq": 4309
 }

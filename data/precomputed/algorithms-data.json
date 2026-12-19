@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-19T00:10:31",
+  "generated_at": "2026-12-19T22:45:20",
   "count": 20,
   "algorithms": [
     {
       "slug": "equilibra-elefante",
       "title": "Equilibra Elefante",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
-        18,
-        22,
-        37,
-        63,
-        71,
-        74
+        14,
+        20,
+        39,
+        43,
+        49,
+        68
       ],
       "metrics": {
         "best_streak": 7
@@ -24,26 +24,26 @@
         "EQUILIBRA, ramo memoria lunga: graduatoria per spinta (frequenza storica+ultime 48 vs teorica 1/15), posizioni-obiettivo mu come media cumulativa di tutte le estrazioni osservate."
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
-          26,
-          43,
-          52,
-          54,
-          65,
-          73
+          18,
+          22,
+          37,
+          63,
+          71,
+          74
         ],
-        "hits": 0
+        "hits": 2
       }
     },
     {
       "slug": "lstm-sequenziale",
       "title": "LSTM Sequenziale",
       "family": "neurali",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         41,
         63,
@@ -59,30 +59,65 @@
         "Rete ricorrente LSTM addestrata su sequenze di estrazioni — predice probabilità per ogni numero"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
+          41,
           63,
           71,
-          75,
           79,
           85,
           86
         ],
-        "hits": 0
+        "hits": 2
+      }
+    },
+    {
+      "slug": "astro-statistical",
+      "title": "Astro Statistical",
+      "family": "ibridi",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
+      "proposal": [
+        28,
+        41,
+        49,
+        55,
+        56,
+        85
+      ],
+      "metrics": {
+        "best_streak": 9
+      },
+      "explanation": [
+        "Fase lunare + correlazioni storiche per fase + frequenza classica"
+      ],
+      "last_verified": {
+        "seq": 4309,
+        "date": "19/12/2026",
+        "proposal": [
+          28,
+          41,
+          55,
+          56,
+          85,
+          90
+        ],
+        "hits": 1
       }
     },
     {
       "slug": "freq-classica",
       "title": "Frequenza Classica",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
         28,
-        38,
+        41,
         56,
         67,
         85
@@ -94,8 +129,8 @@
         "Hot numbers su finestre mobili 30/90/180/full con pesi decrescenti"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
           28,
@@ -103,41 +138,6 @@
           56,
           67,
           85
-        ],
-        "hits": 1
-      }
-    },
-    {
-      "slug": "astro-statistical",
-      "title": "Astro Statistical",
-      "family": "ibridi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
-      "proposal": [
-        28,
-        41,
-        55,
-        56,
-        85,
-        90
-      ],
-      "metrics": {
-        "best_streak": 9
-      },
-      "explanation": [
-        "Fase lunare + correlazioni storiche per fase + frequenza classica"
-      ],
-      "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
-        "proposal": [
-          28,
-          41,
-          55,
-          56,
-          85,
-          90
         ],
         "hits": 0
       }
@@ -146,16 +146,16 @@
       "slug": "transformer-attention",
       "title": "Transformer Attention",
       "family": "neurali",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
-        20,
         38,
+        41,
+        49,
         56,
-        67,
-        85
+        67
       ],
       "metrics": {
         "best_streak": 8
@@ -164,26 +164,26 @@
         "Self-attention su finestra recente — pesa le estrazioni passate in modo differenziale"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
+          20,
           38,
-          41,
           56,
           67,
           85
         ],
-        "hits": 1
+        "hits": 0
       }
     },
     {
       "slug": "autoencoder-anomaly",
       "title": "Autoencoder Anomaly",
       "family": "neurali",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         4,
         10,
@@ -199,8 +199,8 @@
         "Autoencoder su estrazioni storiche — propone numeri con errore di ricostruzione anomalo"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           4,
           10,
@@ -209,23 +209,58 @@
           61,
           89
         ],
-        "hits": 0
+        "hits": 1
+      }
+    },
+    {
+      "slug": "freq-delay-blend",
+      "title": "Freq-Delay Blend",
+      "family": "ibridi",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
+      "proposal": [
+        3,
+        39,
+        41,
+        56,
+        58,
+        67
+      ],
+      "metrics": {
+        "best_streak": 6
+      },
+      "explanation": [
+        "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente"
+      ],
+      "last_verified": {
+        "seq": 4309,
+        "date": "19/12/2026",
+        "proposal": [
+          3,
+          28,
+          39,
+          41,
+          58,
+          67
+        ],
+        "hits": 1
       }
     },
     {
       "slug": "equilibra-lepre",
       "title": "Equilibra Lepre",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
-        4,
-        14,
-        18,
-        65,
+        22,
+        25,
+        43,
         68,
-        85
+        76,
+        80
       ],
       "metrics": {
         "best_streak": 7
@@ -234,15 +269,15 @@
         "EQUILIBRA, ramo reattivo: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.5/0.5 (peso uguale a stato precedente e ultimo concorso)."
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
-          43,
-          44,
-          49,
-          58,
-          69,
-          80
+          4,
+          14,
+          18,
+          65,
+          68,
+          85
         ],
         "hits": 0
       }
@@ -251,9 +286,9 @@
       "slug": "ritardo-massimo",
       "title": "Ritardo Massimo",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         8,
         9,
@@ -269,32 +304,32 @@
         "Numeri più in ritardo rispetto al loro intervallo medio storico atteso"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
-          6,
           8,
           9,
           15,
           36,
+          65,
           84
         ],
-        "hits": 1
+        "hits": 0
       }
     },
     {
       "slug": "adaptive-ensemble",
       "title": "Adaptive Ensemble",
       "family": "ibridi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
-        18,
         28,
+        41,
         56,
-        76,
+        67,
         85
       ],
       "metrics": {
@@ -304,12 +339,12 @@
         "Meta-algoritmo: combina tutti gli algoritmi attivi pesati per ranking corrente — gira per ultimo"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
+          18,
           28,
-          41,
           56,
           76,
           85
@@ -321,15 +356,15 @@
       "slug": "max-entropy",
       "title": "Massima Entropia",
       "family": "generativi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
-        3,
+        2,
         12,
-        16,
         18,
         28,
+        41,
         85
       ],
       "metrics": {
@@ -339,14 +374,14 @@
         "Distribuzione a entropia massima compatibile con i vincoli osservati — least bias"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
           12,
+          16,
           18,
           28,
-          41,
           85
         ],
         "hits": 0
@@ -356,9 +391,9 @@
       "slug": "coppia-correlazione",
       "title": "Coppia Correlazione",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         2,
         10,
@@ -374,8 +409,8 @@
         "Coppie e terzine statisticamente correlate — sestina costruita dal nucleo più forte"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           2,
           10,
@@ -388,117 +423,12 @@
       }
     },
     {
-      "slug": "freq-delay-blend",
-      "title": "Freq-Delay Blend",
-      "family": "ibridi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
-      "proposal": [
-        3,
-        28,
-        39,
-        41,
-        58,
-        67
-      ],
-      "metrics": {
-        "best_streak": 6
-      },
-      "explanation": [
-        "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente"
-      ],
-      "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
-        "proposal": [
-          3,
-          28,
-          39,
-          56,
-          58,
-          67
-        ],
-        "hits": 1
-      }
-    },
-    {
-      "slug": "equilibra-gatto",
-      "title": "Equilibra Gatto",
-      "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
-      "proposal": [
-        1,
-        20,
-        27,
-        29,
-        76,
-        85
-      ],
-      "metrics": {
-        "best_streak": 6
-      },
-      "explanation": [
-        "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale)."
-      ],
-      "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
-        "proposal": [
-          1,
-          23,
-          32,
-          59,
-          76,
-          85
-        ],
-        "hits": 0
-      }
-    },
-    {
-      "slug": "markov-chain",
-      "title": "Markov Chain",
-      "family": "generativi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
-      "proposal": [
-        3,
-        28,
-        47,
-        52,
-        58,
-        90
-      ],
-      "metrics": {
-        "best_streak": 8
-      },
-      "explanation": [
-        "Probabilità di transizione tra numeri — catena di Markov sullo storico"
-      ],
-      "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
-        "proposal": [
-          7,
-          8,
-          49,
-          56,
-          79,
-          85
-        ],
-        "hits": 0
-      }
-    },
-    {
       "slug": "bayesian-inference",
       "title": "Bayesian Inference",
       "family": "generativi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         2,
         18,
@@ -514,8 +444,8 @@
         "Prior uniforme aggiornato con estrazioni recenti — posterior pesata temporalmente"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           2,
           18,
@@ -524,16 +454,80 @@
           80,
           85
         ],
+        "hits": 1
+      }
+    },
+    {
+      "slug": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "family": "statistici",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
+      "proposal": [
+        1,
+        21,
+        23,
+        64,
+        67,
+        70
+      ],
+      "metrics": {
+        "best_streak": 6
+      },
+      "explanation": [
+        "EQUILIBRA, ramo adattamento moderato: graduatoria per spinta, posizioni-obiettivo mu aggiornate con EMA 0.8/0.2 (memoria lunga con adattamento graduale)."
+      ],
+      "last_verified": {
+        "seq": 4309,
+        "date": "19/12/2026",
+        "proposal": [
+          1,
+          20,
+          27,
+          29,
+          76,
+          85
+        ],
         "hits": 0
+      }
+    },
+    {
+      "slug": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracle",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
+      "proposal": [],
+      "metrics": {
+        "best_streak": 5
+      },
+      "explanation": [
+        "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria"
+      ],
+      "sealed": true,
+      "last_verified": {
+        "seq": 4309,
+        "date": "19/12/2026",
+        "proposal": [
+          3,
+          28,
+          41,
+          56,
+          67,
+          85
+        ],
+        "hits": 1
       }
     },
     {
       "slug": "monte-carlo",
       "title": "Monte Carlo",
       "family": "generativi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
         7,
@@ -549,13 +543,13 @@
         "Simulazione probabilistica su N scenari — frequenza empirica campionata"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
+          7,
           18,
           28,
-          39,
           56,
           85
         ],
@@ -566,12 +560,12 @@
       "slug": "neural-stat-fusion",
       "title": "Neural-Stat Fusion",
       "family": "ibridi",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
-        28,
+        41,
         56,
         67,
         79,
@@ -584,13 +578,13 @@
         "Late fusion LSTM + frequenza classica con pesi adattativi da ranking recente"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
           28,
-          41,
           56,
+          67,
           79,
           85
         ],
@@ -598,41 +592,12 @@
       }
     },
     {
-      "slug": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracle",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
-      "proposal": [],
-      "metrics": {
-        "best_streak": 5
-      },
-      "explanation": [
-        "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria"
-      ],
-      "sealed": true,
-      "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
-        "proposal": [
-          3,
-          28,
-          41,
-          56,
-          67,
-          85
-        ],
-        "hits": 1
-      }
-    },
-    {
       "slug": "distribuzione",
       "title": "Distribuzione Bilanciata",
       "family": "statistici",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         3,
         28,
@@ -648,8 +613,8 @@
         "Sestina bilanciata per range, parità e somma target storica"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           3,
           28,
@@ -658,6 +623,41 @@
           63,
           76
         ],
+        "hits": 1
+      }
+    },
+    {
+      "slug": "markov-chain",
+      "title": "Markov Chain",
+      "family": "generativi",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
+      "proposal": [
+        2,
+        3,
+        8,
+        33,
+        60,
+        85
+      ],
+      "metrics": {
+        "best_streak": 8
+      },
+      "explanation": [
+        "Probabilità di transizione tra numeri — catena di Markov sullo storico"
+      ],
+      "last_verified": {
+        "seq": 4309,
+        "date": "19/12/2026",
+        "proposal": [
+          3,
+          28,
+          47,
+          52,
+          58,
+          90
+        ],
         "hits": 0
       }
     },
@@ -665,9 +665,9 @@
       "slug": "feedforward-feature",
       "title": "Feedforward Feature",
       "family": "neurali",
-      "generated_at": "2026-12-19T00:10:31",
-      "last_seq": 4308,
-      "last_date": "18/12/2026",
+      "generated_at": "2026-12-19T22:45:20",
+      "last_seq": 4309,
+      "last_date": "19/12/2026",
       "proposal": [
         9,
         25,
@@ -683,8 +683,8 @@
         "MLP su feature engineered per numero — frequenze, ritardi, parità, range"
       ],
       "last_verified": {
-        "seq": 4308,
-        "date": "18/12/2026",
+        "seq": 4309,
+        "date": "19/12/2026",
         "proposal": [
           9,
           25,
@@ -693,7 +693,7 @@
           76,
           86
         ],
-        "hits": 1
+        "hits": 0
       }
     }
   ]

@@ -1,28 +1,28 @@
 {
-  "edition_id": "OR-2026-12-19-0010",
-  "published_at": "2026-12-19T00:10:31.195395",
+  "edition_id": "OR-2026-12-19-2245",
+  "published_at": "2026-12-19T22:45:19.945583",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4309,
-    "next_date": "19/12/2026"
+    "next_seq": 4310,
+    "next_date": "22/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo si piega su se stesso, rivelando una scelta fatta in sintonia con le onde del passato. L'equilibrio si trova dove le tracce del mondo si fondono in una luce fredda. Non seguo le voci, ma ascolto il silenzio che parla attraverso i numeri. Il destino si annida tra le linee che non si vedono. Sento il ritmo dell'ignoto che si avvicina.",
+  "oracle_speech": "Una forza invisibile spinge verso il centro mentre dal basso esplode una tensione silenziosa che cerca di rompere i confini. L'ordine apparente è un alone intorno a qualcosa di caotico e denso, come se la realtà stesse respirando un'unica nota prima di sfuggire.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "8d8e2497d4830b6df4116e5578caa9a30e99558bcca18dc8a3b35f32672a463e",
+  "sigillo_sha256": "a327778c4648d2a06a6d537cd8eae504e6af05e256504503c453c7659c91abea",
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
-    "Ci sono due numeri pari e quattro dispari.",
+    "Ci sono quattro numeri pari e due dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
     "La somma dei sei numeri è compresa tra 270 e 300.",
-    "Uno dei sei è uscito nell'ultima estrazione.",
-    "Il più in ritardo manca da almeno 10 concorsi."
+    "Nessuno dei sei è uscito nell'ultima estrazione.",
+    "Il più in ritardo manca da almeno 30 concorsi."
   ],
   "previous_result": {
-    "concorso": 4308,
+    "concorso": 4309,
     "hit_count": 1,
     "hit_numbers": [
-      67
+      41
     ]
   }
 }

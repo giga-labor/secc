@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 00:10:38",
+  "generated_at": "2026-12-19 22:45:32",
   "ok": true,
   "active_algorithms": 20,
   "ranking_rows": 20,
@@ -9,67 +9,67 @@
     "data/modules-manifest.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:33"
+      "generated_at": "2026-12-19 22:45:24"
     },
     "data/cards-index.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:37"
+      "generated_at": "2026-12-19 22:45:31"
     },
     "data/jackpot.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:35"
+      "generated_at": "2026-12-19 22:45:28"
     },
     "data/next-draw.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:37"
+      "generated_at": "2026-12-19 22:45:30"
     },
     "data/numeri-stats.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:35"
+      "generated_at": "2026-12-19 22:45:28"
     },
     "data/precomputed/ranking.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:31"
+      "generated_at": "2026-12-19 22:45:19"
     },
     "data/precomputed/bravi.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:32"
+      "generated_at": "2026-12-19 22:45:21"
     },
     "data/draws-summary.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:35"
+      "generated_at": "2026-12-19 22:45:28"
     },
     "data/precomputed/laboratorio-tecnico.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19T00:10:33.942103"
+      "generated_at": "2026-12-19T22:45:24.590898"
     },
     "data/precomputed/algorithms-data.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19T00:10:31"
+      "generated_at": "2026-12-19T22:45:20"
     },
     "data/precomputed/roi-backtest.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19T00:10:33.936816"
+      "generated_at": "2026-12-19T22:45:24.583164"
     },
     "data/precomputed/consensus.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19 00:10:31"
+      "generated_at": "2026-12-19 22:45:19"
     },
     "data/precomputed/home-summary.json": {
       "exists": true,
       "json": true,
-      "generated_at": "2026-12-19T00:10:31.209872"
+      "generated_at": "2026-12-19T22:45:19.970405"
     }
   },
   "errors": [],
