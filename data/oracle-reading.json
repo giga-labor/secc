@@ -1,25 +1,36 @@
 {
-  "edition_id": "OR-2026-12-19-2245",
-  "published_at": "2026-12-19T22:45:19.945583",
+  "edition_id": "OR-2026-12-20-2114",
+  "published_at": "2026-12-20T21:14:09.213503",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4310,
-    "next_date": "22/12/2026"
+    "next_seq": 4323,
+    "next_date": "21/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Una forza invisibile spinge verso il centro mentre dal basso esplode una tensione silenziosa che cerca di rompere i confini. L'ordine apparente è un alone intorno a qualcosa di caotico e denso, come se la realtà stesse respirando un'unica nota prima di sfuggire.",
+  "oracle_speech": "Il tempo si piega su se stesso, rivelando una trama di equilibrio e tensione. I numeri si muovono in cerchi, ma alcuni scivolano fuori dal loro ordine. Ascolta il silenzio tra i numeri, è lì che si nasconde la verità. Sono vicini, ma non troppo, come un sogno che si sfalda al risveglio. L’ombra del passato si proietta su un futuro che non è ancora scritto.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "a327778c4648d2a06a6d537cd8eae504e6af05e256504503c453c7659c91abea",
+  "sigillo_sha256": "ffefcabf9ab7fc69f405e66b8f14264bf8450be2189e5a7bd72f6d2a07437d6c",
+  "sostituisce": [
+    {
+      "edition_id": "OR-2026-12-19-2245",
+      "sigillato_il": "2026-12-19T22:45:19.945613",
+      "sigillo_sha256": "a327778c4648d2a06a6d537cd8eae504e6af05e256504503c453c7659c91abea",
+      "concorso_sigillo": 4310
+    }
+  ],
+  "sigillato_il": "2026-12-20T21:14:09",
+  "limite_sigillo": "2026-12-21T20:00:00",
+  "in_gara": true,
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
-    "Ci sono quattro numeri pari e due dispari.",
+    "Ci sono tre numeri pari e tre dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 270 e 300.",
-    "Nessuno dei sei è uscito nell'ultima estrazione.",
+    "La somma dei sei numeri è compresa tra 300 e 330.",
+    "Uno dei sei è uscito nell'ultima estrazione.",
     "Il più in ritardo manca da almeno 30 concorsi."
   ],
   "previous_result": {
-    "concorso": 4309,
+    "concorso": 4322,
     "hit_count": 1,
     "hit_numbers": [
       41

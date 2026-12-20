@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19 22:45:21",
+  "generated_at": "2026-12-20 21:14:33",
   "contest": {
-    "seq": 4309,
+    "seq": 4322,
     "date": "19/12/2026",
     "nums": [
       13,
@@ -13,49 +13,14 @@
     ]
   },
   "counts": {
-    "2": 2,
+    "2": 0,
     "3": 0,
     "4": 0,
     "5": 0,
     "6": 0
   },
   "tiers": {
-    "2": [
-      {
-        "slug": "equilibra-elefante",
-        "title": "Equilibra Elefante",
-        "family": "statistici",
-        "proposal": [
-          18,
-          22,
-          37,
-          63,
-          71,
-          74
-        ],
-        "matched": [
-          22,
-          63
-        ]
-      },
-      {
-        "slug": "lstm-sequenziale",
-        "title": "LSTM Sequenziale",
-        "family": "neurali",
-        "proposal": [
-          41,
-          63,
-          71,
-          79,
-          85,
-          86
-        ],
-        "matched": [
-          41,
-          63
-        ]
-      }
-    ],
+    "2": [],
     "3": [],
     "4": [],
     "5": [],

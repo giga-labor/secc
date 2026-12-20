@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:10:40",
+  "updated_at": "2026-12-20 21:14:41",
   "version": "04.00.000",
   "enabled": true,
   "severity": "ok",
@@ -11,128 +11,128 @@
   "runtime": {
     "state_level": "ok",
     "state_label": "operativo",
-    "last_push_at": "2026-12-19 00:10:40",
+    "last_push_at": "2026-12-20 21:14:41",
     "error": null
   },
   "feed": [
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010550",
+      "ts": "2026-12-20T21:14:41.323482",
       "message": "bayesian-inference: aggiornato",
       "ok": true
     },
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010555",
+      "ts": "2026-12-20T21:14:41.323488",
       "message": "markov-chain: aggiornato",
       "ok": true
     },
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010557",
+      "ts": "2026-12-20T21:14:41.323491",
       "message": "max-entropy: aggiornato",
       "ok": true
     },
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010558",
+      "ts": "2026-12-20T21:14:41.323492",
       "message": "monte-carlo: aggiornato",
       "ok": true
     },
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010560",
-      "message": "astro-statistical: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010562",
-      "message": "neural-stat-fusion: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010563",
-      "message": "freq-delay-blend: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010565",
-      "message": "feedforward-feature: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010567",
-      "message": "coppia-correlazione: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010568",
-      "message": "lstm-sequenziale: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010570",
-      "message": "distribuzione: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010572",
-      "message": "transformer-attention: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010573",
-      "message": "equilibra-elefante: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010575",
-      "message": "equilibra-lepre: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010577",
-      "message": "equilibra-gatto: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010578",
-      "message": "ritardo-massimo: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010580",
-      "message": "freq-classica: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010581",
-      "message": "autoencoder-anomaly: aggiornato",
-      "ok": true
-    },
-    {
-      "type": "training",
-      "ts": "2026-12-19T00:10:40.010583",
+      "ts": "2026-12-20T21:14:41.323494",
       "message": "adaptive-ensemble: aggiornato",
       "ok": true
     },
     {
       "type": "training",
-      "ts": "2026-12-19T00:10:40.010584",
+      "ts": "2026-12-20T21:14:41.323495",
+      "message": "astro-statistical: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323497",
+      "message": "freq-delay-blend: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323498",
+      "message": "neural-stat-fusion: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323499",
+      "message": "autoencoder-anomaly: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323501",
+      "message": "feedforward-feature: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323502",
+      "message": "lstm-sequenziale: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323504",
+      "message": "transformer-attention: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323505",
       "message": "oracle: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323506",
+      "message": "coppia-correlazione: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323508",
+      "message": "distribuzione: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323509",
+      "message": "equilibra-elefante: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323510",
+      "message": "equilibra-gatto: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323512",
+      "message": "equilibra-lepre: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323513",
+      "message": "freq-classica: aggiornato",
+      "ok": true
+    },
+    {
+      "type": "training",
+      "ts": "2026-12-20T21:14:41.323515",
+      "message": "ritardo-massimo: aggiornato",
       "ok": true
     }
   ]

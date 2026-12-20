@@ -4,7 +4,7 @@
   "title": "L'Oracolo",
   "subtitle": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
   "family": "oracle",
-  "rank_position": 15,
+  "rank_position": 13,
   "is_active": true,
   "access_tier": "free",
   "last_updated": "19/12/2026",
@@ -13,7 +13,7 @@
     "label": "Performance - ultimi 36 concorsi",
     "rows": [
       {
-        "seq": "4274",
+        "seq": "4287",
         "date": "20/10/2026",
         "hit": 0,
         "picks": [
@@ -45,7 +45,7 @@
         "moving_avg": 0.0
       },
       {
-        "seq": "4275",
+        "seq": "4288",
         "date": "22/10/2026",
         "hit": 1,
         "picks": [
@@ -77,7 +77,7 @@
         "moving_avg": 0.5
       },
       {
-        "seq": "4276",
+        "seq": "4289",
         "date": "23/10/2026",
         "hit": 1,
         "picks": [
@@ -109,7 +109,7 @@
         "moving_avg": 0.67
       },
       {
-        "seq": "4277",
+        "seq": "4290",
         "date": "24/10/2026",
         "hit": 1,
         "picks": [
@@ -141,7 +141,7 @@
         "moving_avg": 0.75
       },
       {
-        "seq": "4278",
+        "seq": "4291",
         "date": "27/10/2026",
         "hit": 0,
         "picks": [
@@ -173,7 +173,7 @@
         "moving_avg": 0.6
       },
       {
-        "seq": "4279",
+        "seq": "4292",
         "date": "29/10/2026",
         "hit": 1,
         "picks": [
@@ -205,7 +205,7 @@
         "moving_avg": 0.67
       },
       {
-        "seq": "4280",
+        "seq": "4293",
         "date": "30/10/2026",
         "hit": 1,
         "picks": [
@@ -237,7 +237,7 @@
         "moving_avg": 0.71
       },
       {
-        "seq": "4281",
+        "seq": "4294",
         "date": "31/10/2026",
         "hit": 1,
         "picks": [
@@ -269,7 +269,7 @@
         "moving_avg": 0.75
       },
       {
-        "seq": "4282",
+        "seq": "4295",
         "date": "03/11/2026",
         "hit": 2,
         "picks": [
@@ -301,7 +301,7 @@
         "moving_avg": 0.89
       },
       {
-        "seq": "4283",
+        "seq": "4296",
         "date": "05/11/2026",
         "hit": 1,
         "picks": [
@@ -333,7 +333,7 @@
         "moving_avg": 0.9
       },
       {
-        "seq": "4284",
+        "seq": "4297",
         "date": "06/11/2026",
         "hit": 0,
         "picks": [
@@ -365,7 +365,7 @@
         "moving_avg": 0.82
       },
       {
-        "seq": "4285",
+        "seq": "4298",
         "date": "07/11/2026",
         "hit": 0,
         "picks": [
@@ -397,7 +397,7 @@
         "moving_avg": 0.75
       },
       {
-        "seq": "4286",
+        "seq": "4299",
         "date": "10/11/2026",
         "hit": 0,
         "picks": [
@@ -429,7 +429,7 @@
         "moving_avg": 0.69
       },
       {
-        "seq": "4287",
+        "seq": "4300",
         "date": "12/11/2026",
         "hit": 0,
         "picks": [
@@ -461,7 +461,7 @@
         "moving_avg": 0.64
       },
       {
-        "seq": "4288",
+        "seq": "4301",
         "date": "13/11/2026",
         "hit": 2,
         "picks": [
@@ -493,7 +493,7 @@
         "moving_avg": 0.73
       },
       {
-        "seq": "4289",
+        "seq": "4302",
         "date": "14/11/2026",
         "hit": 0,
         "picks": [
@@ -525,7 +525,7 @@
         "moving_avg": 0.69
       },
       {
-        "seq": "4290",
+        "seq": "4303",
         "date": "17/11/2026",
         "hit": 0,
         "picks": [
@@ -557,7 +557,7 @@
         "moving_avg": 0.65
       },
       {
-        "seq": "4291",
+        "seq": "4304",
         "date": "19/11/2026",
         "hit": 1,
         "picks": [
@@ -589,7 +589,7 @@
         "moving_avg": 0.67
       },
       {
-        "seq": "4292",
+        "seq": "4305",
         "date": "20/11/2026",
         "hit": 1,
         "picks": [
@@ -621,7 +621,7 @@
         "moving_avg": 0.68
       },
       {
-        "seq": "4293",
+        "seq": "4306",
         "date": "21/11/2026",
         "hit": 1,
         "picks": [
@@ -653,7 +653,7 @@
         "moving_avg": 0.7
       },
       {
-        "seq": "4294",
+        "seq": "4307",
         "date": "24/11/2026",
         "hit": 0,
         "picks": [
@@ -685,7 +685,7 @@
         "moving_avg": 0.67
       },
       {
-        "seq": "4295",
+        "seq": "4308",
         "date": "26/11/2026",
         "hit": 0,
         "picks": [
@@ -717,7 +717,7 @@
         "moving_avg": 0.64
       },
       {
-        "seq": "4296",
+        "seq": "4309",
         "date": "27/11/2026",
         "hit": 0,
         "picks": [
@@ -749,7 +749,7 @@
         "moving_avg": 0.61
       },
       {
-        "seq": "4297",
+        "seq": "4310",
         "date": "28/11/2026",
         "hit": 0,
         "picks": [
@@ -781,28 +781,28 @@
         "moving_avg": 0.58
       },
       {
-        "seq": "4298",
+        "seq": "4311",
         "date": "01/12/2026",
         "hit": 0,
         "picks": [],
         "moving_avg": 0.56
       },
       {
-        "seq": "4299",
+        "seq": "4312",
         "date": "03/12/2026",
         "hit": 0,
         "picks": [],
         "moving_avg": 0.54
       },
       {
-        "seq": "4300",
+        "seq": "4313",
         "date": "04/12/2026",
         "hit": 0,
         "picks": [],
         "moving_avg": 0.52
       },
       {
-        "seq": "4301",
+        "seq": "4314",
         "date": "05/12/2026",
         "hit": 0,
         "picks": [
@@ -834,7 +834,7 @@
         "moving_avg": 0.5
       },
       {
-        "seq": "4302",
+        "seq": "4315",
         "date": "10/12/2026",
         "hit": 1,
         "picks": [
@@ -866,14 +866,14 @@
         "moving_avg": 0.52
       },
       {
-        "seq": "4303",
+        "seq": "4316",
         "date": "11/12/2026",
         "hit": 0,
         "picks": [],
         "moving_avg": 0.5
       },
       {
-        "seq": "4304",
+        "seq": "4317",
         "date": "12/12/2026",
         "hit": 1,
         "picks": [
@@ -905,7 +905,7 @@
         "moving_avg": 0.52
       },
       {
-        "seq": "4305",
+        "seq": "4318",
         "date": "14/12/2026",
         "hit": 0,
         "picks": [
@@ -937,7 +937,7 @@
         "moving_avg": 0.5
       },
       {
-        "seq": "4306",
+        "seq": "4319",
         "date": "15/12/2026",
         "hit": 0,
         "picks": [
@@ -969,7 +969,7 @@
         "moving_avg": 0.48
       },
       {
-        "seq": "4307",
+        "seq": "4320",
         "date": "17/12/2026",
         "hit": 0,
         "picks": [
@@ -1001,7 +1001,7 @@
         "moving_avg": 0.47
       },
       {
-        "seq": "4308",
+        "seq": "4321",
         "date": "18/12/2026",
         "hit": 1,
         "picks": [
@@ -1033,7 +1033,7 @@
         "moving_avg": 0.49
       },
       {
-        "seq": "4309",
+        "seq": "4322",
         "date": "19/12/2026",
         "hit": 1,
         "picks": [

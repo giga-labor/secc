@@ -4,7 +4,7 @@
   "title": "Freq-Delay Blend",
   "subtitle": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
   "family": "ibridi",
-  "rank_position": 7,
+  "rank_position": 11,
   "is_active": true,
   "access_tier": "free",
   "last_updated": "19/12/2026",
@@ -20,71 +20,71 @@
     "label": "Performance - ultimi 40 concorsi",
     "rows": [
       {
-        "seq": "4270",
+        "seq": "4283",
         "date": "13/10/2026",
-        "hit": 1,
+        "hit": 0,
         "picks": [
           {
-            "number": 21,
-            "hit": true
-          },
-          {
-            "number": 49,
+            "number": 12,
             "hit": false
           },
           {
-            "number": 80,
+            "number": 18,
             "hit": false
           },
           {
-            "number": 83,
+            "number": 26,
             "hit": false
           },
           {
-            "number": 87,
+            "number": 28,
             "hit": false
           },
           {
-            "number": 88,
+            "number": 42,
+            "hit": false
+          },
+          {
+            "number": 56,
             "hit": false
           }
         ],
-        "moving_avg": 1.0
+        "moving_avg": 0.0
       },
       {
-        "seq": "4271",
+        "seq": "4284",
         "date": "15/10/2026",
-        "hit": 2,
+        "hit": 0,
         "picks": [
           {
-            "number": 49,
-            "hit": true
-          },
-          {
-            "number": 58,
+            "number": 12,
             "hit": false
           },
           {
-            "number": 80,
-            "hit": true
-          },
-          {
-            "number": 83,
+            "number": 18,
             "hit": false
           },
           {
-            "number": 87,
+            "number": 26,
             "hit": false
           },
           {
-            "number": 88,
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 42,
+            "hit": false
+          },
+          {
+            "number": 56,
             "hit": false
           }
         ],
-        "moving_avg": 1.5
+        "moving_avg": 0.0
       },
       {
-        "seq": "4272",
+        "seq": "4285",
         "date": "16/10/2026",
         "hit": 0,
         "picks": [
@@ -93,6 +93,10 @@
             "hit": false
           },
           {
+            "number": 28,
+            "hit": false
+          },
+          {
             "number": 58,
             "hit": false
           },
@@ -107,16 +111,12 @@
           {
             "number": 88,
             "hit": false
-          },
-          {
-            "number": 90,
-            "hit": false
           }
         ],
-        "moving_avg": 1.0
+        "moving_avg": 0.0
       },
       {
-        "seq": "4273",
+        "seq": "4286",
         "date": "17/10/2026",
         "hit": 0,
         "picks": [
@@ -125,6 +125,10 @@
             "hit": false
           },
           {
+            "number": 28,
+            "hit": false
+          },
+          {
             "number": 58,
             "hit": false
           },
@@ -139,16 +143,12 @@
           {
             "number": 88,
             "hit": false
-          },
-          {
-            "number": 90,
-            "hit": false
           }
         ],
-        "moving_avg": 0.75
+        "moving_avg": 0.0
       },
       {
-        "seq": "4274",
+        "seq": "4287",
         "date": "20/10/2026",
         "hit": 0,
         "picks": [
@@ -157,6 +157,10 @@
             "hit": false
           },
           {
+            "number": 28,
+            "hit": false
+          },
+          {
             "number": 58,
             "hit": false
           },
@@ -171,16 +175,12 @@
           {
             "number": 88,
             "hit": false
-          },
-          {
-            "number": 90,
-            "hit": false
           }
         ],
-        "moving_avg": 0.6
+        "moving_avg": 0.0
       },
       {
-        "seq": "4275",
+        "seq": "4288",
         "date": "22/10/2026",
         "hit": 0,
         "picks": [
@@ -189,6 +189,10 @@
             "hit": false
           },
           {
+            "number": 28,
+            "hit": false
+          },
+          {
             "number": 58,
             "hit": false
           },
@@ -203,21 +207,21 @@
           {
             "number": 88,
             "hit": false
-          },
-          {
-            "number": 90,
-            "hit": false
           }
         ],
-        "moving_avg": 0.5
+        "moving_avg": 0.0
       },
       {
-        "seq": "4276",
+        "seq": "4289",
         "date": "23/10/2026",
         "hit": 1,
         "picks": [
           {
             "number": 19,
+            "hit": false
+          },
+          {
+            "number": 28,
             "hit": false
           },
           {
@@ -235,85 +239,81 @@
           {
             "number": 88,
             "hit": false
-          },
-          {
-            "number": 90,
-            "hit": false
           }
         ],
-        "moving_avg": 0.57
+        "moving_avg": 0.14
       },
       {
-        "seq": "4277",
+        "seq": "4290",
         "date": "24/10/2026",
         "hit": 0,
         "picks": [
           {
-            "number": 9,
+            "number": 18,
             "hit": false
           },
           {
-            "number": 19,
+            "number": 25,
             "hit": false
           },
           {
-            "number": 58,
+            "number": 28,
             "hit": false
           },
           {
-            "number": 87,
+            "number": 41,
             "hit": false
           },
           {
-            "number": 88,
+            "number": 55,
             "hit": false
           },
           {
-            "number": 90,
+            "number": 72,
             "hit": false
           }
         ],
-        "moving_avg": 0.5
+        "moving_avg": 0.12
       },
       {
-        "seq": "4278",
+        "seq": "4291",
         "date": "27/10/2026",
         "hit": 0,
         "picks": [
           {
-            "number": 9,
+            "number": 12,
             "hit": false
           },
           {
-            "number": 19,
+            "number": 18,
             "hit": false
           },
           {
-            "number": 58,
+            "number": 25,
             "hit": false
           },
           {
-            "number": 87,
+            "number": 28,
             "hit": false
           },
           {
-            "number": 88,
+            "number": 41,
             "hit": false
           },
           {
-            "number": 90,
+            "number": 55,
             "hit": false
           }
         ],
-        "moving_avg": 0.44
+        "moving_avg": 0.11
       },
       {
-        "seq": "4279",
+        "seq": "4292",
         "date": "29/10/2026",
         "hit": 0,
         "picks": [
           {
-            "number": 9,
+            "number": 18,
             "hit": false
           },
           {
@@ -337,10 +337,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.4
+        "moving_avg": 0.1
       },
       {
-        "seq": "4280",
+        "seq": "4293",
         "date": "30/10/2026",
         "hit": 1,
         "picks": [
@@ -369,10 +369,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.45
+        "moving_avg": 0.18
       },
       {
-        "seq": "4281",
+        "seq": "4294",
         "date": "31/10/2026",
         "hit": 0,
         "picks": [
@@ -381,7 +381,7 @@
             "hit": false
           },
           {
-            "number": 51,
+            "number": 41,
             "hit": false
           },
           {
@@ -401,10 +401,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.42
+        "moving_avg": 0.17
       },
       {
-        "seq": "4282",
+        "seq": "4295",
         "date": "03/11/2026",
         "hit": 0,
         "picks": [
@@ -413,7 +413,7 @@
             "hit": false
           },
           {
-            "number": 51,
+            "number": 41,
             "hit": false
           },
           {
@@ -433,20 +433,20 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.38
+        "moving_avg": 0.15
       },
       {
-        "seq": "4283",
+        "seq": "4296",
         "date": "05/11/2026",
-        "hit": 1,
+        "hit": 0,
         "picks": [
           {
             "number": 9,
             "hit": false
           },
           {
-            "number": 51,
-            "hit": true
+            "number": 41,
+            "hit": false
           },
           {
             "number": 58,
@@ -465,11 +465,43 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.43
+        "moving_avg": 0.14
       },
       {
-        "seq": "4284",
+        "seq": "4297",
         "date": "06/11/2026",
+        "hit": 0,
+        "picks": [
+          {
+            "number": 9,
+            "hit": false
+          },
+          {
+            "number": 41,
+            "hit": false
+          },
+          {
+            "number": 58,
+            "hit": false
+          },
+          {
+            "number": 87,
+            "hit": false
+          },
+          {
+            "number": 88,
+            "hit": false
+          },
+          {
+            "number": 90,
+            "hit": false
+          }
+        ],
+        "moving_avg": 0.13
+      },
+      {
+        "seq": "4298",
+        "date": "07/11/2026",
         "hit": 0,
         "picks": [
           {
@@ -481,10 +513,6 @@
             "hit": false
           },
           {
-            "number": 41,
-            "hit": false
-          },
-          {
             "number": 58,
             "hit": false
           },
@@ -495,44 +523,16 @@
           {
             "number": 88,
             "hit": false
-          }
-        ],
-        "moving_avg": 0.4
-      },
-      {
-        "seq": "4285",
-        "date": "07/11/2026",
-        "hit": 1,
-        "picks": [
-          {
-            "number": 13,
-            "hit": false
           },
           {
-            "number": 41,
-            "hit": true
-          },
-          {
-            "number": 58,
-            "hit": false
-          },
-          {
-            "number": 77,
-            "hit": false
-          },
-          {
-            "number": 87,
-            "hit": false
-          },
-          {
-            "number": 88,
+            "number": 90,
             "hit": false
           }
         ],
-        "moving_avg": 0.44
+        "moving_avg": 0.12
       },
       {
-        "seq": "4286",
+        "seq": "4299",
         "date": "10/11/2026",
         "hit": 0,
         "picks": [
@@ -561,10 +561,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.41
+        "moving_avg": 0.12
       },
       {
-        "seq": "4287",
+        "seq": "4300",
         "date": "12/11/2026",
         "hit": 0,
         "picks": [
@@ -573,71 +573,7 @@
             "hit": false
           },
           {
-            "number": 41,
-            "hit": false
-          },
-          {
-            "number": 58,
-            "hit": false
-          },
-          {
-            "number": 85,
-            "hit": false
-          },
-          {
-            "number": 87,
-            "hit": false
-          },
-          {
-            "number": 88,
-            "hit": false
-          }
-        ],
-        "moving_avg": 0.39
-      },
-      {
-        "seq": "4288",
-        "date": "13/11/2026",
-        "hit": 0,
-        "picks": [
-          {
-            "number": 13,
-            "hit": false
-          },
-          {
-            "number": 41,
-            "hit": false
-          },
-          {
-            "number": 58,
-            "hit": false
-          },
-          {
-            "number": 85,
-            "hit": false
-          },
-          {
-            "number": 87,
-            "hit": false
-          },
-          {
-            "number": 88,
-            "hit": false
-          }
-        ],
-        "moving_avg": 0.37
-      },
-      {
-        "seq": "4289",
-        "date": "14/11/2026",
-        "hit": 0,
-        "picks": [
-          {
-            "number": 13,
-            "hit": false
-          },
-          {
-            "number": 18,
+            "number": 20,
             "hit": false
           },
           {
@@ -646,6 +582,70 @@
           },
           {
             "number": 41,
+            "hit": false
+          },
+          {
+            "number": 47,
+            "hit": false
+          },
+          {
+            "number": 85,
+            "hit": false
+          }
+        ],
+        "moving_avg": 0.11
+      },
+      {
+        "seq": "4301",
+        "date": "13/11/2026",
+        "hit": 1,
+        "picks": [
+          {
+            "number": 13,
+            "hit": false
+          },
+          {
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 41,
+            "hit": false
+          },
+          {
+            "number": 47,
+            "hit": false
+          },
+          {
+            "number": 82,
+            "hit": true
+          },
+          {
+            "number": 85,
+            "hit": false
+          }
+        ],
+        "moving_avg": 0.16
+      },
+      {
+        "seq": "4302",
+        "date": "14/11/2026",
+        "hit": 0,
+        "picks": [
+          {
+            "number": 13,
+            "hit": false
+          },
+          {
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 41,
+            "hit": false
+          },
+          {
+            "number": 47,
             "hit": false
           },
           {
@@ -657,23 +657,23 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.35
+        "moving_avg": 0.15
       },
       {
-        "seq": "4290",
+        "seq": "4303",
         "date": "17/11/2026",
         "hit": 1,
         "picks": [
-          {
-            "number": 18,
-            "hit": false
-          },
           {
             "number": 28,
             "hit": false
           },
           {
             "number": 41,
+            "hit": false
+          },
+          {
+            "number": 47,
             "hit": false
           },
           {
@@ -689,10 +689,10 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.38
+        "moving_avg": 0.19
       },
       {
-        "seq": "4291",
+        "seq": "4304",
         "date": "19/11/2026",
         "hit": 0,
         "picks": [
@@ -721,10 +721,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.36
+        "moving_avg": 0.18
       },
       {
-        "seq": "4292",
+        "seq": "4305",
         "date": "20/11/2026",
         "hit": 0,
         "picks": [
@@ -753,15 +753,15 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.35
+        "moving_avg": 0.17
       },
       {
-        "seq": "4293",
+        "seq": "4306",
         "date": "21/11/2026",
         "hit": 0,
         "picks": [
           {
-            "number": 9,
+            "number": 20,
             "hit": false
           },
           {
@@ -769,7 +769,11 @@
             "hit": false
           },
           {
-            "number": 58,
+            "number": 47,
+            "hit": false
+          },
+          {
+            "number": 64,
             "hit": false
           },
           {
@@ -779,16 +783,12 @@
           {
             "number": 85,
             "hit": false
-          },
-          {
-            "number": 87,
-            "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.17
       },
       {
-        "seq": "4294",
+        "seq": "4307",
         "date": "24/11/2026",
         "hit": 1,
         "picks": [
@@ -817,10 +817,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.36
+        "moving_avg": 0.2
       },
       {
-        "seq": "4295",
+        "seq": "4308",
         "date": "26/11/2026",
         "hit": 1,
         "picks": [
@@ -849,13 +849,17 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.38
+        "moving_avg": 0.23
       },
       {
-        "seq": "4296",
+        "seq": "4309",
         "date": "27/11/2026",
         "hit": 0,
         "picks": [
+          {
+            "number": 6,
+            "hit": false
+          },
           {
             "number": 8,
             "hit": false
@@ -873,18 +877,14 @@
             "hit": false
           },
           {
-            "number": 28,
-            "hit": false
-          },
-          {
-            "number": 74,
+            "number": 36,
             "hit": false
           }
         ],
-        "moving_avg": 0.37
+        "moving_avg": 0.22
       },
       {
-        "seq": "4297",
+        "seq": "4310",
         "date": "28/11/2026",
         "hit": 0,
         "picks": [
@@ -897,6 +897,10 @@
             "hit": false
           },
           {
+            "number": 47,
+            "hit": false
+          },
+          {
             "number": 56,
             "hit": false
           },
@@ -905,18 +909,14 @@
             "hit": false
           },
           {
-            "number": 82,
-            "hit": false
-          },
-          {
             "number": 85,
             "hit": false
           }
         ],
-        "moving_avg": 0.36
+        "moving_avg": 0.21
       },
       {
-        "seq": "4298",
+        "seq": "4311",
         "date": "01/12/2026",
         "hit": 0,
         "picks": [
@@ -945,10 +945,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.34
+        "moving_avg": 0.21
       },
       {
-        "seq": "4299",
+        "seq": "4312",
         "date": "03/12/2026",
         "hit": 0,
         "picks": [
@@ -977,10 +977,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.2
       },
       {
-        "seq": "4300",
+        "seq": "4313",
         "date": "04/12/2026",
         "hit": 0,
         "picks": [
@@ -1009,15 +1009,15 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.19
       },
       {
-        "seq": "4301",
+        "seq": "4314",
         "date": "05/12/2026",
         "hit": 0,
         "picks": [
           {
-            "number": 24,
+            "number": 12,
             "hit": false
           },
           {
@@ -1041,16 +1041,16 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.31
+        "moving_avg": 0.19
       },
       {
-        "seq": "4302",
+        "seq": "4315",
         "date": "10/12/2026",
-        "hit": 1,
+        "hit": 0,
         "picks": [
           {
-            "number": 3,
-            "hit": true
+            "number": 12,
+            "hit": false
           },
           {
             "number": 24,
@@ -1073,10 +1073,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.18
       },
       {
-        "seq": "4303",
+        "seq": "4316",
         "date": "11/12/2026",
         "hit": 1,
         "picks": [
@@ -1105,10 +1105,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.35
+        "moving_avg": 0.21
       },
       {
-        "seq": "4304",
+        "seq": "4317",
         "date": "12/12/2026",
         "hit": 0,
         "picks": [
@@ -1117,7 +1117,7 @@
             "hit": false
           },
           {
-            "number": 28,
+            "number": 38,
             "hit": false
           },
           {
@@ -1137,19 +1137,15 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.34
+        "moving_avg": 0.2
       },
       {
-        "seq": "4305",
+        "seq": "4318",
         "date": "14/12/2026",
         "hit": 0,
         "picks": [
           {
             "number": 3,
-            "hit": false
-          },
-          {
-            "number": 28,
             "hit": false
           },
           {
@@ -1165,14 +1161,18 @@
             "hit": false
           },
           {
+            "number": 79,
+            "hit": false
+          },
+          {
             "number": 85,
             "hit": false
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.19
       },
       {
-        "seq": "4306",
+        "seq": "4319",
         "date": "15/12/2026",
         "hit": 0,
         "picks": [
@@ -1181,11 +1181,11 @@
             "hit": false
           },
           {
-            "number": 28,
+            "number": 38,
             "hit": false
           },
           {
-            "number": 38,
+            "number": 50,
             "hit": false
           },
           {
@@ -1201,10 +1201,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.19
       },
       {
-        "seq": "4307",
+        "seq": "4320",
         "date": "17/12/2026",
         "hit": 0,
         "picks": [
@@ -1233,10 +1233,10 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.32
+        "moving_avg": 0.18
       },
       {
-        "seq": "4308",
+        "seq": "4321",
         "date": "18/12/2026",
         "hit": 1,
         "picks": [
@@ -1265,10 +1265,10 @@
             "hit": true
           }
         ],
-        "moving_avg": 0.33
+        "moving_avg": 0.21
       },
       {
-        "seq": "4309",
+        "seq": "4322",
         "date": "19/12/2026",
         "hit": 1,
         "picks": [
@@ -1297,20 +1297,20 @@
             "hit": false
           }
         ],
-        "moving_avg": 0.35
+        "moving_avg": 0.23
       }
     ]
   },
   "metrics": {
     "ranking_stability_pct": 51,
-    "avg_hits": "0.39",
-    "hit_rate_gte_2": "4.5%",
-    "hit_rate_gte_3": "0.3%",
-    "last_200_avg": "0.3500",
-    "std_hit": "0.5844"
+    "avg_hits": "0.40",
+    "hit_rate_gte_2": "5.0%",
+    "hit_rate_gte_3": "0.2%",
+    "last_200_avg": "0.3400",
+    "std_hit": "0.5884"
   },
   "method": {
     "intro": "Fusione adattativa frequenza + ritardo — alpha si ricalibra sul backtest recente",
-    "observed_results": "Su 4207 concorsi simulati: media 0.39 numeri indovinati per sestina."
+    "observed_results": "Su 4222 concorsi simulati: media 0.40 numeri indovinati per sestina."
   }
 }

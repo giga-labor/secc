@@ -1,6 +1,6 @@
 [
   {
-    "concorso": 4309,
+    "concorso": 4322,
     "data": "19/12/2026",
     "estratti": [
       13,
@@ -33,10 +33,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-19-0010",
     "salt": "58794c5e6de3748a",
-    "sigillo_sha256": "8d8e2497d4830b6df4116e5578caa9a30e99558bcca18dc8a3b35f32672a463e"
+    "sigillo_sha256": "8d8e2497d4830b6df4116e5578caa9a30e99558bcca18dc8a3b35f32672a463e",
+    "concorso_sigillo": 4309,
+    "sigillato_il": "2026-12-19T00:10:31",
+    "limite_sigillo": "2026-12-19T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4308,
+    "concorso": 4321,
     "data": "18/12/2026",
     "estratti": [
       5,
@@ -69,10 +73,15 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-19-0007",
     "salt": "07454143420a0998",
-    "sigillo_sha256": "ade83a51ddf9a7755222b4df2b9403bdc185b5098c56afa6110d615b69aefee2"
+    "sigillo_sha256": "ade83a51ddf9a7755222b4df2b9403bdc185b5098c56afa6110d615b69aefee2",
+    "concorso_sigillo": 4308,
+    "sigillato_il": "2026-12-19T00:07:27",
+    "limite_sigillo": "2026-12-18T20:00:00",
+    "in_gara": false,
+    "motivo_fuori_gara": "sigillo successivo al limite del concorso"
   },
   {
-    "concorso": 4307,
+    "concorso": 4320,
     "data": "17/12/2026",
     "estratti": [
       10,
@@ -103,10 +112,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-15-2255",
     "salt": "17b4b55887891ace",
-    "sigillo_sha256": "1e9a6d6353f950cd61c389154e4ac8ada681aca234186e083d8c2f07f42e1598"
+    "sigillo_sha256": "1e9a6d6353f950cd61c389154e4ac8ada681aca234186e083d8c2f07f42e1598",
+    "concorso_sigillo": 4307,
+    "sigillato_il": "2026-12-15T22:55:27",
+    "limite_sigillo": "2026-12-17T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4306,
+    "concorso": 4319,
     "data": "15/12/2026",
     "estratti": [
       1,
@@ -137,10 +150,15 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-15-2235",
     "salt": "58a12940650afc2f",
-    "sigillo_sha256": "9c081c735bb119a63f1eac6fa783bd88df689fd92496240bb08e14c99889a1f7"
+    "sigillo_sha256": "9c081c735bb119a63f1eac6fa783bd88df689fd92496240bb08e14c99889a1f7",
+    "concorso_sigillo": 4306,
+    "sigillato_il": "2026-12-15T22:35:39",
+    "limite_sigillo": "2026-12-15T20:00:00",
+    "in_gara": false,
+    "motivo_fuori_gara": "sigillo successivo al limite del concorso"
   },
   {
-    "concorso": 4305,
+    "concorso": 4318,
     "data": "14/12/2026",
     "estratti": [
       7,
@@ -171,10 +189,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-13-1106",
     "salt": "c02bfb3b94e532a1",
-    "sigillo_sha256": "9c2257cecf2d769374e3dc99b9ec0509004d948589845554b49df41b792338b4"
+    "sigillo_sha256": "9c2257cecf2d769374e3dc99b9ec0509004d948589845554b49df41b792338b4",
+    "concorso_sigillo": 4305,
+    "sigillato_il": "2026-12-13T11:06:40",
+    "limite_sigillo": "2026-12-14T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4304,
+    "concorso": 4317,
     "data": "12/12/2026",
     "estratti": [
       13,
@@ -207,10 +229,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-11-2251",
     "salt": "7bec0d9c0365c228",
-    "sigillo_sha256": "b741fb4df39165f8d67b4622accd1cab2038a24ac1faac3df5230345c74ddeb3"
+    "sigillo_sha256": "b741fb4df39165f8d67b4622accd1cab2038a24ac1faac3df5230345c74ddeb3",
+    "concorso_sigillo": 4304,
+    "sigillato_il": "2026-12-11T22:51:51",
+    "limite_sigillo": "2026-12-12T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4302,
+    "concorso": 4315,
     "data": "10/12/2026",
     "estratti": [
       3,
@@ -243,10 +269,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-06-1428",
     "salt": "b7ec6941cceaabcc",
-    "sigillo_sha256": "5811c393c88f095b6a19a2bd3a70ed9044254cb20c9163a7ded14ac4e7dafa81"
+    "sigillo_sha256": "5811c393c88f095b6a19a2bd3a70ed9044254cb20c9163a7ded14ac4e7dafa81",
+    "concorso_sigillo": 4302,
+    "sigillato_il": "2026-12-06T14:28:57",
+    "limite_sigillo": "2026-12-10T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4301,
+    "concorso": 4314,
     "data": "05/12/2026",
     "estratti": [
       3,
@@ -277,10 +307,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-12-05-0029",
     "salt": "e7bc7d4fe7fc2d71",
-    "sigillo_sha256": "29032f0f95503648da3c87a055e9e1f98e3fe4ce009778e72ab4f683e0289482"
+    "sigillo_sha256": "29032f0f95503648da3c87a055e9e1f98e3fe4ce009778e72ab4f683e0289482",
+    "concorso_sigillo": 4301,
+    "sigillato_il": "2026-12-05T00:29:49",
+    "limite_sigillo": "2026-12-05T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4297,
+    "concorso": 4310,
     "data": "28/11/2026",
     "estratti": [
       4,
@@ -311,10 +345,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-11-28-1657",
     "salt": "0cb4aa37e5bdce8a",
-    "sigillo_sha256": "9d7029e574bc61a83cca1e7e9db5664ad2b0765b41b81882ce1fbe4116540074"
+    "sigillo_sha256": "9d7029e574bc61a83cca1e7e9db5664ad2b0765b41b81882ce1fbe4116540074",
+    "concorso_sigillo": 4297,
+    "sigillato_il": "2026-11-28T16:57:30",
+    "limite_sigillo": "2026-11-28T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4296,
+    "concorso": 4309,
     "data": "27/11/2026",
     "estratti": [
       14,
@@ -345,10 +383,15 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-11-28-1657",
     "salt": "d246425bf89e1b22",
-    "sigillo_sha256": "e859f6fa2afa096773b7919e79019c475ff5ac09c752ebc451d7c679e6f7933b"
+    "sigillo_sha256": "e859f6fa2afa096773b7919e79019c475ff5ac09c752ebc451d7c679e6f7933b",
+    "concorso_sigillo": 4296,
+    "sigillato_il": "2026-11-28T16:57:12",
+    "limite_sigillo": "2026-11-27T20:00:00",
+    "in_gara": false,
+    "motivo_fuori_gara": "sigillo successivo al limite del concorso"
   },
   {
-    "concorso": 4295,
+    "concorso": 4308,
     "data": "26/11/2026",
     "estratti": [
       16,
@@ -379,10 +422,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-11-24-2111",
     "salt": "2f18972c1cd9e7f0",
-    "sigillo_sha256": "be60783ac9fbf07cd06c23ed4bea5c3a8839436e6bed529ab377545136aae95a"
+    "sigillo_sha256": "be60783ac9fbf07cd06c23ed4bea5c3a8839436e6bed529ab377545136aae95a",
+    "concorso_sigillo": 4295,
+    "sigillato_il": "2026-11-24T21:11:00",
+    "limite_sigillo": "2026-11-26T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4294,
+    "concorso": 4307,
     "data": "24/11/2026",
     "estratti": [
       19,
@@ -413,10 +460,14 @@
     "fonte_verifica": "archives/draws/draws.csv",
     "edizione": "OR-2026-11-24-1954",
     "salt": "7507a8b6f7f9c9c9",
-    "sigillo_sha256": "bf6889ecc162c78a16d04f757231915bef7445dda0c52ab79827959f13d840bd"
+    "sigillo_sha256": "bf6889ecc162c78a16d04f757231915bef7445dda0c52ab79827959f13d840bd",
+    "concorso_sigillo": 4294,
+    "sigillato_il": "2026-11-24T19:54:34",
+    "limite_sigillo": "2026-11-24T20:00:00",
+    "in_gara": true
   },
   {
-    "concorso": 4237,
+    "concorso": 4250,
     "data": "17/08/2026",
     "estratti": [
       18,
@@ -450,7 +501,7 @@
     "sigillo_sha256": null
   },
   {
-    "concorso": 4236,
+    "concorso": 4249,
     "data": "14/08/2026",
     "estratti": [
       9,
