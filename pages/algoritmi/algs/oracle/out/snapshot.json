@@ -1,20 +1,20 @@
 {
   "proposal": [],
-  "generated_at": "2026-12-29T16:17:46.546836",
-  "contest_ref": 4323,
+  "generated_at": "2026-12-29T16:20:32.691974",
+  "contest_ref": 4324,
   "metrics": {
-    "observed_score": 0.0811,
+    "observed_score": 0.0789,
     "expected_score": 0.105,
-    "edge": -0.0239,
-    "edge_pct": -22.76,
-    "stability": 50.14,
-    "recent_form": 27.77,
-    "sample_confidence": 83.56,
-    "confidence": 0.0811,
+    "edge": -0.0261,
+    "edge_pct": -24.85,
+    "stability": 50.38,
+    "recent_form": 23.81,
+    "sample_confidence": 83.78,
+    "confidence": 0.0789,
     "risk": "medio",
-    "total_contests": 37,
+    "total_contests": 38,
     "hit_distribution": {
-      "0": 21,
+      "0": 22,
       "1": 14,
       "2": 2,
       "3": 0,
@@ -22,11 +22,11 @@
       "5": 0,
       "6": 0
     },
-    "draws_covered": 37,
-    "avg_hits": 0.49,
-    "hit_rate_gte_2": 5.4,
+    "draws_covered": 38,
+    "avg_hits": 0.47,
+    "hit_rate_gte_2": 5.3,
     "best_streak": 5
   },
-  "last_seq": 4323,
+  "last_seq": 4324,
   "sealed": true
 }

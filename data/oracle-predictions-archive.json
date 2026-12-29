@@ -1,5 +1,43 @@
 [
   {
+    "concorso": 4324,
+    "data": "22/12/2026",
+    "estratti": [
+      1,
+      16,
+      30,
+      32,
+      53,
+      74
+    ],
+    "proposte": [
+      8,
+      14,
+      37,
+      55,
+      67,
+      85
+    ],
+    "proposte_marcate": [
+      "8",
+      "14",
+      "37",
+      "55",
+      "67",
+      "85"
+    ],
+    "indovinati": [],
+    "hit_count": 0,
+    "fonte_verifica": "archives/draws/draws.csv",
+    "edizione": "OR-2026-12-29-1617",
+    "salt": "3f6ebe465f0f91c2",
+    "sigillo_sha256": "12a1da240ef0380e943ab83982c27ed6ffaa6af27299d45b957aea79503b3d32",
+    "sigillato_il": "2026-12-29T16:17:46",
+    "limite_sigillo": "2026-12-22T20:00:00",
+    "in_gara": false,
+    "motivo_fuori_gara": "sigillo successivo al limite del concorso"
+  },
+  {
     "concorso": 4323,
     "data": "21/12/2026",
     "estratti": [

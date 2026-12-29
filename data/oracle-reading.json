@@ -1,29 +1,29 @@
 {
-  "edition_id": "OR-2026-12-29-1617",
-  "published_at": "2026-12-29T16:17:46.545064",
+  "edition_id": "OR-2026-12-29-1620",
+  "published_at": "2026-12-29T16:20:32.690823",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4324,
-    "next_date": "22/12/2026"
+    "next_seq": 4325,
+    "next_date": "24/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "Il tempo ha sussurrato un equilibrio tra le ombre e la luce, tra il ritorno e il distacco. I numeri si muovono in una danza fatta di tensioni e di quiete. Ascolta il silenzio tra le cifre, e cerca il punto in cui il passato e il futuro si toccano. La",
+  "oracle_speech": "Il destino si incarna in un gioco di forze contrapposte, dove il caldo si mescola al freddo e il passato risuona nel presente. Il segno si trova nei margini della mente, tra le ombre e le luci, in una zona che non è mai stata abbandonata, ma sempre aspettata. Il tempo non è un muro, ma una porta aperta a chi sa guardare oltre.",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "12a1da240ef0380e943ab83982c27ed6ffaa6af27299d45b957aea79503b3d32",
-  "sigillato_il": "2026-12-29T16:17:46",
-  "limite_sigillo": "2026-12-22T20:00:00",
+  "sigillo_sha256": "4cb114529316dfc160518d03c93ea7bf64ceee274b627fb63efe2303380e9660",
+  "sigillato_il": "2026-12-29T16:20:32",
+  "limite_sigillo": "2026-12-24T18:00:00",
   "in_gara": false,
   "motivo_fuori_gara": "sigillo successivo al limite del concorso",
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
-    "Ci sono due numeri pari e quattro dispari.",
+    "Ci sono tre numeri pari e tre dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
-    "La somma dei sei numeri è compresa tra 240 e 270.",
+    "La somma dei sei numeri è compresa tra 270 e 300.",
     "Nessuno dei sei è uscito nell'ultima estrazione.",
     "Il più in ritardo manca da almeno 50 concorsi."
   ],
   "previous_result": {
-    "concorso": 4323,
+    "concorso": 4324,
     "hit_count": 0,
     "hit_numbers": []
   }

@@ -7,8 +7,8 @@
     47,
     85
   ],
-  "generated_at": "2026-12-29T16:15:13.955718",
-  "contest_ref": 4323,
+  "generated_at": "2026-12-29T16:18:01.010563",
+  "contest_ref": 4324,
   "metrics": {
     "observed_score": 0.0633,
     "expected_score": 0.105,
@@ -19,9 +19,9 @@
     "sample_confidence": 98.47,
     "confidence": 0.0633,
     "risk": "medio",
-    "total_contests": 4273,
+    "total_contests": 4274,
     "hit_distribution": {
-      "0": 2847,
+      "0": 2848,
       "1": 1242,
       "2": 172,
       "3": 11,
@@ -29,10 +29,10 @@
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4273,
+    "draws_covered": 4274,
     "avg_hits": 0.38,
     "hit_rate_gte_2": 4.3,
     "best_streak": 9
   },
-  "last_seq": 4323
+  "last_seq": 4324
 }

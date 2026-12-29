@@ -1,68 +1,77 @@
 {
-  "generated_at": "2026-12-29T16:17:46.566754",
+  "generated_at": "2026-12-29T16:20:32.706268",
   "latest_draw": {
-    "seq": 4323,
-    "date": "21/12/2026",
+    "seq": 4324,
+    "date": "22/12/2026",
     "nums": [
-      11,
-      18,
-      19,
-      52,
-      59,
-      77
+      1,
+      16,
+      30,
+      32,
+      53,
+      74
     ]
   },
   "consensus_top": [
     {
       "number": 85,
-      "support": 10,
+      "support": 8,
       "algorithms": [
         "bayesian-inference",
-        "markov-chain",
         "max-entropy",
         "monte-carlo",
         "adaptive-ensemble",
         "astro-statistical",
-        "neural-stat-fusion",
         "lstm-sequenziale",
         "coppia-correlazione",
-        "equilibra-lepre"
+        "equilibra-gatto"
       ]
     },
     {
       "number": 28,
-      "support": 9,
+      "support": 7,
       "algorithms": [
         "bayesian-inference",
-        "markov-chain",
         "max-entropy",
         "monte-carlo",
         "adaptive-ensemble",
         "astro-statistical",
-        "neural-stat-fusion",
         "feedforward-feature",
         "freq-classica"
       ]
     },
     {
-      "number": 41,
+      "number": 56,
+      "support": 7,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "freq-classica"
+      ]
+    },
+    {
+      "number": 18,
+      "support": 6,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
+        "max-entropy",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "distribuzione"
+      ]
+    },
+    {
+      "number": 74,
       "support": 6,
       "algorithms": [
         "bayesian-inference",
         "max-entropy",
         "adaptive-ensemble",
-        "astro-statistical",
-        "freq-delay-blend",
-        "freq-classica"
-      ]
-    },
-    {
-      "number": 56,
-      "support": 6,
-      "algorithms": [
-        "bayesian-inference",
-        "adaptive-ensemble",
-        "astro-statistical",
         "neural-stat-fusion",
         "transformer-attention",
         "freq-classica"
@@ -79,16 +88,6 @@
         "distribuzione",
         "freq-classica"
       ]
-    },
-    {
-      "number": 18,
-      "support": 4,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "monte-carlo",
-        "distribuzione"
-      ]
     }
   ],
   "ranking_top": [
@@ -98,7 +97,7 @@
       "page": "pages/algoritmi/algs/equilibra-elefante/",
       "family": "statistici",
       "ranking": 41.19,
-      "rankingContest": "4323",
+      "rankingContest": "4324",
       "rankProfile": {
         "edge": -0.0373,
         "edgePercent": -35.52,
@@ -117,7 +116,7 @@
       "page": "pages/algoritmi/algs/transformer-attention/",
       "family": "neurali",
       "ranking": 40.27,
-      "rankingContest": "4323",
+      "rankingContest": "4324",
       "rankProfile": {
         "edge": -0.0405,
         "edgePercent": -38.57,
@@ -131,20 +130,20 @@
       }
     },
     {
-      "id": "markov-chain",
-      "title": "Markov Chain",
-      "page": "pages/algoritmi/algs/markov-chain/",
-      "family": "generativi",
-      "ranking": 40.06,
-      "rankingContest": "4323",
+      "id": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "page": "pages/algoritmi/algs/equilibra-gatto/",
+      "family": "statistici",
+      "ranking": 39.82,
+      "rankingContest": "4324",
       "rankProfile": {
-        "edge": -0.0387,
-        "edgePercent": -36.86,
-        "observedScore": 0.0663,
+        "edge": -0.0364,
+        "edgePercent": -34.67,
+        "observedScore": 0.0686,
         "expectedScore": 0.105,
-        "stability": 50.81,
+        "stability": 49.97,
         "recentForm": 31.74,
-        "sampleConfidence": 98.46,
+        "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
       }
@@ -155,11 +154,11 @@
       "page": "pages/algoritmi/algs/astro-statistical/",
       "family": "ibridi",
       "ranking": 39.14,
-      "rankingContest": "4323",
+      "rankingContest": "4324",
       "rankProfile": {
-        "edge": -0.0415,
-        "edgePercent": -39.52,
-        "observedScore": 0.0635,
+        "edge": -0.0416,
+        "edgePercent": -39.62,
+        "observedScore": 0.0634,
         "expectedScore": 0.105,
         "stability": 52.3,
         "recentForm": 27.77,
@@ -173,14 +172,14 @@
       "title": "Coppia Correlazione",
       "page": "pages/algoritmi/algs/coppia-correlazione/",
       "family": "statistici",
-      "ranking": 38.89,
-      "rankingContest": "4323",
+      "ranking": 38.9,
+      "rankingContest": "4324",
       "rankProfile": {
         "edge": -0.0396,
         "edgePercent": -37.71,
         "observedScore": 0.0654,
         "expectedScore": 0.105,
-        "stability": 51.49,
+        "stability": 51.5,
         "recentForm": 27.77,
         "sampleConfidence": 98.46,
         "risk": "medio",
@@ -188,18 +187,18 @@
       }
     },
     {
-      "id": "ritardo-massimo",
-      "title": "Ritardo Massimo",
-      "page": "pages/algoritmi/algs/ritardo-massimo/",
-      "family": "statistici",
-      "ranking": 38.51,
-      "rankingContest": "4323",
+      "id": "max-entropy",
+      "title": "Massima Entropia",
+      "page": "pages/algoritmi/algs/max-entropy/",
+      "family": "generativi",
+      "ranking": 38.72,
+      "rankingContest": "4324",
       "rankProfile": {
-        "edge": -0.0353,
-        "edgePercent": -33.62,
-        "observedScore": 0.0697,
+        "edge": -0.0391,
+        "edgePercent": -37.24,
+        "observedScore": 0.0659,
         "expectedScore": 0.105,
-        "stability": 50.14,
+        "stability": 50.96,
         "recentForm": 27.77,
         "sampleConfidence": 98.47,
         "risk": "medio",
@@ -214,9 +213,9 @@
     "5": 0,
     "6": 0
   },
-  "avg_hits_last_contest": 0.25,
-  "avg_hits_last_contest_text": "0,25",
-  "avg_hits_last_contest_ring": 4.2,
+  "avg_hits_last_contest": 0.2,
+  "avg_hits_last_contest_text": "0,20",
+  "avg_hits_last_contest_ring": 3.3,
   "coverage_last_contest": 20,
   "best_hits_last_contest": 1
 }
