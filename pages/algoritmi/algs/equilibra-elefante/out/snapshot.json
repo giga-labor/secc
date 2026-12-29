@@ -1,27 +1,27 @@
 {
   "proposal": [
-    11,
-    34,
-    39,
+    42,
+    43,
     49,
-    68,
+    66,
+    78,
     88
   ],
-  "generated_at": "2026-12-29T16:18:02.646945",
-  "contest_ref": 4324,
+  "generated_at": "2026-12-29T16:20:44.495747",
+  "contest_ref": 4325,
   "metrics": {
-    "observed_score": 0.0677,
+    "observed_score": 0.0676,
     "expected_score": 0.105,
     "edge": -0.0374,
     "edge_pct": -35.61,
     "stability": 49.98,
-    "recent_form": 35.71,
+    "recent_form": 31.74,
     "sample_confidence": 98.47,
-    "confidence": 0.0677,
+    "confidence": 0.0676,
     "risk": "medio",
-    "total_contests": 4264,
+    "total_contests": 4265,
     "hit_distribution": {
-      "0": 2770,
+      "0": 2771,
       "1": 1274,
       "2": 203,
       "3": 17,
@@ -29,10 +29,10 @@
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4264,
+    "draws_covered": 4265,
     "avg_hits": 0.41,
     "hit_rate_gte_2": 5.2,
     "best_streak": 9
   },
-  "last_seq": 4324
+  "last_seq": 4325
 }

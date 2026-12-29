@@ -3,36 +3,36 @@
     32,
     49,
     55,
-    56,
     67,
-    74
+    74,
+    85
   ],
-  "generated_at": "2026-12-29T16:18:01.573375",
-  "contest_ref": 4324,
+  "generated_at": "2026-12-29T16:20:43.726656",
+  "contest_ref": 4325,
   "metrics": {
     "observed_score": 0.0684,
     "expected_score": 0.105,
     "edge": -0.0366,
     "edge_pct": -34.85,
-    "stability": 50.11,
-    "recent_form": 19.84,
+    "stability": 50.07,
+    "recent_form": 27.77,
     "sample_confidence": 98.46,
     "confidence": 0.0684,
     "risk": "medio",
-    "total_contests": 4224,
+    "total_contests": 4225,
     "hit_distribution": {
       "0": 2722,
       "1": 1285,
-      "2": 204,
+      "2": 205,
       "3": 12,
       "4": 1,
       "5": 0,
       "6": 0
     },
-    "draws_covered": 4224,
+    "draws_covered": 4225,
     "avg_hits": 0.41,
-    "hit_rate_gte_2": 5.1,
+    "hit_rate_gte_2": 5.2,
     "best_streak": 8
   },
-  "last_seq": 4324
+  "last_seq": 4325
 }

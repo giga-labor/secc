@@ -1,30 +1,60 @@
 {
-  "generated_at": "2026-12-29T16:20:32.706268",
+  "generated_at": "2026-12-29T16:23:19.010898",
   "latest_draw": {
-    "seq": 4324,
-    "date": "22/12/2026",
+    "seq": 4325,
+    "date": "24/12/2026",
     "nums": [
-      1,
-      16,
-      30,
-      32,
-      53,
+      42,
+      46,
+      52,
+      55,
+      60,
       74
     ]
   },
   "consensus_top": [
     {
-      "number": 85,
-      "support": 8,
+      "number": 55,
+      "support": 9,
       "algorithms": [
         "bayesian-inference",
+        "monte-carlo",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "freq-delay-blend",
+        "neural-stat-fusion",
+        "lstm-sequenziale",
+        "transformer-attention",
+        "coppia-correlazione"
+      ]
+    },
+    {
+      "number": 85,
+      "support": 9,
+      "algorithms": [
+        "bayesian-inference",
+        "markov-chain",
         "max-entropy",
         "monte-carlo",
         "adaptive-ensemble",
         "astro-statistical",
+        "neural-stat-fusion",
         "lstm-sequenziale",
-        "coppia-correlazione",
-        "equilibra-gatto"
+        "coppia-correlazione"
+      ]
+    },
+    {
+      "number": 74,
+      "support": 8,
+      "algorithms": [
+        "bayesian-inference",
+        "max-entropy",
+        "adaptive-ensemble",
+        "astro-statistical",
+        "neural-stat-fusion",
+        "transformer-attention",
+        "distribuzione",
+        "freq-classica"
       ]
     },
     {
@@ -42,107 +72,43 @@
     },
     {
       "number": 56,
-      "support": 7,
+      "support": 6,
       "algorithms": [
         "bayesian-inference",
         "markov-chain",
         "adaptive-ensemble",
         "astro-statistical",
-        "neural-stat-fusion",
         "transformer-attention",
         "freq-classica"
       ]
     },
     {
-      "number": 18,
-      "support": 6,
+      "number": 67,
+      "support": 5,
       "algorithms": [
-        "bayesian-inference",
-        "markov-chain",
-        "max-entropy",
-        "monte-carlo",
-        "adaptive-ensemble",
-        "distribuzione"
-      ]
-    },
-    {
-      "number": 74,
-      "support": 6,
-      "algorithms": [
-        "bayesian-inference",
-        "max-entropy",
-        "adaptive-ensemble",
-        "neural-stat-fusion",
-        "transformer-attention",
-        "freq-classica"
-      ]
-    },
-    {
-      "number": 3,
-      "support": 6,
-      "algorithms": [
-        "monte-carlo",
         "adaptive-ensemble",
         "freq-delay-blend",
+        "neural-stat-fusion",
         "transformer-attention",
-        "distribuzione",
         "freq-classica"
       ]
     }
   ],
   "ranking_top": [
     {
-      "id": "equilibra-elefante",
-      "title": "Equilibra Elefante",
-      "page": "pages/algoritmi/algs/equilibra-elefante/",
-      "family": "statistici",
-      "ranking": 41.19,
-      "rankingContest": "4324",
-      "rankProfile": {
-        "edge": -0.0373,
-        "edgePercent": -35.52,
-        "observedScore": 0.0677,
-        "expectedScore": 0.105,
-        "stability": 49.98,
-        "recentForm": 35.71,
-        "sampleConfidence": 98.47,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
       "id": "transformer-attention",
       "title": "Transformer Attention",
       "page": "pages/algoritmi/algs/transformer-attention/",
       "family": "neurali",
-      "ranking": 40.27,
-      "rankingContest": "4324",
+      "ranking": 41.66,
+      "rankingContest": "4325",
       "rankProfile": {
         "edge": -0.0405,
         "edgePercent": -38.57,
         "observedScore": 0.0645,
         "expectedScore": 0.105,
         "stability": 51.5,
-        "recentForm": 31.74,
-        "sampleConfidence": 98.47,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "equilibra-gatto",
-      "title": "Equilibra Gatto",
-      "page": "pages/algoritmi/algs/equilibra-gatto/",
-      "family": "statistici",
-      "ranking": 39.82,
-      "rankingContest": "4324",
-      "rankProfile": {
-        "edge": -0.0364,
-        "edgePercent": -34.67,
-        "observedScore": 0.0686,
-        "expectedScore": 0.105,
-        "stability": 49.97,
-        "recentForm": 31.74,
+        "recentForm": 35.71,
         "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
@@ -153,34 +119,15 @@
       "title": "Astro Statistical",
       "page": "pages/algoritmi/algs/astro-statistical/",
       "family": "ibridi",
-      "ranking": 39.14,
-      "rankingContest": "4324",
+      "ranking": 40.53,
+      "rankingContest": "4325",
       "rankProfile": {
-        "edge": -0.0416,
-        "edgePercent": -39.62,
-        "observedScore": 0.0634,
+        "edge": -0.0415,
+        "edgePercent": -39.52,
+        "observedScore": 0.0635,
         "expectedScore": 0.105,
         "stability": 52.3,
-        "recentForm": 27.77,
-        "sampleConfidence": 98.46,
-        "risk": "medio",
-        "label": "In osservazione"
-      }
-    },
-    {
-      "id": "coppia-correlazione",
-      "title": "Coppia Correlazione",
-      "page": "pages/algoritmi/algs/coppia-correlazione/",
-      "family": "statistici",
-      "ranking": 38.9,
-      "rankingContest": "4324",
-      "rankProfile": {
-        "edge": -0.0396,
-        "edgePercent": -37.71,
-        "observedScore": 0.0654,
-        "expectedScore": 0.105,
-        "stability": 51.5,
-        "recentForm": 27.77,
+        "recentForm": 31.74,
         "sampleConfidence": 98.46,
         "risk": "medio",
         "label": "In osservazione"
@@ -191,15 +138,72 @@
       "title": "Massima Entropia",
       "page": "pages/algoritmi/algs/max-entropy/",
       "family": "generativi",
-      "ranking": 38.72,
-      "rankingContest": "4324",
+      "ranking": 40.11,
+      "rankingContest": "4325",
       "rankProfile": {
-        "edge": -0.0391,
-        "edgePercent": -37.24,
-        "observedScore": 0.0659,
+        "edge": -0.039,
+        "edgePercent": -37.14,
+        "observedScore": 0.066,
         "expectedScore": 0.105,
         "stability": 50.96,
-        "recentForm": 27.77,
+        "recentForm": 31.74,
+        "sampleConfidence": 98.47,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "markov-chain",
+      "title": "Markov Chain",
+      "page": "pages/algoritmi/algs/markov-chain/",
+      "family": "generativi",
+      "ranking": 40.06,
+      "rankingContest": "4325",
+      "rankProfile": {
+        "edge": -0.0387,
+        "edgePercent": -36.86,
+        "observedScore": 0.0663,
+        "expectedScore": 0.105,
+        "stability": 50.81,
+        "recentForm": 31.74,
+        "sampleConfidence": 98.46,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "equilibra-gatto",
+      "title": "Equilibra Gatto",
+      "page": "pages/algoritmi/algs/equilibra-gatto/",
+      "family": "statistici",
+      "ranking": 39.82,
+      "rankingContest": "4325",
+      "rankProfile": {
+        "edge": -0.0364,
+        "edgePercent": -34.67,
+        "observedScore": 0.0686,
+        "expectedScore": 0.105,
+        "stability": 49.98,
+        "recentForm": 31.74,
+        "sampleConfidence": 98.47,
+        "risk": "medio",
+        "label": "In osservazione"
+      }
+    },
+    {
+      "id": "equilibra-elefante",
+      "title": "Equilibra Elefante",
+      "page": "pages/algoritmi/algs/equilibra-elefante/",
+      "family": "statistici",
+      "ranking": 39.8,
+      "rankingContest": "4325",
+      "rankProfile": {
+        "edge": -0.0374,
+        "edgePercent": -35.62,
+        "observedScore": 0.0676,
+        "expectedScore": 0.105,
+        "stability": 49.98,
+        "recentForm": 31.74,
         "sampleConfidence": 98.47,
         "risk": "medio",
         "label": "In osservazione"
@@ -207,15 +211,15 @@
     }
   ],
   "hits_breakdown_last_contest": {
-    "2": 0,
+    "2": 1,
     "3": 0,
     "4": 0,
     "5": 0,
     "6": 0
   },
-  "avg_hits_last_contest": 0.2,
-  "avg_hits_last_contest_text": "0,20",
-  "avg_hits_last_contest_ring": 3.3,
+  "avg_hits_last_contest": 0.6,
+  "avg_hits_last_contest_text": "0,60",
+  "avg_hits_last_contest_ring": 10.0,
   "coverage_last_contest": 20,
-  "best_hits_last_contest": 1
+  "best_hits_last_contest": 2
 }
