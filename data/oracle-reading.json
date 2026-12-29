@@ -1,30 +1,32 @@
 {
-  "edition_id": "OR-2026-12-29-1623",
-  "published_at": "2026-12-29T16:23:18.997026",
+  "edition_id": "OR-2026-12-29-1626",
+  "published_at": "2026-12-29T16:26:08.265534",
   "status": "sealed",
   "contest_context": {
-    "next_seq": 4326,
-    "next_date": "28/12/2026"
+    "next_seq": 4327,
+    "next_date": "29/12/2026"
   },
   "promoted_numbers": [],
-  "oracle_speech": "L’equilibrio si flette verso le zone alte, dove i numeri si muovono in sottile tensione. Il tempo ha sospeso un’antica danza, ma la verità si nasconde nei margini. Ascolta il silenzio tra le cifre, dove i ritardi si risolvono in un ritmo nuovo. La",
+  "oracle_speech": "Il tempo si piega su se stesso, rivelando un cerchio che non si chiude. Tra i numeri, una luce si riflette in modo strano, come se fosse stata dimenticata. Il movimento è lento, ma la tensione è alta, come se qualcosa si aspettasse di essere scelto. La",
   "disclaimer": "Il responso e una narrazione sperimentale costruita su elaborazioni statistiche. Non prevede un'estrazione e non aumenta la probabilita matematica di vincita.",
-  "sigillo_sha256": "4a7dbf33286b4cbb76114dc096a7854fcbd78e62e793b3fdb50f4559fa864996",
-  "sigillato_il": "2026-12-29T16:23:18",
-  "limite_sigillo": "2026-12-28T20:00:00",
-  "in_gara": false,
-  "motivo_fuori_gara": "sigillo successivo al limite del concorso",
+  "sigillo_sha256": "1a97e6732da41d8d49ff2466ace1c4400d0ad3852abbd5495d057f22d5d59a30",
+  "sigillato_il": "2026-12-29T16:26:08",
+  "limite_sigillo": "2026-12-29T20:00:00",
+  "in_gara": true,
   "clues": [
     "Tre numeri sono nella parte alta del tabellone (da 46 a 90), tre in quella bassa (da 1 a 45).",
     "Ci sono tre numeri pari e tre dispari.",
     "Toccano sei decine diverse su nove (1-10, 11-20, … 81-90).",
     "La somma dei sei numeri è compresa tra 270 e 300.",
-    "Nessuno dei sei è uscito nell'ultima estrazione.",
+    "Due dei sei sono usciti nell'ultima estrazione.",
     "Il più in ritardo manca da almeno 10 concorsi."
   ],
   "previous_result": {
-    "concorso": 4325,
-    "hit_count": 0,
-    "hit_numbers": []
+    "concorso": 4326,
+    "hit_count": 2,
+    "hit_numbers": [
+      18,
+      85
+    ]
   }
 }

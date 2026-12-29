@@ -7,10 +7,10 @@
   "rank_position": 17,
   "is_active": true,
   "access_tier": "free",
-  "last_updated": "24/12/2026",
+  "last_updated": "28/12/2026",
   "proposal": [],
   "performance": {
-    "label": "Performance - ultimi 39 concorsi",
+    "label": "Performance - ultimi 40 concorsi",
     "rows": [
       {
         "seq": "4287",
@@ -1159,20 +1159,52 @@
           }
         ],
         "moving_avg": 0.46
+      },
+      {
+        "seq": "4326",
+        "date": "28/12/2026",
+        "hit": 2,
+        "picks": [
+          {
+            "number": 18,
+            "hit": true
+          },
+          {
+            "number": 28,
+            "hit": false
+          },
+          {
+            "number": 41,
+            "hit": false
+          },
+          {
+            "number": 56,
+            "hit": false
+          },
+          {
+            "number": 67,
+            "hit": false
+          },
+          {
+            "number": 85,
+            "hit": true
+          }
+        ],
+        "moving_avg": 0.5
       }
     ]
   },
   "metrics": {
-    "ranking_stability_pct": 51,
-    "avg_hits": "0.46",
-    "hit_rate_gte_2": "5.1%",
+    "ranking_stability_pct": 47,
+    "avg_hits": "0.50",
+    "hit_rate_gte_2": "7.5%",
     "hit_rate_gte_3": "0.0%",
-    "last_200_avg": "0.4615",
-    "std_hit": "0.5925"
+    "last_200_avg": "0.5000",
+    "std_hit": "0.6325"
   },
   "method": {
     "intro": "Entità LLM che osserva tutti gli algoritmi, ragiona liberamente e ispira una sestina propria",
-    "observed_results": "Su 39 concorsi simulati: media 0.46 numeri indovinati per sestina."
+    "observed_results": "Su 40 concorsi simulati: media 0.50 numeri indovinati per sestina."
   },
   "sealed": true
 }

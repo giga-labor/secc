@@ -1,102 +1,25 @@
 {
-  "generated_at": "2026-12-29T16:23:19",
-  "generated_text": "Dati generati: 2026-12-29 16:23",
+  "generated_at": "2026-12-29T16:26:08",
+  "generated_text": "Dati generati: 2026-12-29 16:26",
   "contest": {
-    "seq": 4325,
-    "date": "24/12/2026",
+    "seq": 4326,
+    "date": "28/12/2026",
     "nums": [
-      42,
-      46,
-      52,
-      55,
+      10,
+      18,
       60,
-      74
+      65,
+      85,
+      89
     ]
   },
   "kpis": {
     "algorithms": 20,
-    "total_hits": 12,
+    "total_hits": 17,
     "best_hit": 2,
-    "pct_with_hit": 55
+    "pct_with_hit": 60
   },
   "rows": [
-    {
-      "slug": "neural-stat-fusion",
-      "title": "Neural-Stat Fusion",
-      "family": "ibridi",
-      "family_label": "ibridi",
-      "nums": [
-        32,
-        49,
-        55,
-        56,
-        67,
-        74
-      ],
-      "matched": [
-        55,
-        74
-      ],
-      "hit_count": 2,
-      "pos": 1
-    },
-    {
-      "slug": "adaptive-ensemble",
-      "title": "Adaptive Ensemble",
-      "family": "ibridi",
-      "family_label": "ibridi",
-      "nums": [
-        3,
-        18,
-        28,
-        56,
-        74,
-        85
-      ],
-      "matched": [
-        74
-      ],
-      "hit_count": 1,
-      "pos": 2
-    },
-    {
-      "slug": "astro-statistical",
-      "title": "Astro Statistical",
-      "family": "ibridi",
-      "family_label": "ibridi",
-      "nums": [
-        28,
-        38,
-        41,
-        55,
-        56,
-        85
-      ],
-      "matched": [
-        55
-      ],
-      "hit_count": 1,
-      "pos": 3
-    },
-    {
-      "slug": "autoencoder-anomaly",
-      "title": "Autoencoder Anomaly",
-      "family": "neurali",
-      "family_label": "neurali",
-      "nums": [
-        43,
-        50,
-        52,
-        53,
-        54,
-        70
-      ],
-      "matched": [
-        52
-      ],
-      "hit_count": 1,
-      "pos": 4
-    },
     {
       "slug": "bayesian-inference",
       "title": "Bayesian Inference",
@@ -105,54 +28,37 @@
       "nums": [
         18,
         28,
-        41,
+        55,
         56,
         74,
         85
       ],
       "matched": [
-        74
+        18,
+        85
       ],
-      "hit_count": 1,
-      "pos": 5
+      "hit_count": 2,
+      "pos": 1
     },
     {
-      "slug": "coppia-correlazione",
-      "title": "Coppia Correlazione",
-      "family": "statistici",
-      "family_label": "statistici",
+      "slug": "oracle",
+      "title": "L'Oracolo",
+      "family": "oracle",
+      "family_label": "oracle",
       "nums": [
-        14,
-        40,
-        55,
-        71,
-        80,
+        18,
+        28,
+        41,
+        56,
+        67,
         85
       ],
       "matched": [
-        55
+        18,
+        85
       ],
-      "hit_count": 1,
-      "pos": 6
-    },
-    {
-      "slug": "freq-classica",
-      "title": "Frequenza Classica",
-      "family": "statistici",
-      "family_label": "statistici",
-      "nums": [
-        3,
-        28,
-        38,
-        56,
-        67,
-        74
-      ],
-      "matched": [
-        74
-      ],
-      "hit_count": 1,
-      "pos": 7
+      "hit_count": 2,
+      "pos": 2
     },
     {
       "slug": "lstm-sequenziale",
@@ -160,37 +66,19 @@
       "family": "neurali",
       "family_label": "neurali",
       "nums": [
-        32,
         49,
         55,
+        63,
+        65,
         68,
-        85,
-        90
+        85
       ],
       "matched": [
-        55
+        65,
+        85
       ],
-      "hit_count": 1,
-      "pos": 8
-    },
-    {
-      "slug": "markov-chain",
-      "title": "Markov Chain",
-      "family": "generativi",
-      "family_label": "generativi",
-      "nums": [
-        2,
-        12,
-        18,
-        52,
-        56,
-        79
-      ],
-      "matched": [
-        52
-      ],
-      "hit_count": 1,
-      "pos": 9
+      "hit_count": 2,
+      "pos": 3
     },
     {
       "slug": "max-entropy",
@@ -206,29 +94,88 @@
         85
       ],
       "matched": [
-        74
+        18,
+        85
       ],
-      "hit_count": 1,
-      "pos": 10
+      "hit_count": 2,
+      "pos": 4
     },
     {
-      "slug": "transformer-attention",
-      "title": "Transformer Attention",
-      "family": "neurali",
-      "family_label": "neurali",
+      "slug": "monte-carlo",
+      "title": "Monte Carlo",
+      "family": "generativi",
+      "family_label": "generativi",
       "nums": [
-        3,
-        38,
+        12,
+        18,
+        28,
+        47,
+        55,
+        85
+      ],
+      "matched": [
+        18,
+        85
+      ],
+      "hit_count": 2,
+      "pos": 5
+    },
+    {
+      "slug": "adaptive-ensemble",
+      "title": "Adaptive Ensemble",
+      "family": "ibridi",
+      "family_label": "ibridi",
+      "nums": [
+        28,
+        55,
         56,
         67,
         74,
-        90
+        85
       ],
       "matched": [
-        74
+        85
       ],
       "hit_count": 1,
-      "pos": 11
+      "pos": 6
+    },
+    {
+      "slug": "astro-statistical",
+      "title": "Astro Statistical",
+      "family": "ibridi",
+      "family_label": "ibridi",
+      "nums": [
+        28,
+        41,
+        55,
+        56,
+        74,
+        85
+      ],
+      "matched": [
+        85
+      ],
+      "hit_count": 1,
+      "pos": 7
+    },
+    {
+      "slug": "coppia-correlazione",
+      "title": "Coppia Correlazione",
+      "family": "statistici",
+      "family_label": "statistici",
+      "nums": [
+        14,
+        40,
+        55,
+        71,
+        80,
+        85
+      ],
+      "matched": [
+        85
+      ],
+      "hit_count": 1,
+      "pos": 8
     },
     {
       "slug": "distribuzione",
@@ -240,12 +187,88 @@
         18,
         45,
         47,
-        62,
+        74,
         76
+      ],
+      "matched": [
+        18
+      ],
+      "hit_count": 1,
+      "pos": 9
+    },
+    {
+      "slug": "markov-chain",
+      "title": "Markov Chain",
+      "family": "generativi",
+      "family_label": "generativi",
+      "nums": [
+        8,
+        12,
+        16,
+        21,
+        56,
+        85
+      ],
+      "matched": [
+        85
+      ],
+      "hit_count": 1,
+      "pos": 10
+    },
+    {
+      "slug": "neural-stat-fusion",
+      "title": "Neural-Stat Fusion",
+      "family": "ibridi",
+      "family_label": "ibridi",
+      "nums": [
+        32,
+        49,
+        55,
+        67,
+        74,
+        85
+      ],
+      "matched": [
+        85
+      ],
+      "hit_count": 1,
+      "pos": 11
+    },
+    {
+      "slug": "ritardo-massimo",
+      "title": "Ritardo Massimo",
+      "family": "statistici",
+      "family_label": "statistici",
+      "nums": [
+        8,
+        9,
+        15,
+        36,
+        65,
+        84
+      ],
+      "matched": [
+        65
+      ],
+      "hit_count": 1,
+      "pos": 12
+    },
+    {
+      "slug": "autoencoder-anomaly",
+      "title": "Autoencoder Anomaly",
+      "family": "neurali",
+      "family_label": "neurali",
+      "nums": [
+        43,
+        50,
+        52,
+        53,
+        54,
+        70
       ],
       "matched": [],
       "hit_count": 0,
-      "pos": 12
+      "pos": 13
     },
     {
       "slug": "equilibra-elefante",
@@ -253,16 +276,16 @@
       "family": "statistici",
       "family_label": "statistici",
       "nums": [
-        11,
-        34,
-        39,
+        42,
+        43,
         49,
-        68,
+        66,
+        78,
         88
       ],
       "matched": [],
       "hit_count": 0,
-      "pos": 13
+      "pos": 14
     },
     {
       "slug": "equilibra-gatto",
@@ -270,16 +293,16 @@
       "family": "statistici",
       "family_label": "statistici",
       "nums": [
-        16,
-        63,
-        64,
-        66,
+        14,
+        19,
+        29,
+        50,
         68,
-        85
+        86
       ],
       "matched": [],
       "hit_count": 0,
-      "pos": 14
+      "pos": 15
     },
     {
       "slug": "equilibra-lepre",
@@ -287,16 +310,16 @@
       "family": "statistici",
       "family_label": "statistici",
       "nums": [
-        16,
-        34,
-        40,
-        45,
-        51,
-        77
+        6,
+        13,
+        26,
+        29,
+        32,
+        72
       ],
       "matched": [],
       "hit_count": 0,
-      "pos": 15
+      "pos": 16
     },
     {
       "slug": "feedforward-feature",
@@ -313,7 +336,7 @@
       ],
       "matched": [],
       "hit_count": 0,
-      "pos": 16
+      "pos": 17
     },
     {
       "slug": "freq-delay-blend",
@@ -322,62 +345,45 @@
       "family_label": "ibridi",
       "nums": [
         3,
-        8,
         9,
         39,
         41,
+        55,
         67
-      ],
-      "matched": [],
-      "hit_count": 0,
-      "pos": 17
-    },
-    {
-      "slug": "oracle",
-      "title": "L'Oracolo",
-      "family": "oracle",
-      "family_label": "oracle",
-      "nums": [
-        8,
-        28,
-        37,
-        56,
-        67,
-        85
       ],
       "matched": [],
       "hit_count": 0,
       "pos": 18
     },
     {
-      "slug": "monte-carlo",
-      "title": "Monte Carlo",
-      "family": "generativi",
-      "family_label": "generativi",
+      "slug": "freq-classica",
+      "title": "Frequenza Classica",
+      "family": "statistici",
+      "family_label": "statistici",
       "nums": [
         3,
-        12,
-        18,
         28,
-        47,
-        85
+        41,
+        56,
+        67,
+        74
       ],
       "matched": [],
       "hit_count": 0,
       "pos": 19
     },
     {
-      "slug": "ritardo-massimo",
-      "title": "Ritardo Massimo",
-      "family": "statistici",
-      "family_label": "statistici",
+      "slug": "transformer-attention",
+      "title": "Transformer Attention",
+      "family": "neurali",
+      "family_label": "neurali",
       "nums": [
-        8,
-        9,
-        15,
-        36,
-        65,
-        84
+        3,
+        38,
+        55,
+        56,
+        67,
+        74
       ],
       "matched": [],
       "hit_count": 0,
