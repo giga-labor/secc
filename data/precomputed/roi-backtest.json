@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T21:14:35.638410",
+  "generated_at": "2026-12-29T16:17:49.216782",
   "period_days": 365,
-  "contests_covered": 210,
-  "total_cost_eur": 4026.0,
-  "total_estimated_prize_eur": 1980.0,
-  "roi_pct": -50.82,
+  "contests_covered": 209,
+  "total_cost_eur": 4008.0,
+  "total_estimated_prize_eur": 1970.0,
+  "roi_pct": -50.85,
   "category_counts": {
-    "2": 196,
+    "2": 194,
     "3": 16,
     "4": 2,
     "5": 0,
@@ -15,20 +15,6 @@
   "jackpot_events": [],
   "prize_table_note": "Premi stimati a tabella fissa: 2 punti 5 euro, 3 punti 25 euro, 4 punti 300 euro, 5 punti 30.000 euro. I 6 punti (jackpot) sono esclusi dal vinto stimato perché troppo variabili.",
   "rows": [
-    {
-      "seq": 4113,
-      "date": "19/12/2025",
-      "avg_hits": 0.42,
-      "cost": 19.0,
-      "estimated_prize": 10.0
-    },
-    {
-      "seq": 4114,
-      "date": "20/12/2025",
-      "avg_hits": 0.16,
-      "cost": 19.0,
-      "estimated_prize": 0.0
-    },
     {
       "seq": 4115,
       "date": "22/12/2025",
@@ -1484,173 +1470,180 @@
       "avg_hits": 0.35,
       "cost": 20.0,
       "estimated_prize": 0.0
+    },
+    {
+      "seq": 4323,
+      "date": "21/12/2026",
+      "avg_hits": 0.25,
+      "cost": 20.0,
+      "estimated_prize": 0.0
     }
   ],
   "summary": {
-    "total_spent": 80514.0,
+    "total_spent": 80534.0,
     "total_won": 35790.0,
-    "roi_pct": -55.55
+    "roi_pct": -55.56
   },
   "algorithms": [
     {
       "id": "feedforward-feature",
       "name": "Feedforward Feature",
-      "contests": 4122,
-      "spent": 4122.0,
+      "contests": 4123,
+      "spent": 4123.0,
       "won": 9940.0,
-      "roi_pct": 141.15
+      "roi_pct": 141.09
     },
     {
       "id": "lstm-sequenziale",
       "name": "LSTM Sequenziale",
-      "contests": 4122,
-      "spent": 4122.0,
+      "contests": 4123,
+      "spent": 4123.0,
       "won": 2365.0,
-      "roi_pct": -42.62
+      "roi_pct": -42.64
     },
     {
       "id": "adaptive-ensemble",
       "name": "Adaptive Ensemble",
-      "contests": 4292,
-      "spent": 4292.0,
+      "contests": 4293,
+      "spent": 4293.0,
       "won": 1975.0,
-      "roi_pct": -53.98
+      "roi_pct": -53.99
     },
     {
       "id": "markov-chain",
       "name": "Markov Chain",
-      "contests": 4222,
-      "spent": 4222.0,
+      "contests": 4223,
+      "spent": 4223.0,
       "won": 1800.0,
-      "roi_pct": -57.37
+      "roi_pct": -57.38
     },
     {
       "id": "neural-stat-fusion",
       "name": "Neural-Stat Fusion",
-      "contests": 4222,
-      "spent": 4222.0,
+      "contests": 4223,
+      "spent": 4223.0,
       "won": 1620.0,
-      "roi_pct": -61.63
+      "roi_pct": -61.64
     },
     {
       "id": "autoencoder-anomaly",
       "name": "Autoencoder Anomaly",
-      "contests": 4122,
-      "spent": 4122.0,
+      "contests": 4123,
+      "spent": 4123.0,
       "won": 1485.0,
-      "roi_pct": -63.97
+      "roi_pct": -63.98
     },
     {
       "id": "equilibra-elefante",
       "name": "Equilibra Elefante",
-      "contests": 4262,
-      "spent": 4262.0,
+      "contests": 4263,
+      "spent": 4263.0,
       "won": 1440.0,
-      "roi_pct": -66.21
+      "roi_pct": -66.22
     },
     {
       "id": "distribuzione",
       "name": "Distribuzione Bilanciata",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1440.0,
-      "roi_pct": -66.29
+      "roi_pct": -66.3
     },
     {
       "id": "monte-carlo",
       "name": "Monte Carlo",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1435.0,
-      "roi_pct": -66.41
+      "roi_pct": -66.42
     },
     {
       "id": "equilibra-gatto",
       "name": "Equilibra Gatto",
-      "contests": 4262,
-      "spent": 4262.0,
+      "contests": 4263,
+      "spent": 4263.0,
       "won": 1390.0,
       "roi_pct": -67.39
     },
     {
       "id": "ritardo-massimo",
       "name": "Ritardo Massimo",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1345.0,
       "roi_pct": -68.52
     },
     {
       "id": "equilibra-lepre",
       "name": "Equilibra Lepre",
-      "contests": 4262,
-      "spent": 4262.0,
+      "contests": 4263,
+      "spent": 4263.0,
       "won": 1330.0,
-      "roi_pct": -68.79
+      "roi_pct": -68.8
     },
     {
       "id": "max-entropy",
       "name": "Massima Entropia",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1255.0,
-      "roi_pct": -70.62
+      "roi_pct": -70.63
     },
     {
       "id": "freq-classica",
       "name": "Frequenza Classica",
-      "contests": 4292,
-      "spent": 4292.0,
+      "contests": 4293,
+      "spent": 4293.0,
       "won": 1245.0,
-      "roi_pct": -70.99
+      "roi_pct": -71.0
     },
     {
       "id": "freq-delay-blend",
       "name": "Freq-Delay Blend",
-      "contests": 4222,
-      "spent": 4222.0,
+      "contests": 4223,
+      "spent": 4223.0,
       "won": 1185.0,
-      "roi_pct": -71.93
-    },
-    {
-      "id": "oracle",
-      "name": "L'Oracolo",
-      "contests": 36,
-      "spent": 36.0,
-      "won": 10.0,
-      "roi_pct": -72.22
+      "roi_pct": -71.94
     },
     {
       "id": "bayesian-inference",
       "name": "Bayesian Inference",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1175.0,
       "roi_pct": -72.5
     },
     {
       "id": "transformer-attention",
       "name": "Transformer Attention",
-      "contests": 4272,
-      "spent": 4272.0,
+      "contests": 4273,
+      "spent": 4273.0,
       "won": 1175.0,
       "roi_pct": -72.5
     },
     {
+      "id": "oracle",
+      "name": "L'Oracolo",
+      "contests": 37,
+      "spent": 37.0,
+      "won": 10.0,
+      "roi_pct": -72.97
+    },
+    {
       "id": "coppia-correlazione",
       "name": "Coppia Correlazione",
-      "contests": 4222,
-      "spent": 4222.0,
+      "contests": 4223,
+      "spent": 4223.0,
       "won": 1120.0,
-      "roi_pct": -73.47
+      "roi_pct": -73.48
     },
     {
       "id": "astro-statistical",
       "name": "Astro Statistical",
-      "contests": 4222,
-      "spent": 4222.0,
+      "contests": 4223,
+      "spent": 4223.0,
       "won": 1060.0,
-      "roi_pct": -74.89
+      "roi_pct": -74.9
     }
   ]
 }
